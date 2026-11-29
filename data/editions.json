@@ -1,6 +1,50 @@
 {
   "editions": [
     {
+      "id": "2026-11-29",
+      "date": "2026-11-29",
+      "coverageStart": "2026-11-27T22:00:00Z",
+      "coverageEnd": "2026-11-29T09:59:19.541Z",
+      "generatedAt": "2026-11-29T09:59:19.541Z",
+      "publishedAt": "2026-11-29T09:59:19.541Z",
+      "readMinutes": 1,
+      "bigPicture": [],
+      "reads": [],
+      "radar": [],
+      "signals": [],
+      "day": "Sunday",
+      "coverage": "November 27–29, 2026",
+      "headline": "No material developments today",
+      "deck": "English and French public-source searches identified no sufficiently verified new developments meeting today's editorial threshold for sovereign and private cloud.",
+      "question": "How should sovereign cloud service acceptance tests demonstrate that recovery remains possible when external identity and licensing services are unavailable?",
+      "editorialNote": "Searches through the morning of November 29 covered Canadian and international sovereign AI, private cloud, data centre capacity and cybersecurity, with a seven-day lookback. Results included older announcements, market forecasts and commentary without sufficiently corroborated new developments. Live plugin skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-11-29",
+          "date": "2026-11-29",
+          "coverageStart": "2026-11-27T22:00:00Z",
+          "coverageEnd": "2026-11-29T09:59:19.541Z",
+          "generatedAt": "2026-11-29T09:59:19.541Z",
+          "publishedAt": "2026-11-29T09:59:19.541Z",
+          "readMinutes": 1,
+          "bigPicture": [],
+          "reads": [],
+          "radar": [],
+          "signals": [],
+          "day": "Dimanche",
+          "coverage": "27 au 29 novembre 2026",
+          "headline": "Aucun développement important aujourd’hui",
+          "deck": "Les recherches dans les sources publiques anglophones et francophones n’ont relevé aucun nouveau développement suffisamment vérifié répondant aux critères éditoriaux du jour pour le nuage souverain et privé.",
+          "question": "Comment les essais d’acceptation des services infonuagiques souverains devraient-ils démontrer que le rétablissement demeure possible lorsque les services externes de gestion des identités et des licences sont indisponibles ?",
+          "editorialNote": "Les recherches effectuées jusqu’au matin du 29 novembre ont porté sur l’IA souveraine, le nuage privé, la capacité des centres de données et la cybersécurité au Canada et à l’étranger, sur une période de sept jours. Les résultats comprenaient des annonces antérieures, des prévisions de marché et des commentaires sans nouveaux développements suffisamment corroborés. Les modules externes étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-11-29T09:59:19.541Z"
+      }
+    },
+    {
       "id": "2026-11-28",
       "date": "2026-11-28",
       "coverageStart": "2026-11-26T22:00:00Z",
