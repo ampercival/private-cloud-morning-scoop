@@ -1,6 +1,108 @@
 {
   "editions": [
     {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "coverageStart": "2026-11-28T22:00:00Z",
+      "coverageEnd": "2026-11-30T10:05:19.497Z",
+      "generatedAt": "2026-11-30T10:05:19.497Z",
+      "publishedAt": "2026-11-30T10:05:19.497Z",
+      "readMinutes": 3,
+      "day": "Monday",
+      "coverage": "November 28–30, 2026; seven-day lookback",
+      "headline": "Spain’s Indra puts sovereign AI integration at the centre of its growth plan",
+      "deck": "A newly identified European strategy illustrates how locally operated AI infrastructure and third-party models can support critical-sector services.",
+      "bigPicture": [
+        {
+          "title": "Control of the integration layer",
+          "detail": "Hosting providers should assess model portability and operational dependencies alongside infrastructure ownership."
+        }
+      ],
+      "reads": [
+        {
+          "source": "Indra Group",
+          "published": "2026-11-25",
+          "priority": "Strategic",
+          "url": "https://www.indragroup.com/en/news/indra-group-takes-a-leap-into-the-future-and-doubles-in-size-as-a-global-leader-of-dual-use-technologies-for-critical-industries-by-connecting-its-capabilities-and-enhancing-them-with-indramind",
+          "verifiedAt": "2026-11-30T10:05:19.497Z",
+          "title": "Indra makes IndraMind central to Forward2030",
+          "category": "Sovereign AI and architecture",
+          "what": "On November 25, Indra presented its Forward2030 strategy, identifying IndraMind as a shared sovereign AI and integration capability across its businesses. Its earlier May agreement with Canadian model developer Cohere provides context for this approach.",
+          "why": "Portfolio assessment: separating model supply from infrastructure operation could provide more options for Canadian-controlled hosting and managed AI services.",
+          "takeaway": "Define acceptance criteria for model replacement, local administration and recovery of the integration platform.",
+          "executiveSummary": {
+            "overview": "Indra’s November 25 investor announcement positions IndraMind as a shared capability for its critical-sector businesses. The Spanish company intends to expand the platform internationally. Its May memorandum with Cohere describes a division of responsibilities involving infrastructure, data management and language models. Financial Times coverage on November 26 describes Indra’s use of third-party models on its own computing infrastructure. Euronews independently covered the strategic plan on November 25.",
+            "keyPoints": [
+              "Indra identifies sovereign AI and integration as cross-cutting capabilities in its Forward2030 plan.",
+              "The May memorandum with Cohere envisages collaboration in Spain, Canada and Europe.",
+              "The company reports a €400 million IndraMind order backlog and contracts for eight of its 15 developed solutions."
+            ],
+            "implications": "For Canadian sovereign private cloud, this provides a useful architecture example. A locally administered integration platform could support several model suppliers and reduce migration friction. Service design should specify who controls model updates, identity, telemetry, configuration and recovery. These are analytical considerations, not established properties of the Indra offering.",
+            "watch": "Look for concrete Canadian deployments, contractual support arrangements, documented model substitution tests and evidence of recovery without external services.",
+            "caveat": "The strategic plan and backlog are company-reported. The earlier memorandum does not establish a Canadian hosting contract, security authorization or operational readiness. Supporting sources: https://www.indragroup.com/en/news/indra-group-joins-forces-with-cohere-to-drive-international-cooperation-in-sovereign-ai-between-spain-and-canada and https://www.euronews.com/2026/11/25/indra-presents-forward2030-plan-to-exceed-12bn-in-revenue-and-more-than-double-size-by-203 . Financial Times coverage: https://www.ft.com/content/05d6c6b6-80ce-4331-9bed-5835991fba2e ."
+          }
+        }
+      ],
+      "radar": [],
+      "signals": [],
+      "question": "Which model and integration dependencies should be tested during sovereign AI platform acceptance?",
+      "editorialNote": "English and French searches covered Canadian and international sovereign cloud, AI compute, data centres and cybersecurity through the morning of November 30. The November 25 strategy was newly identified in the seven-day lookback; no newer qualifying Canadian announcement was found. Live skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-11-30",
+          "date": "2026-11-30",
+          "coverageStart": "2026-11-28T22:00:00Z",
+          "coverageEnd": "2026-11-30T10:05:19.497Z",
+          "generatedAt": "2026-11-30T10:05:19.497Z",
+          "publishedAt": "2026-11-30T10:05:19.497Z",
+          "readMinutes": 3,
+          "day": "Lundi",
+          "coverage": "28 au 30 novembre 2026; recherche rétrospective sur sept jours",
+          "headline": "L’entreprise espagnole Indra place l’intégration de l’IA souveraine au cœur de son plan de croissance",
+          "deck": "Une stratégie européenne nouvellement repérée illustre comment une infrastructure d’IA exploitée localement et des modèles de fournisseurs tiers peuvent soutenir les services des secteurs critiques.",
+          "bigPicture": [
+            {
+              "title": "Maîtrise de la couche d’intégration",
+              "detail": "Les fournisseurs de services d’hébergement devraient évaluer la portabilité des modèles et les dépendances opérationnelles ainsi que la propriété de l’infrastructure."
+            }
+          ],
+          "reads": [
+            {
+              "source": "Indra Group",
+              "published": "2026-11-25",
+              "priority": "Strategic",
+              "url": "https://www.indragroup.com/en/news/indra-group-takes-a-leap-into-the-future-and-doubles-in-size-as-a-global-leader-of-dual-use-technologies-for-critical-industries-by-connecting-its-capabilities-and-enhancing-them-with-indramind",
+              "verifiedAt": "2026-11-30T10:05:19.497Z",
+              "title": "Indra place IndraMind au cœur de Forward2030",
+              "category": "IA souveraine et architecture",
+              "what": "Le 25 novembre, Indra a présenté sa stratégie Forward2030, qui fait d’IndraMind une capacité commune d’IA souveraine et d’intégration pour ses activités. Son entente conclue en mai avec Cohere, développeur canadien de modèles, éclaire cette approche.",
+              "why": "Analyse du portefeuille : la séparation de la fourniture des modèles et de l’exploitation de l’infrastructure pourrait élargir les possibilités d’hébergement sous contrôle canadien et de services d’IA gérés.",
+              "takeaway": "Définir des critères d’acceptation pour le remplacement des modèles, l’administration locale et le rétablissement de la plateforme d’intégration.",
+              "executiveSummary": {
+                "overview": "Dans sa présentation aux investisseurs du 25 novembre, Indra fait d’IndraMind une capacité commune à ses activités dans les secteurs critiques. L’entreprise espagnole entend déployer cette plateforme à l’international. Son protocole d’entente de mai avec Cohere prévoit une répartition des responsabilités liées à l’infrastructure, à la gestion des données et aux modèles de langage. Le Financial Times a décrit le 26 novembre l’utilisation de modèles de fournisseurs tiers sur l’infrastructure informatique d’Indra. Euronews a également couvert le plan stratégique le 25 novembre.",
+                "keyPoints": [
+                  "Indra fait de l’IA souveraine et de l’intégration des capacités transversales de son plan Forward2030.",
+                  "Le protocole d’entente de mai avec Cohere prévoit une collaboration en Espagne, au Canada et en Europe.",
+                  "L’entreprise fait état d’un carnet de commandes de 400 millions d’euros pour IndraMind et de contrats pour huit des quinze solutions développées."
+                ],
+                "implications": "Cette approche constitue un exemple d’architecture pertinent pour le nuage privé souverain canadien. Une plateforme d’intégration administrée localement pourrait prendre en charge plusieurs fournisseurs de modèles et faciliter les migrations. La conception des services devrait préciser qui contrôle les mises à jour, les identités, la télémétrie, la configuration et le rétablissement. Il s’agit de pistes d’analyse; ces caractéristiques de l’offre d’Indra restent à démontrer.",
+                "watch": "Surveiller les déploiements concrets au Canada, les modalités contractuelles de soutien, les essais documentés de remplacement des modèles et les preuves de rétablissement sans services externes.",
+                "caveat": "Le plan stratégique et le carnet de commandes sont déclarés par l’entreprise. Le protocole d’entente antérieur ne confirme aucun contrat d’hébergement canadien, aucune autorisation de sécurité ni aucun état de préparation opérationnelle. Sources complémentaires : https://www.indragroup.com/en/news/indra-group-joins-forces-with-cohere-to-drive-international-cooperation-in-sovereign-ai-between-spain-and-canada et https://www.euronews.com/2026/11/25/indra-presents-forward2030-plan-to-exceed-12bn-in-revenue-and-more-than-double-size-by-203 . Financial Times : https://www.ft.com/content/05d6c6b6-80ce-4331-9bed-5835991fba2e ."
+              }
+            }
+          ],
+          "radar": [],
+          "signals": [],
+          "question": "Quelles dépendances liées aux modèles et à l’intégration devraient être mises à l’épreuve lors de l’acceptation d’une plateforme d’IA souveraine ?",
+          "editorialNote": "Les recherches en anglais et en français ont porté sur le nuage souverain, la capacité de calcul pour l’IA, les centres de données et la cybersécurité au Canada et à l’étranger jusqu’au matin du 30 novembre. La stratégie du 25 novembre a été nouvellement repérée dans la recherche rétrospective sur sept jours; aucune annonce canadienne plus récente répondant aux critères n’a été relevée. Les modules externes étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-11-30T10:05:19.497Z"
+      }
+    },
+    {
       "id": "2026-11-29",
       "date": "2026-11-29",
       "coverageStart": "2026-11-27T22:00:00Z",
@@ -396,166 +498,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-11-26T10:45:31.076Z"
-      }
-    },
-    {
-      "id": "2026-11-25",
-      "date": "2026-11-25",
-      "coverageStart": "2026-11-23T09:56:38.055Z",
-      "coverageEnd": "2026-11-25T10:01:47.172Z",
-      "generatedAt": "2026-11-25T10:01:47.172Z",
-      "publishedAt": "2026-11-25T10:01:47.172Z",
-      "readMinutes": 4,
-      "radar": [],
-      "signals": [],
-      "day": "Wednesday",
-      "coverage": "November 23–25, 2026",
-      "headline": "Data centre approvals and workload-level sovereignty shape cloud planning",
-      "deck": "Vancouver examines stronger oversight of data centres, while Atos extends its Microsoft-based sovereignty offering to include isolated private environments.",
-      "bigPicture": [
-        {
-          "title": "Capacity planning includes local approvals",
-          "detail": "Power, cooling, land use and community impacts can influence the timing of Canadian compute expansion."
-        },
-        {
-          "title": "Sovereignty requirements vary by workload",
-          "detail": "A new commercial offering illustrates the need to specify isolation and operational control at the workload level."
-        }
-      ],
-      "question": "Which capacity and sovereignty assumptions should be tested before committing to a three-year hosting expansion plan?",
-      "editorialNote": "English and French public-source searches covered Canadian and international cloud sovereignty, AI infrastructure, hosting and recovery since the last committed edition. The Vancouver motion was cross-checked against the municipal document; Atos claims were cross-checked against Ideal Investisseur reporting. No Canadian federal hosting award was verified in this review. Both live skills were unavailable (empty skills catalogue); embedded Quebec French Translator instructions were applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "reads": [
-        {
-          "url": "https://mobilesyrup.com/2026/11/24/vancouver-stricter-rules-oversight-ai-data-centres",
-          "published": "2026-11-24",
-          "updated": null,
-          "verifiedAt": "2026-11-25T10:01:47.172Z",
-          "priority": "Strategic",
-          "source": "MobileSyrup",
-          "title": "Vancouver considers stronger oversight of AI data centres",
-          "category": "Capacity and infrastructure",
-          "what": "MobileSyrup reports that council directed staff to examine environmental assessments, operating disclosures and community benefits for data centres.",
-          "why": "Portfolio assessment: municipal approvals and utility constraints could affect the delivery schedule of Canadian compute capacity.",
-          "takeaway": "Include permitting, utility readiness and cooling requirements in capacity forecasts.",
-          "executiveSummary": {
-            "overview": "A November 24 report describes Vancouver council's direction to staff to investigate additional oversight of data centre development. The municipal motion considered on November 18 identifies concerns about resource consumption, noise, land use and local economic benefits. It requests options for independent impact studies, enforcement mechanisms and public reporting. The underlying motion is available at https://council.vancouver.ca/20261118/documents/cfscmotion10.pdf. MobileSyrup reports that two proposed Vancouver AI facilities are associated with the federal sovereign AI data centre initiative.",
-            "keyPoints": [
-              "The municipal motion requests examination of water, emissions, noise, heat recovery and employment impacts before development approvals.",
-              "Staff are asked to explore licensing and recurring disclosure of resource consumption and noise.",
-              "MobileSyrup reports that council approved an amended motion; the resulting regulatory requirements are still to be developed."
-            ],
-            "implications": "Portfolio assessment: infrastructure forecasts should distinguish announced capacity from capacity that has secured permits, power, cooling and operational readiness. Procurement milestones could include evidence of utility commitments and approval status. Geographic diversification may reduce exposure to local constraints. These considerations apply to commercial capacity as well as government-operated facilities.",
-            "watch": "Track the staff recommendations, subsequent council decisions, utility connection commitments and project-specific approvals. Check whether requirements differ for conventional hosting and high-density AI facilities.",
-            "caveat": "The municipal document is the proposed motion; the account of its amended adoption comes from MobileSyrup. The review does not establish a new binding regulation or a confirmed delivery date for either proposed facility."
-          }
-        },
-        {
-          "url": "https://aithority.com/machine-learning/atos-delivers-a-structured-journey-to-digital-sovereignty-leveraging-microsoft-technology/",
-          "published": "2026-11-24",
-          "updated": null,
-          "verifiedAt": "2026-11-25T10:01:47.172Z",
-          "priority": "Strategic",
-          "source": "Atos / GlobeNewswire (AiThority)",
-          "title": "Atos extends Microsoft-based sovereignty offering",
-          "category": "Private cloud and classified hosting",
-          "what": "Atos announced a workload-specific assessment and deployment offering spanning public cloud and isolated private environments, including disconnected configurations.",
-          "why": "Portfolio assessment: workload classification and explicit operating boundaries can support consistent hosting decisions across service models.",
-          "takeaway": "Define evidence requirements for disconnected operation, key custody and privileged access before evaluating supplier offerings.",
-          "executiveSummary": {
-            "overview": "Atos announced an extension of its work with Microsoft on November 24 for public institutions and regulated organizations. Its proposed approach assesses jurisdiction, workload sensitivity and operating requirements before selecting a deployment model. The company describes options ranging from Microsoft public cloud controls to private environments with greater isolation. It also describes consulting, cryptographic products and managed security services as components of the offering. Ideal Investisseur reported the announcement separately on November 24.",
-            "keyPoints": [
-              "Atos describes assessment of data, technical, operational and legal sovereignty for individual workloads.",
-              "The company advertises private environments with hybrid or disconnected deployment options and European facilities with cleared personnel where required.",
-              "The offering includes customer key-control products and locally staffed security monitoring, according to the announcement."
-            ],
-            "implications": "Portfolio assessment: a Canadian hosting service catalogue could define sovereignty profiles with measurable requirements for administrative authority, dependency management, recovery and cryptographic control. Disconnected configurations require explicit procedures for software updates, identity, monitoring and incident response. Commercial offerings should be assessed against Canadian security requirements and the actual operating model of each deployment.",
-            "watch": "Seek published architecture details, independent assurance reports, service availability, contractual exit provisions and evidence of operation during loss of external connectivity.",
-            "caveat": "The primary material is an Atos announcement distributed through GlobeNewswire and reproduced by AiThority. Separate reporting confirms the announcement, not the performance of its controls. No Canadian security authorization or classified hosting approval is established."
-          }
-        }
-      ],
-      "translations": {
-        "fr": {
-          "id": "2026-11-25",
-          "date": "2026-11-25",
-          "coverageStart": "2026-11-23T09:56:38.055Z",
-          "coverageEnd": "2026-11-25T10:01:47.172Z",
-          "generatedAt": "2026-11-25T10:01:47.172Z",
-          "publishedAt": "2026-11-25T10:01:47.172Z",
-          "readMinutes": 4,
-          "radar": [],
-          "signals": [],
-          "day": "Mercredi",
-          "coverage": "23 au 25 novembre 2026",
-          "headline": "Les autorisations des centres de données et la souveraineté par charge de travail orientent la planification infonuagique",
-          "deck": "Vancouver examine un encadrement accru des centres de données, tandis qu’Atos élargit son offre de souveraineté fondée sur les technologies Microsoft aux environnements privés isolés.",
-          "bigPicture": [
-            {
-              "title": "La planification de la capacité tient compte des autorisations locales",
-              "detail": "L’électricité, le refroidissement, l’utilisation du sol et les effets sur les collectivités peuvent influencer les délais d’expansion de la capacité de calcul au Canada."
-            },
-            {
-              "title": "Les exigences de souveraineté varient selon la charge de travail",
-              "detail": "Une nouvelle offre commerciale illustre la nécessité de préciser les exigences d’isolement et de contrôle opérationnel pour chaque charge de travail."
-            }
-          ],
-          "question": "Quelles hypothèses de capacité et de souveraineté faudrait-il vérifier avant de s’engager dans un plan triennal d’expansion de l’hébergement ?",
-          "editorialNote": "La veille des sources publiques francophones et anglophones a porté sur la souveraineté infonuagique au Canada et à l’étranger, l’infrastructure d’IA, l’hébergement et la reprise des services depuis la dernière édition versée au dépôt. La motion de Vancouver a été comparée au document municipal; les déclarations d’Atos ont été comparées au reportage d’Ideal Investisseur. Aucun nouveau contrat fédéral canadien d’hébergement n’a été confirmé. Les deux compétences en direct étaient inaccessibles (catalogue vide); les instructions intégrées du traducteur en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue.",
-          "reads": [
-            {
-              "url": "https://mobilesyrup.com/2026/11/24/vancouver-stricter-rules-oversight-ai-data-centres",
-              "published": "2026-11-24",
-              "updated": null,
-              "verifiedAt": "2026-11-25T10:01:47.172Z",
-              "priority": "Strategic",
-              "source": "MobileSyrup",
-              "title": "Vancouver envisage un encadrement accru des centres de données d’IA",
-              "category": "Capacité et infrastructure",
-              "what": "Selon MobileSyrup, le conseil municipal a demandé au personnel d’examiner les évaluations environnementales, la divulgation de données d’exploitation et les retombées locales des centres de données.",
-              "why": "Évaluation pour le portefeuille : les autorisations municipales et les contraintes des services publics pourraient influencer les délais de mise en service de la capacité de calcul canadienne.",
-              "takeaway": "Intégrer les permis, la disponibilité des services publics et les besoins de refroidissement aux prévisions de capacité.",
-              "executiveSummary": {
-                "overview": "Un reportage du 24 novembre présente la demande du conseil municipal de Vancouver au personnel d’examiner un encadrement accru des centres de données. La motion examinée le 18 novembre soulève des préoccupations liées à la consommation de ressources, au bruit, à l’utilisation du sol et aux retombées économiques locales. Elle demande d’étudier des évaluations indépendantes, des mécanismes d’application et la divulgation publique de données. Le document municipal est accessible à https://council.vancouver.ca/20261118/documents/cfscmotion10.pdf. Selon MobileSyrup, deux installations d’IA proposées à Vancouver sont associées à l’initiative fédérale de centres de données souverains pour l’IA.",
-                "keyPoints": [
-                  "La motion municipale demande d’examiner la consommation d’eau, les émissions, le bruit, la récupération de chaleur et les effets sur l’emploi avant les autorisations d’aménagement.",
-                  "Le personnel doit étudier des mécanismes de délivrance de permis d’exploitation et de divulgation périodique de la consommation de ressources et du bruit.",
-                  "Selon MobileSyrup, le conseil a adopté une motion modifiée; les exigences réglementaires qui en découleraient restent à élaborer."
-                ],
-                "implications": "Évaluation pour le portefeuille : les prévisions d’infrastructure devraient distinguer la capacité annoncée de celle qui dispose des permis, de l’électricité, du refroidissement et des conditions de mise en service nécessaires. Les jalons d’approvisionnement pourraient inclure des preuves d’engagement des services publics et de l’état des autorisations. La diversification géographique pourrait réduire l’exposition aux contraintes locales. Ces considérations s’appliquent aux installations commerciales et gouvernementales.",
-                "watch": "Suivre les recommandations du personnel, les décisions du conseil, les engagements de raccordement et les autorisations propres aux projets. Vérifier si les exigences diffèrent entre l’hébergement classique et les installations d’IA à haute densité.",
-                "caveat": "Le document municipal présente la motion proposée; MobileSyrup rapporte son adoption après modification. La veille ne confirme ni une nouvelle réglementation contraignante ni une date de mise en service des deux installations proposées."
-              }
-            },
-            {
-              "url": "https://aithority.com/machine-learning/atos-delivers-a-structured-journey-to-digital-sovereignty-leveraging-microsoft-technology/",
-              "published": "2026-11-24",
-              "updated": null,
-              "verifiedAt": "2026-11-25T10:01:47.172Z",
-              "priority": "Strategic",
-              "source": "Atos / GlobeNewswire (AiThority)",
-              "title": "Atos élargit son offre de souveraineté fondée sur les technologies Microsoft",
-              "category": "Nuage privé et hébergement classifié",
-              "what": "Atos a annoncé une offre d’évaluation et de déploiement par charge de travail qui couvre le nuage public et les environnements privés isolés, y compris les configurations déconnectées.",
-              "why": "Évaluation pour le portefeuille : la classification des charges de travail et des limites opérationnelles explicites peuvent favoriser des décisions d’hébergement cohérentes.",
-              "takeaway": "Définir les preuves exigées en matière de fonctionnement déconnecté, de garde des clés et d’accès privilégié avant d’évaluer les offres.",
-              "executiveSummary": {
-                "overview": "Atos a annoncé le 24 novembre un élargissement de sa collaboration avec Microsoft pour les organismes publics et réglementés. Son approche prévoit une évaluation de la compétence juridique, de la sensibilité des charges de travail et des exigences opérationnelles avant de choisir un modèle de déploiement. L’entreprise décrit des options allant des contrôles du nuage public Microsoft aux environnements privés davantage isolés. Elle présente aussi des services-conseils, des produits cryptographiques et des services de sécurité gérés. Ideal Investisseur a également rapporté cette annonce le 24 novembre.",
-                "keyPoints": [
-                  "Atos décrit une évaluation de la souveraineté des données ainsi que des dimensions technique, opérationnelle et juridique pour chaque charge de travail.",
-                  "L’entreprise propose des environnements privés hybrides ou déconnectés et des installations européennes exploitées par du personnel habilité lorsque requis.",
-                  "Selon l’annonce, l’offre comprend des produits permettant aux clients de contrôler leurs clés et une surveillance de sécurité assurée par des équipes locales."
-                ],
-                "implications": "Évaluation pour le portefeuille : un catalogue canadien de services d’hébergement pourrait définir des profils de souveraineté assortis d’exigences mesurables relatives à l’autorité administrative, aux dépendances, à la reprise et au contrôle cryptographique. Les configurations déconnectées nécessitent des procédures explicites de mise à jour logicielle, de gestion des identités, de surveillance et d’intervention. Les offres commerciales devraient être évaluées selon les exigences canadiennes de sécurité et le modèle d’exploitation réel de chaque déploiement.",
-                "watch": "Rechercher des descriptions d’architecture, des rapports d’assurance indépendants, des renseignements sur la disponibilité des services, des dispositions contractuelles de sortie et des preuves de fonctionnement en cas de perte de connectivité externe.",
-                "caveat": "La source principale est une annonce d’Atos diffusée par GlobeNewswire et reproduite par AiThority. Un autre reportage confirme l’annonce sans établir l’efficacité des contrôles. Aucune autorisation de sécurité canadienne ni approbation d’hébergement classifié n’est établie."
-              }
-            }
-          ]
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-11-25T10:01:47.172Z"
       }
     }
   ]
