@@ -1,6 +1,108 @@
 {
   "editions": [
     {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "coverageStart": "2026-11-30T00:00:00Z",
+      "coverageEnd": "2026-12-01T09:58:39.137Z",
+      "generatedAt": "2026-12-01T09:58:39.137Z",
+      "publishedAt": "2026-12-01T09:58:39.137Z",
+      "readMinutes": 3,
+      "day": "Tuesday",
+      "coverage": "November 29–December 1, 2026; seven-day lookback",
+      "headline": "Federal cyber incident underscores the need for rapid containment and recovery",
+      "deck": "Ottawa has disclosed suspected AI-assisted unauthorized network activity and warned of precautionary interruptions to public services.",
+      "bigPicture": [
+        {
+          "title": "Recovery readiness is a service requirement",
+          "detail": "Hosting service design should account for emergency patching, isolation and verified restoration within agreed service objectives."
+        }
+      ],
+      "reads": [
+        {
+          "published": "2026-11-30",
+          "priority": "Immediate",
+          "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+          "verifiedAt": "2026-12-01T09:58:39.137Z",
+          "source": "Treasury Board of Canada Secretariat",
+          "title": "Federal government discloses suspected AI-assisted cyber activity",
+          "category": "Security and resilience",
+          "what": "On November 30, the federal Chief Information Officer’s office disclosed unauthorized network activity detected over several weeks, apparently involving AI-enabled tools. Global Affairs Canada separately confirmed a breach involving its online export controls system, discovered November 25; services were restored November 28.",
+          "why": "Portfolio assessment: shorter response windows increase the importance of coordinated patching, workload isolation and tested recovery across hosting environments.",
+          "takeaway": "Review emergency maintenance authority, isolation procedures and evidence of secure restoration across hosting service boundaries.",
+          "executiveSummary": {
+            "overview": "The Treasury Board of Canada Secretariat disclosed an ongoing investigation on November 30 and indicated that some public services could be temporarily suspended for protective maintenance. A separate statement from Global Affairs Canada provides a concrete example of service disruption and restoration involving its export controls application. Reuters independently reported the federal disclosure on November 30. The Canadian Centre for Cyber Security has warned that automation can accelerate exploitation of existing weaknesses. The October 1 federal security policy implementation notice already calls for consistent baseline controls, remediation and rapid containment across cloud and on-premises environments.",
+            "keyPoints": [
+              "The federal government is investigating unauthorized network activity with suspected AI involvement.",
+              "Global Affairs Canada reported that its export controls application returned to service on November 28 following protective measures and testing.",
+              "The government has committed to notifying affected parties when it determines that their information was affected."
+            ],
+            "implications": "For sovereign private cloud services, the incident reinforces the need to establish operational responsibilities before an emergency. Hosting operators and application owners should agree on emergency change authority, isolation boundaries, recovery priorities and the evidence required to resume service. Portfolio planning should consider the staffing and automation needed to sustain timely security maintenance. Recovery exercises can measure the time required to restore a trusted service and verify dependencies on identity, management and backup systems. These are proposed service design considerations based on public reporting.",
+            "watch": "Monitor official updates on affected services, confirmed information exposure and any changes to federal security requirements. Assess whether subsequent public findings identify lessons for hosting service recovery.",
+            "caveat": "The investigation remains ongoing. Public statements do not establish the underlying hosting architecture, the full scope of compromise or the identity of the attackers. AI involvement is described as suspected. Supporting sources: https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html and https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294 ."
+          }
+        }
+      ],
+      "radar": [],
+      "signals": [],
+      "question": "What evidence should hosting operators and application owners require before restoring a service following a suspected compromise?",
+      "editorialNote": "English and French searches covered Canadian and international sovereign cloud, AI compute, infrastructure and cybersecurity through the morning of December 1. The federal disclosure was the strongest qualifying development. Live skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-01",
+          "date": "2026-12-01",
+          "coverageStart": "2026-11-30T00:00:00Z",
+          "coverageEnd": "2026-12-01T09:58:39.137Z",
+          "generatedAt": "2026-12-01T09:58:39.137Z",
+          "publishedAt": "2026-12-01T09:58:39.137Z",
+          "readMinutes": 3,
+          "day": "Mardi",
+          "coverage": "29 novembre au 1er décembre 2026; recherche rétrospective sur sept jours",
+          "headline": "Un cyberincident fédéral souligne la nécessité d’un confinement et d’un rétablissement rapides",
+          "deck": "Ottawa a signalé une activité non autorisée sur ses réseaux, vraisemblablement assistée par l’IA, et prévient que des services publics pourraient être interrompus par mesure de précaution.",
+          "bigPicture": [
+            {
+              "title": "La préparation au rétablissement est une exigence de service",
+              "detail": "La conception des services d’hébergement devrait prévoir l’application urgente de correctifs, l’isolement et le rétablissement vérifié selon les objectifs de service convenus."
+            }
+          ],
+          "reads": [
+            {
+              "published": "2026-11-30",
+              "priority": "Immediate",
+              "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
+              "verifiedAt": "2026-12-01T09:58:39.137Z",
+              "source": "Secrétariat du Conseil du Trésor du Canada",
+              "title": "Le gouvernement fédéral signale une cyberactivité vraisemblablement assistée par l’IA",
+              "category": "Sécurité et résilience",
+              "what": "Le 30 novembre, le Bureau du dirigeant principal de l’information du gouvernement fédéral a signalé une activité non autorisée détectée sur plusieurs semaines, vraisemblablement liée à des outils assistés par l’IA. Affaires mondiales Canada a confirmé séparément une atteinte à la sécurité de son système de contrôle des exportations en ligne, découverte le 25 novembre. Les services ont été rétablis le 28 novembre.",
+              "why": "Analyse du portefeuille : le raccourcissement des délais d’intervention accroît l’importance de la coordination des correctifs, de l’isolement des charges de travail et des essais de rétablissement dans les environnements d’hébergement.",
+              "takeaway": "Examiner les pouvoirs d’intervention pour la maintenance urgente, les procédures d’isolement et les preuves de rétablissement sécurisé entre les services d’hébergement.",
+              "executiveSummary": {
+                "overview": "Le Secrétariat du Conseil du Trésor du Canada a annoncé le 30 novembre qu’une enquête était en cours et que certains services publics pourraient être suspendus temporairement pour permettre des travaux de protection. Une déclaration distincte d’Affaires mondiales Canada fournit un exemple concret d’interruption et de rétablissement de son application de contrôle des exportations. Reuters a également couvert cette annonce le 30 novembre. Le Centre canadien pour la cybersécurité a averti que l’automatisation peut accélérer l’exploitation de faiblesses existantes. L’avis fédéral de mise en œuvre de la Politique sur la sécurité du 1er octobre exige déjà des mesures de sécurité de base cohérentes, la correction des lacunes et le confinement rapide dans les environnements infonuagiques et sur place.",
+                "keyPoints": [
+                  "Le gouvernement fédéral enquête sur une activité non autorisée qui pourrait avoir été assistée par l’IA.",
+                  "Affaires mondiales Canada indique que son application de contrôle des exportations a été remise en service le 28 novembre après des mesures de protection et des essais.",
+                  "Le gouvernement s’est engagé à aviser les parties concernées lorsqu’il établit que leurs renseignements ont été touchés."
+                ],
+                "implications": "Pour les services de nuage privé souverain, cet incident souligne la nécessité de définir les responsabilités opérationnelles avant une urgence. Les exploitants de services d’hébergement et les responsables des applications devraient convenir des pouvoirs de modification urgente, des limites d’isolement, des priorités de rétablissement et des preuves nécessaires à la remise en service. La planification du portefeuille devrait tenir compte des effectifs et de l’automatisation nécessaires à la maintenance de sécurité dans les délais requis. Les exercices de rétablissement peuvent mesurer le temps nécessaire pour restaurer un service fiable et vérifier les dépendances aux systèmes de gestion des identités, d’administration et de sauvegarde. Ces pistes de conception reposent sur les renseignements publics.",
+                "watch": "Surveiller les communications officielles concernant les services touchés, les atteintes confirmées aux renseignements et les changements aux exigences fédérales de sécurité. Examiner les leçons éventuelles des conclusions publiques pour le rétablissement des services d’hébergement.",
+                "caveat": "L’enquête se poursuit. Les déclarations publiques ne précisent ni l’architecture d’hébergement sous-jacente, ni l’étendue complète de l’atteinte, ni l’identité des auteurs. Le recours à l’IA demeure présumé. Sources complémentaires : https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html et https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294 ."
+              }
+            }
+          ],
+          "radar": [],
+          "signals": [],
+          "question": "Quelles preuves les exploitants de services d’hébergement et les responsables des applications devraient-ils exiger avant de rétablir un service à la suite d’une atteinte présumée ?",
+          "editorialNote": "Les recherches en anglais et en français ont porté sur le nuage souverain, la capacité de calcul pour l’IA, les infrastructures et la cybersécurité au Canada et à l’étranger jusqu’au matin du 1er décembre. L’annonce fédérale constitue le développement le plus pertinent répondant aux critères. Les modules externes étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-01T09:58:39.137Z"
+      }
+    },
+    {
       "id": "2026-11-30",
       "date": "2026-11-30",
       "coverageStart": "2026-11-28T22:00:00Z",
@@ -370,134 +472,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-11-27T10:02:05.753Z"
-      }
-    },
-    {
-      "id": "2026-11-26",
-      "date": "2026-11-26",
-      "coverageStart": "2026-11-24T22:42:00Z",
-      "coverageEnd": "2026-11-26T10:45:31.076Z",
-      "generatedAt": "2026-11-26T10:45:31.076Z",
-      "publishedAt": "2026-11-26T10:45:31.076Z",
-      "readMinutes": 3,
-      "day": "Thursday",
-      "coverage": "November 24–26, 2026",
-      "headline": "New Brunswick proposes electricity approval powers as federal AI compute announcement approaches",
-      "deck": "Newly identified New Brunswick legislation would add a provincial review of data centre grid connections. A federal AI compute announcement is scheduled for later this morning.",
-      "bigPicture": [
-        {
-          "title": "Grid access is a material investment dependency",
-          "detail": "Provincial approval requirements should be reflected in forecasts of available Canadian hosting and AI compute capacity."
-        }
-      ],
-      "reads": [
-        {
-          "url": "https://www.gnb.ca/en/news/n-b.2026.11.electricity-act-amendments-proposed-for-data-centres.html",
-          "published": "2026-11-20",
-          "updated": null,
-          "verifiedAt": "2026-11-26T10:45:31.076Z",
-          "priority": "Strategic",
-          "source": "Government of New Brunswick",
-          "title": "Electricity Act amendments proposed for data centres",
-          "category": "Capacity and infrastructure",
-          "what": "On November 20, New Brunswick introduced amendments that would allow provincial review and rejection of proposed data centre grid connections. November 25 industry reporting highlighted the measures, which follow the province's November 19 data centre policy.",
-          "why": "Portfolio assessment: electricity approval could affect the timing, location and commercial terms of new Canadian hosting capacity.",
-          "takeaway": "Require evidence of grid access, regulatory approvals and funded utility upgrades when assessing future capacity.",
-          "executiveSummary": {
-            "overview": "New Brunswick introduced proposed amendments to its Electricity Act on November 20 as part of a wider policy governing data centre development. The provincial energy department describes the existing distribution utility connection process as sequential, based on receipt of applications. The amendments would introduce a government evaluation before connection, with authority to reject unsuitable proposals. Connect CRE Canada reported on the initiative on November 25. The November 19 provincial policy also establishes criteria related to electricity customers, communities, environmental effects, economic benefits and project viability.",
-            "keyPoints": [
-              "The proposed legislation would introduce provincial scrutiny of individual data centre grid connection requests.",
-              "The policy requires prospective developments to benefit utilities and electricity customers while maintaining system reliability.",
-              "The provincial policy applies to projects already under consideration as well as new proposals, and calls for engagement with First Nations and communities."
-            ],
-            "implications": "Portfolio assessment: Canadian hosting capacity forecasts should include electricity approvals as explicit milestones. A supplier's announced facility or accelerator capacity does not establish a credible availability date unless the electrical supply, cooling systems and relevant approvals are sufficiently advanced. Procurement teams could request project-specific evidence of approved electrical capacity, connection milestones, funding for upgrades and contingencies for delays. Geographic diversification may reduce exposure to a single utility or approval regime, subject to network and operating costs.",
-            "watch": "Monitor passage and proclamation of the electricity amendments, implementation criteria, grid connection commitments and evidence of project-specific approvals. Provincial policy: https://www.gnb.ca/en/news/n-b.2026.11.government-adopts-stringent-approval-process-for-proposed-data-centres.html. Corroboration: https://www.connectcre.ca/stories/new-brunswick-tightens-data-centre-rules-gives-province-rejection-powers/.",
-            "caveat": "The policy and proposed legislation are distinct measures. The November 20 release states that the amendments would take effect upon proclamation if passed; this review has not established enactment or a confirmed impact on a particular federal hosting project. This previously uncovered development falls within the seven-day lookback."
-          }
-        }
-      ],
-      "radar": [
-        {
-          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-to-make-announcement-on-ai-compute.html",
-          "published": "2026-11-25",
-          "updated": null,
-          "verifiedAt": "2026-11-26T10:45:31.076Z",
-          "priority": "Immediate",
-          "source": "Innovation, Science and Economic Development Canada",
-          "title": "Government of Canada to make announcement on AI compute",
-          "category": "Sovereign AI",
-          "detail": "A November 25 media advisory schedules Minister Evan Solomon's announcement in Toronto for November 26 at 10:15 a.m. Eastern (11:15 a.m. Atlantic), concerning support for Canadian companies building and scaling AI. Funding, capacity, eligibility and delivery details remain undisclosed at the morning research cutoff."
-        }
-      ],
-      "signals": [],
-      "question": "What evidence of secured power and regulatory readiness should be required before future Canadian sovereign hosting capacity is included in a delivery plan?",
-      "editorialNote": "The English and French public-source search covered six standing research areas, including federal transformation, sovereign AI, private cloud and recovery, public-sector IT, infrastructure economics and allied sovereignty policy. Targeted Canadian government, procurement, parliamentary, cyber and independent reporting searches were attempted; results were sparse in several areas and no new federal hosting award was verified. The New Brunswick measures are previously uncovered seven-day context, corroborated by November 25 reporting. The federal media advisory confirms only the planned announcement. Both live plugin skills were accessed and applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-11-26",
-          "date": "2026-11-26",
-          "coverageStart": "2026-11-24T22:42:00Z",
-          "coverageEnd": "2026-11-26T10:45:31.076Z",
-          "generatedAt": "2026-11-26T10:45:31.076Z",
-          "publishedAt": "2026-11-26T10:45:31.076Z",
-          "readMinutes": 3,
-          "day": "Jeudi",
-          "coverage": "24 au 26 novembre 2026",
-          "headline": "Le Nouveau-Brunswick propose de nouveaux pouvoirs d’approbation des raccordements électriques à l’approche d’une annonce fédérale sur la capacité de calcul pour l’IA",
-          "deck": "Des mesures législatives du Nouveau-Brunswick nouvellement repérées prévoient un examen provincial des raccordements électriques des centres de données. Une annonce fédérale sur la capacité de calcul pour l’IA est prévue plus tard ce matin.",
-          "bigPicture": [
-            {
-              "title": "L’accès au réseau électrique est déterminant pour les investissements",
-              "detail": "Les exigences provinciales d’approbation devraient être prises en compte dans les prévisions de capacité canadienne d’hébergement et de calcul pour l’IA."
-            }
-          ],
-          "reads": [
-            {
-              "url": "https://www.gnb.ca/en/news/n-b.2026.11.electricity-act-amendments-proposed-for-data-centres.html",
-              "published": "2026-11-20",
-              "updated": null,
-              "verifiedAt": "2026-11-26T10:45:31.076Z",
-              "priority": "Strategic",
-              "source": "Gouvernement du Nouveau-Brunswick",
-              "title": "Centres de données : modifications proposées à la Loi sur l’électricité",
-              "category": "Capacité et infrastructure",
-              "what": "Le 20 novembre, le Nouveau-Brunswick a déposé des modifications qui permettraient à la province d’examiner et de refuser les demandes de raccordement au réseau électrique des centres de données proposés. Un média spécialisé a présenté ces mesures le 25 novembre, dans la foulée de la politique provinciale sur les centres de données publiée le 19 novembre.",
-              "why": "Évaluation pour le portefeuille : l’approbation des raccordements électriques pourrait influencer les délais, l’emplacement et les conditions commerciales de la nouvelle capacité d’hébergement au Canada.",
-              "takeaway": "Exiger des preuves d’accès au réseau, d’obtention des autorisations réglementaires et de financement des travaux de modernisation des services publics lors de l’évaluation de la capacité future.",
-              "executiveSummary": {
-                "overview": "Le Nouveau-Brunswick a déposé le 20 novembre des modifications proposées à sa Loi sur l’électricité dans le cadre d’une politique plus large encadrant l’aménagement des centres de données. Selon le ministère provincial de l’Énergie, les services publics de distribution examinent actuellement les demandes de raccordement une à la fois, dans l’ordre de réception. Les modifications instaureraient une évaluation gouvernementale préalable au raccordement et permettraient de refuser les projets jugés inappropriés. Connect CRE Canada a présenté cette initiative le 25 novembre. La politique provinciale du 19 novembre établit également des critères portant sur les consommateurs d’électricité, les collectivités, les effets environnementaux, les retombées économiques et la viabilité des projets.",
-                "keyPoints": [
-                  "Les modifications législatives proposées instaureraient un examen provincial de chaque demande de raccordement d’un centre de données au réseau électrique.",
-                  "La politique exige que les projets procurent des avantages aux services publics et aux consommateurs d’électricité tout en préservant la fiabilité du réseau.",
-                  "La politique provinciale s’applique aux projets déjà à l’étude et aux nouvelles propositions; elle prévoit aussi la mobilisation des Premières Nations et des collectivités."
-                ],
-                "implications": "Évaluation pour le portefeuille : les prévisions de capacité d’hébergement canadienne devraient intégrer les autorisations de raccordement électrique comme jalons explicites. L’annonce d’une installation ou d’une capacité d’accélération informatique par un fournisseur ne permet pas d’établir une date de disponibilité crédible sans progrès suffisants concernant l’alimentation électrique, les systèmes de refroidissement et les autorisations requises. Les équipes d’approvisionnement pourraient demander des preuves propres à chaque projet concernant la capacité électrique approuvée, les jalons de raccordement, le financement des travaux et les mesures prévues en cas de retard. La diversification géographique pourrait réduire la dépendance envers un seul service public ou régime d’approbation, sous réserve des coûts de réseau et d’exploitation.",
-                "watch": "Suivre l’adoption et la proclamation des modifications à la Loi sur l’électricité, les critères de mise en œuvre, les engagements de raccordement et les preuves d’autorisation propres aux projets. Politique provinciale : https://www.gnb.ca/en/news/n-b.2026.11.government-adopts-stringent-approval-process-for-proposed-data-centres.html. Corroboration : https://www.connectcre.ca/stories/new-brunswick-tightens-data-centre-rules-gives-province-rejection-powers/.",
-                "caveat": "La politique et les modifications législatives proposées constituent des mesures distinctes. Le communiqué du 20 novembre précise que les modifications entreraient en vigueur au moment de leur proclamation si elles étaient adoptées. La présente veille ne confirme ni leur adoption ni leurs effets sur un projet fédéral d’hébergement en particulier. Ce développement nouvellement repéré s’inscrit dans la période de veille élargie de sept jours."
-              }
-            }
-          ],
-          "radar": [
-            {
-              "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-to-make-announcement-on-ai-compute.html",
-              "published": "2026-11-25",
-              "updated": null,
-              "verifiedAt": "2026-11-26T10:45:31.076Z",
-              "priority": "Immediate",
-              "source": "Innovation, Sciences et Développement économique Canada",
-              "title": "Le gouvernement du Canada fera une annonce sur la capacité de calcul pour l’intelligence artificielle",
-              "category": "IA souveraine",
-              "detail": "Un avis aux médias du 25 novembre prévoit une annonce du ministre Evan Solomon à Toronto le 26 novembre à 10 h 15, heure de l’Est (11 h 15, heure de l’Atlantique), concernant le soutien aux entreprises canadiennes qui développent et déploient l’IA. Les détails du financement, de la capacité, de l’admissibilité et de la mise en œuvre n’étaient pas divulgués à l’heure de clôture de la veille matinale."
-            }
-          ],
-          "signals": [],
-          "question": "Quelles preuves de disponibilité électrique garantie et de préparation réglementaire faudrait-il exiger avant d’intégrer une capacité future d’hébergement souverain au Canada dans un plan de livraison ?",
-          "editorialNote": "La veille des sources publiques francophones et anglophones a couvert les six domaines de recherche habituels, notamment la transformation fédérale, l’IA souveraine, le nuage privé et la reprise, les TI du secteur public, les aspects économiques de l’infrastructure et les politiques de souveraineté des pays alliés. Des recherches ciblées ont été effectuées dans les sources gouvernementales canadiennes, les marchés publics, les documents parlementaires, les sources de cybersécurité et les médias indépendants; plusieurs domaines ont donné peu de résultats et aucun nouveau contrat fédéral d’hébergement n’a été confirmé. Les mesures du Nouveau-Brunswick constituent un contexte nouvellement repéré dans la période de sept jours, corroboré par un reportage du 25 novembre. L’avis fédéral confirme uniquement l’annonce prévue. Les deux compétences en direct des modules de recherche et de traduction ont été consultées et appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-11-26T10:45:31.076Z"
       }
     }
   ]
