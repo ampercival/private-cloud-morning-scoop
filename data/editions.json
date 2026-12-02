@@ -1,6 +1,162 @@
 {
   "editions": [
     {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "coverageStart": "2026-12-01T00:00:00Z",
+      "coverageEnd": "2026-12-02T09:56:51.765Z",
+      "generatedAt": "2026-12-02T09:56:51.765Z",
+      "publishedAt": "2026-12-02T09:56:51.765Z",
+      "readMinutes": 3,
+      "day": "Wednesday",
+      "coverage": "December 1–2, 2026; seven-day lookback",
+      "headline": "Federal breach scope becomes clearer as hybrid backup options expand",
+      "deck": "New figures quantify the impact of the export controls breach. A separate AWS and Cohesity announcement illustrates the expansion of centralized hybrid backup.",
+      "bigPicture": [
+        {
+          "title": "Measure confidentiality and recovery separately",
+          "detail": "Service restoration and assessment of information exposure require distinct evidence."
+        },
+        {
+          "title": "Hybrid backup governance",
+          "detail": "Centralized protection creates opportunities to standardize policies across hosting environments; control-plane dependencies require assessment."
+        }
+      ],
+      "reads": [
+        {
+          "published": "2026-12-01",
+          "priority": "Immediate",
+          "url": "https://infonews.ca/news/7998783/export-data-breach-affected-4600-people-organizations-and-125000-documents-anand/",
+          "verifiedAt": "2026-12-02T09:56:51.765Z",
+          "source": "The Canadian Press",
+          "title": "Export controls breach affects approximately 125,000 documents",
+          "category": "Security and resilience",
+          "what": "On December 1, Foreign Affairs Minister Anita Anand reported that approximately 125,000 documents and 4,600 people or organizations were affected. The department said it had contacted affected parties.",
+          "why": "Portfolio assessment: recovery objectives should be accompanied by evidence of confidentiality impact and incident notification readiness.",
+          "takeaway": "Include information-exposure assessment and notification responsibilities in recovery exercises.",
+          "executiveSummary": {
+            "overview": "The Canadian Press reported new figures on December 1 for the breach of the federal online export controls system. The minister identified approximately 125,000 affected documents and 4,600 affected individuals or organizations. Reuters separately reported the figures and noted that the information included military and commercial material. These disclosures add material information to the initial November 30 announcement covered in the previous edition. The application had already returned to service on November 28.",
+            "keyPoints": [
+              "The minister quantified the affected documents and parties on December 1.",
+              "The department reported direct notification of affected individuals and organizations.",
+              "The application had resumed operation before the public disclosure of the quantified impact."
+            ],
+            "implications": "Hosting service agreements should identify who preserves evidence, assesses exposure and supports application owners during incident investigations. Recovery exercises can include separate checkpoints for service availability, integrity verification and information exposure assessment. Planning should provide for access to relevant audit records during isolation and recovery, with appropriate authorization and retention controls.",
+            "watch": "Monitor official findings on the scope of the wider federal incident, confirmed exposure and any resulting changes to security requirements.",
+            "caveat": "The figures are attributed to the minister through public reporting. The hosting architecture and root cause remain unspecified. Corroboration: https://www.reuters.com/legal/litigation/carney-says-hackers-breached-some-canadian-government-data-2026-12-01/ ."
+          }
+        },
+        {
+          "published": "2026-11-30",
+          "priority": "Strategic",
+          "url": "https://www.cohesity.com/newsroom/press/data-protection-technology-extends-aws-backup/",
+          "verifiedAt": "2026-12-02T09:56:51.765Z",
+          "source": "Cohesity",
+          "title": "AWS Backup expands protection to customer-managed infrastructure",
+          "category": "Backup and recovery",
+          "what": "Cohesity announced on November 30 that its technology extends AWS Backup to customer data centres and self-managed EC2 workloads. Industry coverage followed December 1.",
+          "why": "Portfolio assessment: unified policy management may reduce operational complexity across hybrid environments. Sovereign hosting requires scrutiny of administrative dependencies and recovery locations.",
+          "takeaway": "Evaluate hybrid backup options against key custody, isolation and independent recovery requirements.",
+          "executiveSummary": {
+            "overview": "Cohesity announced an integration extending the scope of AWS Backup to infrastructure managed by customers, including workloads in their own data centres and self-managed EC2 instances. The announcement describes common management for these resources and existing managed AWS workloads. Express Computer reported the announcement on December 1. Cohesity also described separate demonstrations involving AI agent protection, infrastructure reconstruction and European sovereign cloud support at re:Invent.",
+            "keyPoints": [
+              "The integration extends the scope of centralized backup to customer-managed workloads.",
+              "Cohesity supplies the data protection technology used in the integration.",
+              "European sovereign cloud support was described separately among the vendor's event initiatives."
+            ],
+            "implications": "For government private cloud, common policy administration could simplify reporting and reduce duplicated tooling. A service evaluation should map the location and authority of management services, backup copies, encryption keys and support personnel. Recovery tests should cover loss of connectivity to external services and restoration into an authorized alternative environment. Procurement should establish supported workload types, retention costs and exit procedures.",
+            "watch": "Seek documented Canadian regional availability, supported configurations, recovery dependencies and independent evidence of restoration performance.",
+            "caveat": "Capabilities are vendor-reported. Trade coverage corroborates the announcement, not performance or Canadian security authorization. https://www.expresscomputer.in/news/aws-backup-extends-protection-to-on-premises-workloads/141857/ ."
+          }
+        }
+      ],
+      "radar": [],
+      "signals": [],
+      "question": "Which recovery acceptance criteria should remain measurable when a backup management service is unavailable?",
+      "editorialNote": "English and French searches covered Canadian and international cloud, AI infrastructure, backup and cybersecurity, with a seven-day lookback. The new breach figures warrant a follow-up. Live skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-02",
+          "date": "2026-12-02",
+          "coverageStart": "2026-12-01T00:00:00Z",
+          "coverageEnd": "2026-12-02T09:56:51.765Z",
+          "generatedAt": "2026-12-02T09:56:51.765Z",
+          "publishedAt": "2026-12-02T09:56:51.765Z",
+          "readMinutes": 3,
+          "day": "Mercredi",
+          "coverage": "1er au 2 décembre 2026; recherche rétrospective sur sept jours",
+          "headline": "L’ampleur de l’atteinte fédérale se précise et les options de sauvegarde hybride se diversifient",
+          "deck": "De nouveaux chiffres précisent les répercussions de l’atteinte au système de contrôle des exportations. Une annonce distincte d’AWS et de Cohesity illustre l’élargissement de la sauvegarde hybride centralisée.",
+          "bigPicture": [
+            {
+              "title": "Mesurer séparément la confidentialité et le rétablissement",
+              "detail": "La remise en service et l’évaluation de l’exposition des renseignements exigent des preuves distinctes."
+            },
+            {
+              "title": "Gouvernance des sauvegardes hybrides",
+              "detail": "La protection centralisée permet d’uniformiser les politiques entre les environnements d’hébergement; les dépendances du plan de contrôle doivent être évaluées."
+            }
+          ],
+          "reads": [
+            {
+              "published": "2026-12-01",
+              "priority": "Immediate",
+              "url": "https://infonews.ca/news/7998783/export-data-breach-affected-4600-people-organizations-and-125000-documents-anand/",
+              "verifiedAt": "2026-12-02T09:56:51.765Z",
+              "source": "La Presse Canadienne",
+              "title": "L’atteinte au système de contrôle des exportations touche environ 125 000 documents",
+              "category": "Sécurité et résilience",
+              "what": "Le 1er décembre, la ministre des Affaires étrangères, Anita Anand, a indiqué qu’environ 125 000 documents et 4 600 personnes ou organisations étaient touchés. Le ministère a déclaré avoir communiqué avec les parties concernées.",
+              "why": "Analyse du portefeuille : les objectifs de rétablissement devraient être accompagnés de preuves concernant les atteintes à la confidentialité et la capacité de notification.",
+              "takeaway": "Intégrer l’évaluation de l’exposition des renseignements et les responsabilités de notification aux exercices de rétablissement.",
+              "executiveSummary": {
+                "overview": "La Presse Canadienne a publié le 1er décembre de nouveaux chiffres concernant l’atteinte au système fédéral de contrôle des exportations en ligne. La ministre a indiqué qu’environ 125 000 documents et 4 600 personnes ou organisations étaient touchés. Reuters a également rapporté ces chiffres et précisé que les renseignements comprenaient des données militaires et commerciales. Ces précisions complètent l’annonce initiale du 30 novembre traitée dans l’édition précédente. L’application avait déjà été remise en service le 28 novembre.",
+                "keyPoints": [
+                  "La ministre a précisé le nombre de documents et de parties touchés le 1er décembre.",
+                  "Le ministère a déclaré avoir avisé directement les personnes et organisations concernées.",
+                  "L’application avait été remise en service avant la divulgation publique des chiffres sur les répercussions."
+                ],
+                "implications": "Les ententes de services d’hébergement devraient préciser qui conserve les preuves, évalue l’exposition et soutient les responsables des applications pendant les enquêtes. Les exercices de rétablissement peuvent prévoir des étapes distinctes pour la disponibilité, la vérification de l’intégrité et l’évaluation de l’exposition des renseignements. La planification devrait prévoir l’accès aux journaux d’audit pertinents pendant l’isolement et le rétablissement, selon les autorisations et les règles de conservation applicables.",
+                "watch": "Surveiller les conclusions officielles sur l’étendue de l’incident fédéral, les renseignements exposés et les modifications éventuelles aux exigences de sécurité.",
+                "caveat": "Les chiffres sont attribués à la ministre dans les médias. L’architecture d’hébergement et la cause fondamentale demeurent inconnues. Source complémentaire : https://www.reuters.com/legal/litigation/carney-says-hackers-breached-some-canadian-government-data-2026-12-01/ ."
+              }
+            },
+            {
+              "published": "2026-11-30",
+              "priority": "Strategic",
+              "url": "https://www.cohesity.com/newsroom/press/data-protection-technology-extends-aws-backup/",
+              "verifiedAt": "2026-12-02T09:56:51.765Z",
+              "source": "Cohesity",
+              "title": "AWS Backup étend la protection aux infrastructures gérées par les clients",
+              "category": "Sauvegarde et rétablissement",
+              "what": "Cohesity a annoncé le 30 novembre que sa technologie étend AWS Backup aux centres de données des clients et aux charges de travail EC2 autogérées. Les médias spécialisés en ont fait état le 1er décembre.",
+              "why": "Analyse du portefeuille : la gestion unifiée des politiques pourrait simplifier l’exploitation des environnements hybrides. L’hébergement souverain exige une analyse des dépendances administratives et des lieux de rétablissement.",
+              "takeaway": "Évaluer les options de sauvegarde hybride selon les exigences de garde des clés, d’isolement et de rétablissement indépendant.",
+              "executiveSummary": {
+                "overview": "Cohesity a annoncé une intégration qui élargit la portée d’AWS Backup aux infrastructures gérées par les clients, notamment les charges de travail dans leurs propres centres de données et les instances EC2 autogérées. L’annonce décrit une gestion commune de ces ressources et des charges de travail déjà gérées par AWS. Express Computer a couvert l’annonce le 1er décembre. Cohesity a aussi décrit des démonstrations distinctes sur la protection des agents d’IA, la reconstruction des infrastructures et la prise en charge du nuage souverain européen lors de re:Invent.",
+                "keyPoints": [
+                  "L’intégration étend la sauvegarde centralisée aux charges de travail gérées par les clients.",
+                  "Cohesity fournit la technologie de protection des données utilisée dans cette intégration.",
+                  "La prise en charge du nuage souverain européen figure séparément parmi les initiatives présentées par le fournisseur."
+                ],
+                "implications": "Pour le nuage privé gouvernemental, une administration commune des politiques pourrait simplifier les rapports et réduire le dédoublement des outils. L’évaluation devrait établir l’emplacement et les pouvoirs associés aux services de gestion, aux copies de sauvegarde, aux clés de chiffrement et au personnel de soutien. Les essais devraient couvrir la perte de connectivité aux services externes et le rétablissement dans un autre environnement autorisé. L’approvisionnement devrait préciser les charges de travail prises en charge, les coûts de conservation et les modalités de sortie.",
+                "watch": "Obtenir la documentation sur la disponibilité régionale au Canada, les configurations prises en charge, les dépendances et les preuves indépendantes de rendement du rétablissement.",
+                "caveat": "Les capacités sont déclarées par le fournisseur. La presse spécialisée confirme l’annonce; le rendement et les autorisations de sécurité canadiennes restent à établir. https://www.expresscomputer.in/news/aws-backup-extends-protection-to-on-premises-workloads/141857/ ."
+              }
+            }
+          ],
+          "radar": [],
+          "signals": [],
+          "question": "Quels critères d’acceptation du rétablissement devraient demeurer mesurables lorsqu’un service de gestion des sauvegardes est indisponible ?",
+          "editorialNote": "Les recherches en anglais et en français ont porté sur le nuage, les infrastructures d’IA, la sauvegarde et la cybersécurité au Canada et à l’étranger, sur une période de sept jours. Les nouveaux chiffres sur l’atteinte justifient un suivi. Les modules externes étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-02T09:56:51.765Z"
+      }
+    },
+    {
       "id": "2026-12-01",
       "date": "2026-12-01",
       "coverageStart": "2026-11-30T00:00:00Z",
@@ -368,110 +524,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-11-28T10:00:53.174Z"
-      }
-    },
-    {
-      "id": "2026-11-27",
-      "date": "2026-11-27",
-      "coverageStart": "2026-11-25T22:01:28Z",
-      "coverageEnd": "2026-11-27T10:02:05.753Z",
-      "generatedAt": "2026-11-27T10:02:05.753Z",
-      "publishedAt": "2026-11-27T10:02:05.753Z",
-      "readMinutes": 3,
-      "day": "Friday",
-      "coverage": "November 25–27, 2026",
-      "headline": "Canada strengthens financial incentives for sovereign AI compute",
-      "deck": "The federal AI Compute Access Fund reaches $1 billion, with preferential cost sharing for Canadian-owned compute providers. The announcement creates a demand-side signal for domestic infrastructure.",
-      "bigPicture": [
-        {
-          "title": "Sovereign compute demand receives targeted support",
-          "detail": "Differential cost sharing could influence provider selection and domestic capacity investment."
-        }
-      ],
-      "reads": [
-        {
-          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
-          "published": "2026-11-26",
-          "updated": null,
-          "verifiedAt": "2026-11-27T10:02:05.753Z",
-          "priority": "Strategic",
-          "title": "Government of Canada expands the AI Compute Access Fund",
-          "source": "Innovation, Science and Economic Development Canada",
-          "category": "Sovereign AI and capacity",
-          "what": "On November 26, Ottawa announced the next phase of its compute fund, adding $700 million to the original $300 million. BetaKit reports that eligible sovereign-provider costs can receive up to 80% support, compared with 50% for other cloud compute.",
-          "why": "Portfolio assessment: stronger demand for Canadian-controlled compute could affect supplier capacity, pricing and availability over the next three years.",
-          "takeaway": "Track domestic provider capacity and the evidence required to establish Canadian ownership and operational control.",
-          "executiveSummary": {
-            "overview": "The November 26 announcement confirms the next phase of the federal AI Compute Access Fund under the national AI strategy. The expanded program introduces sector-specific calls, beginning with health and life sciences. The government also announced more than $52 million for 45 additional recipients under the initial phase. BetaKit reports a revised cost-sharing structure for eligible cloud compute, with a higher reimbursement ceiling for sovereign Canadian providers. Digital Journal independently reports the preferential rate and describes Canadian ownership and domestic decision-making as relevant to the program's sovereignty definition.",
-            "keyPoints": [
-              "The expanded program has a total funding envelope of $1 billion.",
-              "The first targeted call concerns health and life sciences applications.",
-              "BetaKit reports reimbursement ceilings of 80% for sovereign providers and 50% for other eligible cloud compute."
-            ],
-            "implications": "Portfolio assessment: a preferential subsidy can change the effective price faced by commercial customers and may encourage suppliers to expand domestic infrastructure. Federal hosting planners should assess whether increased commercial demand affects accelerator availability, power commitments and service pricing. Supplier evaluation should document ownership, decision rights, privileged administration, recovery dependencies and the ability to sustain operations during external disruption. The program also offers a useful policy precedent for linking financial incentives to sovereignty evidence.",
-            "watch": "Monitor program eligibility guidance, provider qualification, actual capacity additions and utilization. Independent reporting: https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/ and https://www.digitaljournal.com/article/ottawas-ai-compute-fund-now-favours-canadian-owned-clouds/.",
-            "caveat": "The funding envelope and recipient announcement are confirmed by the federal release. The specific reimbursement rates are attributed to independent reporting. The announcement does not establish new government private cloud capacity, classified hosting authorization or a federal hosting contract."
-          }
-        }
-      ],
-      "radar": [],
-      "signals": [],
-      "question": "How should sovereign hosting capacity forecasts account for subsidized commercial demand and evidence of domestic operational control?",
-      "editorialNote": "English and French public-source searches covered Canadian AI compute policy and international cloud, infrastructure and cybersecurity developments. The November 26 announcement is a substantive update to yesterday's advisory. Other results did not warrant inclusion. Live plugin skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-11-27",
-          "date": "2026-11-27",
-          "coverageStart": "2026-11-25T22:01:28Z",
-          "coverageEnd": "2026-11-27T10:02:05.753Z",
-          "generatedAt": "2026-11-27T10:02:05.753Z",
-          "publishedAt": "2026-11-27T10:02:05.753Z",
-          "readMinutes": 3,
-          "day": "Vendredi",
-          "coverage": "25 au 27 novembre 2026",
-          "headline": "Le Canada bonifie les incitatifs financiers pour la capacité de calcul souveraine destinée à l’IA",
-          "deck": "Le Fonds d’accès à une capacité de calcul pour l’IA atteint un milliard de dollars et prévoit un partage des coûts préférentiel pour les fournisseurs canadiens. Cette annonce pourrait stimuler la demande d’infrastructures nationales.",
-          "bigPicture": [
-            {
-              "title": "Un soutien ciblé à la demande de capacité de calcul souveraine",
-              "detail": "Les taux différenciés de partage des coûts pourraient influencer le choix des fournisseurs et les investissements dans la capacité nationale."
-            }
-          ],
-          "reads": [
-            {
-              "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
-              "published": "2026-11-26",
-              "updated": null,
-              "verifiedAt": "2026-11-27T10:02:05.753Z",
-              "priority": "Strategic",
-              "title": "Le gouvernement du Canada élargit le Fonds d’accès à une capacité de calcul pour l’IA",
-              "source": "Innovation, Sciences et Développement économique Canada",
-              "category": "IA souveraine et capacité",
-              "what": "Le 26 novembre, Ottawa a annoncé la prochaine phase du Fonds, ajoutant 700 millions de dollars aux 300 millions initiaux. Selon BetaKit, les coûts admissibles auprès de fournisseurs souverains peuvent être remboursés jusqu’à 80 %, comparativement à 50 % pour les autres services infonuagiques admissibles.",
-              "why": "Évaluation pour le portefeuille : la hausse de la demande de capacité de calcul sous contrôle canadien pourrait influencer la capacité des fournisseurs, les prix et la disponibilité au cours des trois prochaines années.",
-              "takeaway": "Suivre la capacité des fournisseurs canadiens et les preuves nécessaires pour établir la propriété canadienne et le contrôle opérationnel.",
-              "executiveSummary": {
-                "overview": "L’annonce du 26 novembre confirme la prochaine phase du Fonds fédéral d’accès à une capacité de calcul pour l’IA dans le cadre de la stratégie nationale en matière d’IA. Le programme bonifié prévoit des appels sectoriels, dont le premier porte sur la santé et les sciences de la vie. Le gouvernement a également annoncé plus de 52 millions de dollars pour 45 bénéficiaires supplémentaires de la phase initiale. BetaKit fait état de nouvelles modalités de partage des coûts admissibles des services infonuagiques, avec un plafond de remboursement supérieur pour les fournisseurs souverains canadiens. Digital Journal confirme indépendamment le taux préférentiel et indique que la propriété canadienne et la prise de décisions au pays sont pertinentes à la définition de la souveraineté du programme.",
-                "keyPoints": [
-                  "Le programme bonifié dispose d’une enveloppe totale d’un milliard de dollars.",
-                  "Le premier appel ciblé porte sur les applications en santé et en sciences de la vie.",
-                  "Selon BetaKit, les plafonds de remboursement sont de 80 % pour les fournisseurs souverains et de 50 % pour les autres services admissibles."
-                ],
-                "implications": "Évaluation pour le portefeuille : une subvention préférentielle peut modifier le prix réel payé par les clients commerciaux et inciter les fournisseurs à accroître leurs infrastructures au pays. Les responsables de la planification de l’hébergement fédéral devraient évaluer les effets de cette demande sur la disponibilité des accélérateurs, les engagements d’alimentation électrique et les tarifs. L’évaluation des fournisseurs devrait documenter la propriété, les droits décisionnels, les accès administratifs privilégiés, les dépendances liées à la reprise et la capacité de poursuivre les activités en cas de perturbation externe. Le programme constitue aussi un précédent utile pour associer les incitatifs financiers à des preuves de souveraineté.",
-                "watch": "Suivre les critères d’admissibilité, la qualification des fournisseurs, les ajouts réels de capacité et leur utilisation. Sources indépendantes : https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/ et https://www.digitaljournal.com/article/ottawas-ai-compute-fund-now-favours-canadian-owned-clouds/.",
-                "caveat": "Le communiqué fédéral confirme l’enveloppe et l’annonce des bénéficiaires. Les taux de remboursement précis proviennent de médias indépendants. L’annonce ne confirme aucune nouvelle capacité de nuage privé gouvernemental, autorisation d’hébergement classifié ou attribution de contrat fédéral d’hébergement."
-              }
-            }
-          ],
-          "radar": [],
-          "signals": [],
-          "question": "Comment les prévisions de capacité d’hébergement souverain devraient-elles tenir compte de la demande commerciale subventionnée et des preuves de contrôle opérationnel au Canada ?",
-          "editorialNote": "La veille des sources publiques anglophones et francophones a couvert les politiques canadiennes de capacité de calcul pour l’IA ainsi que les développements internationaux en infonuagique, en infrastructure et en cybersécurité. L’annonce du 26 novembre constitue une mise à jour importante de l’avis d’hier. Les autres résultats ne justifiaient pas leur inclusion. Les compétences en direct des modules étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-11-27T10:02:05.753Z"
       }
     }
   ]
