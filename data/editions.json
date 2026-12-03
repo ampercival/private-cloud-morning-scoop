@@ -1,6 +1,128 @@
 {
   "editions": [
     {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "coverageStart": "2026-12-01T22:00:00Z",
+      "coverageEnd": "2026-12-03T10:01:54.464Z",
+      "generatedAt": "2026-12-03T10:01:54.464Z",
+      "publishedAt": "2026-12-03T10:01:54.464Z",
+      "readMinutes": 2,
+      "day": "Thursday",
+      "coverage": "December 1–3, 2026; seven-day lookback",
+      "headline": "Ontario data centre appeal highlights municipal approval risk",
+      "deck": "A challenge to a temporary development restriction in Centre Wellington illustrates a planning dependency for proposed Canadian AI compute capacity.",
+      "bigPicture": [
+        {
+          "title": "Municipal approvals affect capacity forecasts",
+          "detail": "Land-use restrictions and local infrastructure studies can affect the timing of proposed hosting facilities."
+        }
+      ],
+      "reads": [
+        {
+          "published": "2026-12-02",
+          "priority": "Strategic",
+          "url": "https://www.elorafergustoday.com/local-news/centre-wellingtons-one-year-moratorium-on-data-centres-being-appealed-13079070",
+          "verifiedAt": "2026-12-03T10:01:54.464Z",
+          "source": "EloraFergusToday (Local Journalism Initiative)",
+          "title": "Centre Wellington data centre moratorium faces appeal",
+          "category": "Capacity and infrastructure",
+          "what": "On December 2, local reporting identified an Ontario Land Tribunal appeal concerning a property in Fergus associated with a proposed sovereign Canadian AI compute facility. The township adopted a one-year restriction on data centre development in industrial zones in September.",
+          "why": "Portfolio assessment: municipal planning disputes can delay capacity delivery and introduce uncertainty into supplier commitments.",
+          "takeaway": "Require evidence of land-use approvals and realistic commissioning milestones before counting proposed capacity.",
+          "executiveSummary": {
+            "overview": "EloraFergusToday reported on December 2 that a challenge to Centre Wellington's temporary data centre restriction had appeared in the Ontario Land Tribunal case listing. The case concerns the Fergus property owned by SPUR Innovation, which has publicly described plans for a Canadian sovereign AI computing facility. The township's August 24 council decision had directed a planning review covering electricity, water, noise and light impacts. Separate September reporting by the Wellington Advertiser confirmed that council subsequently adopted the temporary restriction and described the proposed facility as a 10 MW project.",
+            "keyPoints": [
+              "The reported appeal concerns the property associated with the proposed Fergus computing facility.",
+              "The September interim restriction applies to data centres in industrial zones for an initial year.",
+              "The municipal planning review includes energy, water and community impacts."
+            ],
+            "implications": "For government hosting capacity planning, a proposed facility should be tracked through distinct milestones for planning approval, power availability, financing, construction and operational acceptance. Procurement forecasts can distinguish existing capacity from prospective capacity subject to regulatory conditions. The local dispute also illustrates why community and environmental requirements belong in supplier due diligence, alongside technical and security criteria.",
+            "watch": "Monitor the tribunal's assignment of a case manager, subsequent decisions, the municipal planning study and evidence of project financing and utility readiness.",
+            "caveat": "The appeal is reported by local journalism; the tribunal docket was not independently retrieved. The appellant's identity and outcome remain unconfirmed. Earlier context: https://www.centrewellington.ca/news/posts/strategic-decisions-of-council-august-24-2026/ and https://www.wellingtonadvertiser.com/centre-wellington-officially-halts-data-centre-development/ ."
+          }
+        }
+      ],
+      "radar": [
+        {
+          "published": "2026-12-02",
+          "priority": "Watch",
+          "url": "https://www.youtube.com/watch?v=w5KHa6mhbLs",
+          "verifiedAt": "2026-12-03T10:01:54.464Z",
+          "source": "Radio-Canada",
+          "title": "Radio-Canada examines Canadian data centre development",
+          "detail": "A December 2 Décrypteurs report examines Alberta's development ambitions, local opposition in Olds and an OVH example in Quebec. The program description provides context for community and energy considerations; no new capacity commitment is established."
+        }
+      ],
+      "signals": [],
+      "question": "Which municipal, utility and financing milestones should a proposed hosting facility meet before its capacity enters a committed delivery forecast?",
+      "editorialNote": "English and French public-source searches covered Canadian and international cloud, AI infrastructure, backup and cybersecurity, with a seven-day lookback. The Ontario appeal is newly reported; older municipal decisions provide context. Live skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-03",
+          "date": "2026-12-03",
+          "coverageStart": "2026-12-01T22:00:00Z",
+          "coverageEnd": "2026-12-03T10:01:54.464Z",
+          "generatedAt": "2026-12-03T10:01:54.464Z",
+          "publishedAt": "2026-12-03T10:01:54.464Z",
+          "readMinutes": 2,
+          "day": "Jeudi",
+          "coverage": "Du 1er au 3 décembre 2026; recherche rétrospective sur sept jours",
+          "headline": "Un appel en Ontario met en évidence les risques liés aux autorisations municipales des centres de données",
+          "deck": "La contestation d’une restriction temporaire à Centre Wellington illustre une dépendance réglementaire pour les projets canadiens de capacité de calcul pour l’IA.",
+          "bigPicture": [
+            {
+              "title": "Les autorisations municipales influencent les prévisions de capacité",
+              "detail": "Les restrictions d’aménagement et les études sur les infrastructures locales peuvent influer sur les échéanciers des installations d’hébergement projetées."
+            }
+          ],
+          "reads": [
+            {
+              "published": "2026-12-02",
+              "priority": "Strategic",
+              "url": "https://www.elorafergustoday.com/local-news/centre-wellingtons-one-year-moratorium-on-data-centres-being-appealed-13079070",
+              "verifiedAt": "2026-12-03T10:01:54.464Z",
+              "source": "EloraFergusToday (Local Journalism Initiative)",
+              "title": "Le moratoire de Centre Wellington sur les centres de données fait l’objet d’un appel",
+              "category": "Capacité et infrastructures",
+              "what": "Le 2 décembre, la presse locale a signalé un appel devant le Tribunal ontarien de l’aménagement du territoire concernant une propriété à Fergus associée à un projet d’installation canadienne de calcul souverain pour l’IA. En septembre, la municipalité a adopté une restriction d’un an visant l’aménagement de centres de données dans les zones industrielles.",
+              "why": "Analyse du portefeuille : les différends en matière d’aménagement municipal peuvent retarder la mise à disposition de capacité et accroître l’incertitude entourant les engagements des fournisseurs.",
+              "takeaway": "Exiger des preuves des autorisations d’aménagement et des jalons réalistes de mise en service avant de comptabiliser la capacité projetée.",
+              "executiveSummary": {
+                "overview": "Le 2 décembre, EloraFergusToday a signalé qu’une contestation de la restriction temporaire de Centre Wellington figurait au registre des dossiers du Tribunal ontarien de l’aménagement du territoire. Le dossier concerne la propriété de Fergus appartenant à SPUR Innovation, qui a présenté publiquement un projet d’installation canadienne de calcul souverain pour l’IA. Le 24 août, le conseil municipal avait demandé une étude d’aménagement portant sur les répercussions liées à l’électricité, à l’eau, au bruit et à la lumière. En septembre, le Wellington Advertiser a confirmé l’adoption de la restriction temporaire et décrit un projet de 10 MW.",
+                "keyPoints": [
+                  "L’appel signalé concerne la propriété associée au projet d’installation de calcul à Fergus.",
+                  "La restriction provisoire adoptée en septembre vise les centres de données en zone industrielle pour une période initiale d’un an.",
+                  "L’étude municipale porte notamment sur l’énergie, l’eau et les répercussions sur la collectivité."
+                ],
+                "implications": "La planification de la capacité d’hébergement gouvernementale devrait suivre des jalons distincts pour les autorisations d’aménagement, la disponibilité électrique, le financement, la construction et l’acceptation opérationnelle. Les prévisions d’approvisionnement peuvent distinguer la capacité existante de celle qui demeure assujettie à des conditions réglementaires. Le différend local illustre aussi l’importance d’intégrer les exigences communautaires et environnementales à la diligence raisonnable auprès des fournisseurs, en complément des critères techniques et de sécurité.",
+                "watch": "Surveiller la désignation d’un responsable du dossier au Tribunal, les décisions subséquentes, l’étude municipale ainsi que les preuves de financement et de disponibilité des services publics.",
+                "caveat": "L’appel est rapporté par la presse locale; le registre du Tribunal n’a pas été consulté directement. L’identité de l’appelant et l’issue demeurent à confirmer. Contexte antérieur : https://www.centrewellington.ca/news/posts/strategic-decisions-of-council-august-24-2026/ et https://www.wellingtonadvertiser.com/centre-wellington-officially-halts-data-centre-development/ ."
+              }
+            }
+          ],
+          "radar": [
+            {
+              "published": "2026-12-02",
+              "priority": "Watch",
+              "url": "https://www.youtube.com/watch?v=w5KHa6mhbLs",
+              "verifiedAt": "2026-12-03T10:01:54.464Z",
+              "source": "Radio-Canada",
+              "title": "Radio-Canada examine le développement des centres de données au Canada",
+              "detail": "Un reportage des Décrypteurs du 2 décembre examine les ambitions de l’Alberta, l’opposition locale à Olds et un exemple d’OVH au Québec. La description de l’émission situe les enjeux communautaires et énergétiques; aucun nouvel engagement de capacité n’est établi."
+            }
+          ],
+          "signals": [],
+          "question": "Quels jalons municipaux, énergétiques et financiers une installation d’hébergement projetée devrait-elle franchir avant que sa capacité soit intégrée aux prévisions fermes de livraison ?",
+          "editorialNote": "Les recherches en anglais et en français dans les sources publiques ont porté sur le nuage, les infrastructures d’IA, la sauvegarde et la cybersécurité au Canada et à l’étranger, sur une période de sept jours. L’appel ontarien vient d’être signalé; les décisions municipales antérieures servent de contexte. Les modules externes étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-03T10:01:54.464Z"
+      }
+    },
+    {
       "id": "2026-12-02",
       "date": "2026-12-02",
       "coverageStart": "2026-12-01T00:00:00Z",
@@ -402,128 +524,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-11-29T09:59:19.541Z"
-      }
-    },
-    {
-      "id": "2026-11-28",
-      "date": "2026-11-28",
-      "coverageStart": "2026-11-26T22:00:00Z",
-      "coverageEnd": "2026-11-28T10:00:53.174Z",
-      "generatedAt": "2026-11-28T10:00:53.174Z",
-      "publishedAt": "2026-11-28T10:00:53.174Z",
-      "readMinutes": 3,
-      "day": "Saturday",
-      "coverage": "November 26–28, 2026",
-      "headline": "Sovereign AI platforms extend governance into private infrastructure",
-      "deck": "Newly identified Cloudera capabilities bring data governance and locally deployed AI together, while Canadian technology leaders advocate for domestic data centre capacity.",
-      "bigPicture": [
-        {
-          "title": "Platform sovereignty requires operational evidence",
-          "detail": "Private AI platform evaluations should test data access, disconnected operation and dependencies across the entire service lifecycle."
-        }
-      ],
-      "reads": [
-        {
-          "source": "Cloudera",
-          "published": "2026-11-24",
-          "priority": "Strategic",
-          "url": "https://www.cloudera.com/about/news-and-blogs/press-releases/2026-11-24-cloudera-launches-digital-sovereignty-solution-that-gives-enterprises-control-of-data-and-ai-across-the-entire-lifecycle.html",
-          "verifiedAt": "2026-11-28T10:00:53.174Z",
-          "title": "Cloudera launches sovereign data and AI solution",
-          "category": "Architecture and sovereign AI",
-          "what": "Cloudera announced its digital sovereignty offering on November 24. November 27 ChannelPro coverage describes the combination of its hybrid data platform and Mistral models, with proposed deployments on private infrastructure and in disconnected environments.",
-          "why": "A common governance layer could simplify the delivery of managed AI services across government-controlled infrastructure, subject to security assessment and operational testing.",
-          "takeaway": "Evaluate disconnected lifecycle management, access controls and portability as explicit platform acceptance criteria.",
-          "executiveSummary": {
-            "overview": "Cloudera announced a packaged sovereignty offering combining its existing data platform components with Mistral model capabilities. The announcement targets organizations that need to choose where data processing and AI workloads execute. ChannelPro reported on the launch on November 27: https://www.itpro.com/it-infrastructure/cloud-computing/cloudera-targets-data-and-ai-control-with-new-digital-sovereignty-services",
-            "keyPoints": [
-              "The vendor describes deployment options spanning private data centres, sovereign cloud infrastructure and air-gapped environments.",
-              "The offering combines data governance and model execution, including local customization of open-weight Mistral models.",
-              "Cloudera initially emphasizes European partners and plans to expand its partner network internationally."
-            ],
-            "implications": "For government private cloud, this is a useful architectural benchmark for managed data and AI services. Evaluation should include the identity system, model repository, software supply chain and the ability to recover the platform without external services. A shared governance layer may reduce duplicated integration work across tenants, provided isolation and administrative responsibilities are demonstrable.",
-            "watch": "Seek supported deployment matrices, licensing terms, offline update procedures, recovery test results and evidence of Canadian operational support. Assess the cost of maintaining the platform over several years, including specialist staffing and model updates.",
-            "caveat": "The November 24 release is a vendor announcement newly identified in this edition. ChannelPro corroborates the announcement, largely relying on vendor statements. Neither source establishes Canadian government security authorization, independent performance results or proven disconnected operation."
-          }
-        }
-      ],
-      "radar": [
-        {
-          "title": "Canadian technology leaders call for domestic data centre investment",
-          "source": "Mon Carnet",
-          "published": "2026-11-27",
-          "priority": "Watch",
-          "url": "https://moncarnet.com/2026/11/27/centres-de-donnees-35-dirigeants-canadiens-reclament-des-infrastructures-au-pays/",
-          "verifiedAt": "2026-11-28T10:00:53.174Z",
-          "detail": "French-language reporting describes an open letter from 35 technology leaders advocating domestic infrastructure. This is industry advocacy; no new capacity commitment is established."
-        }
-      ],
-      "signals": [],
-      "question": "What evidence should a managed sovereign AI platform provide to demonstrate that it can be maintained and recovered without external connectivity?",
-      "editorialNote": "English and French public-source searches covered Canadian capacity, sovereign AI, private cloud and international platform developments through 06:00 Atlantic on November 28. The Cloudera announcement predates the normal window and is included because of fresh November 27 coverage. Live plugin skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-11-28",
-          "date": "2026-11-28",
-          "coverageStart": "2026-11-26T22:00:00Z",
-          "coverageEnd": "2026-11-28T10:00:53.174Z",
-          "generatedAt": "2026-11-28T10:00:53.174Z",
-          "publishedAt": "2026-11-28T10:00:53.174Z",
-          "readMinutes": 3,
-          "day": "Samedi",
-          "coverage": "26 au 28 novembre 2026",
-          "headline": "Les plateformes d’IA souveraine étendent la gouvernance aux infrastructures privées",
-          "deck": "Les fonctionnalités de Cloudera nouvellement recensées réunissent la gouvernance des données et l’IA déployée localement, tandis que des dirigeants canadiens du secteur technologique réclament davantage de centres de données au pays.",
-          "bigPicture": [
-            {
-              "title": "La souveraineté des plateformes exige des preuves opérationnelles",
-              "detail": "L’évaluation des plateformes d’IA privée devrait porter sur l’accès aux données, le fonctionnement sans connexion externe et les dépendances tout au long du cycle de vie des services."
-            }
-          ],
-          "reads": [
-            {
-              "source": "Cloudera",
-              "published": "2026-11-24",
-              "priority": "Strategic",
-              "url": "https://www.cloudera.com/about/news-and-blogs/press-releases/2026-11-24-cloudera-launches-digital-sovereignty-solution-that-gives-enterprises-control-of-data-and-ai-across-the-entire-lifecycle.html",
-              "verifiedAt": "2026-11-28T10:00:53.174Z",
-              "title": "Cloudera lance une solution souveraine de données et d’IA",
-              "category": "Architecture et IA souveraine",
-              "what": "Cloudera a annoncé son offre de souveraineté numérique le 24 novembre. Un article de ChannelPro du 27 novembre décrit l’intégration de sa plateforme de données hybride et des modèles Mistral, ainsi que les possibilités de déploiement sur des infrastructures privées et dans des environnements isolés.",
-              "why": "Une couche de gouvernance commune pourrait simplifier la prestation de services d’IA gérés sur les infrastructures sous contrôle gouvernemental, sous réserve d’une évaluation de sécurité et d’essais opérationnels.",
-              "takeaway": "Intégrer la gestion du cycle de vie sans connexion externe, les contrôles d’accès et la portabilité aux critères d’acceptation de la plateforme.",
-              "executiveSummary": {
-                "overview": "Cloudera a annoncé une offre intégrée de souveraineté qui combine les composants de sa plateforme de données et les fonctionnalités des modèles Mistral. Elle vise les organisations qui doivent choisir où s’effectuent le traitement des données et l’exécution des charges de travail d’IA. ChannelPro a couvert le lancement le 27 novembre : https://www.itpro.com/it-infrastructure/cloud-computing/cloudera-targets-data-and-ai-control-with-new-digital-sovereignty-services",
-                "keyPoints": [
-                  "Le fournisseur décrit des possibilités de déploiement dans des centres de données privés, des infrastructures infonuagiques souveraines et des environnements isolés des réseaux externes.",
-                  "L’offre combine la gouvernance des données et l’exécution des modèles, dont la personnalisation locale des modèles Mistral à poids ouverts.",
-                  "Cloudera privilégie initialement les partenaires européens et prévoit élargir son réseau de partenaires à l’échelle internationale."
-                ],
-                "implications": "Pour le nuage privé gouvernemental, cette offre constitue un point de comparaison architectural pour les services gérés de données et d’IA. L’évaluation devrait couvrir le système d’identité, le dépôt de modèles, la chaîne d’approvisionnement logicielle et la capacité de rétablir la plateforme sans services externes. Une couche de gouvernance commune pourrait réduire les travaux d’intégration redondants entre les locataires, pourvu que l’isolation et les responsabilités administratives puissent être démontrées.",
-                "watch": "Obtenir les matrices de déploiement prises en charge, les modalités de licence, les procédures de mise à jour hors ligne, les résultats des essais de rétablissement et les preuves de soutien opérationnel au Canada. Évaluer les coûts de maintien sur plusieurs années, notamment les ressources spécialisées et les mises à jour des modèles.",
-                "caveat": "Le communiqué du 24 novembre est une annonce du fournisseur nouvellement recensée. ChannelPro confirme l’annonce en s’appuyant principalement sur les déclarations du fournisseur. Ces sources n’établissent ni une autorisation de sécurité gouvernementale canadienne, ni des résultats de rendement indépendants, ni un fonctionnement isolé éprouvé."
-              }
-            }
-          ],
-          "radar": [
-            {
-              "title": "Des dirigeants canadiens du secteur technologique réclament des investissements dans les centres de données au pays",
-              "source": "Mon Carnet",
-              "published": "2026-11-27",
-              "priority": "Watch",
-              "url": "https://moncarnet.com/2026/11/27/centres-de-donnees-35-dirigeants-canadiens-reclament-des-infrastructures-au-pays/",
-              "verifiedAt": "2026-11-28T10:00:53.174Z",
-              "detail": "Un article francophone présente une lettre ouverte de 35 dirigeants du secteur technologique qui réclament des infrastructures au pays. Il s’agit d’une démarche de représentation de l’industrie; aucun nouvel engagement de capacité n’est établi."
-            }
-          ],
-          "signals": [],
-          "question": "Quelles preuves une plateforme d’IA souveraine gérée devrait-elle fournir pour démontrer qu’elle peut être entretenue et rétablie sans connexion externe ?",
-          "editorialNote": "Les recherches dans les sources publiques anglophones et francophones ont porté sur la capacité canadienne, l’IA souveraine, le nuage privé et les plateformes internationales jusqu’à 6 h, heure de l’Atlantique, le 28 novembre. L’annonce de Cloudera précède la période habituelle et figure dans cette édition en raison de la couverture du 27 novembre. Les modules externes étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-11-28T10:00:53.174Z"
       }
     }
   ]
