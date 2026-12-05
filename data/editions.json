@@ -1,6 +1,110 @@
 {
   "editions": [
     {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "coverageStart": "2026-12-03T22:04:34.109Z",
+      "coverageEnd": "2026-12-05T10:04:34.109Z",
+      "generatedAt": "2026-12-05T10:04:34.109Z",
+      "publishedAt": "2026-12-05T10:04:34.109Z",
+      "readMinutes": 3,
+      "radar": [],
+      "signals": [],
+      "day": "Saturday",
+      "coverage": "December 3–5, 2026; seven-day lookback",
+      "headline": "HPE outlines local cloud operations and isolated recovery options",
+      "deck": "A December 2 announcement, followed by trade coverage, sets out new options for disconnected management and recovery. The story was not published in the existing archive.",
+      "bigPicture": [
+        {
+          "title": "Operational independence requires lifecycle testing",
+          "detail": "Evaluate provisioning, maintenance, telemetry and recovery under disconnected conditions."
+        }
+      ],
+      "reads": [
+        {
+          "source": "HPE",
+          "published": "2026-12-02",
+          "priority": "Strategic",
+          "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-strengthens-sovereign-cloud-control-from-deployment-to-recovery.html",
+          "verifiedAt": "2026-12-05T10:04:34.109Z",
+          "title": "HPE expands sovereign private cloud capabilities",
+          "category": "Architecture and resilience",
+          "what": "HPE announced local cloud management options, infrastructure attestation and isolated recovery capabilities on December 2. Its schedule includes an air-gapped PC3000 offering in January 2027 and on-premises OpsRamp in the first quarter of 2027.",
+          "why": "These options could support locally administered services and reduce external management dependencies, subject to validation.",
+          "takeaway": "Require demonstrations of disconnected management and recovery before accepting sovereignty claims.",
+          "executiveSummary": {
+            "overview": "HPE's December 2 announcement at Discover Barcelona describes a broader set of options for locally administered cloud infrastructure. Trade coverage by StorageReview and DQ Channels describes the same product direction. The announcement is relevant to service providers designing private cloud services for regulated customers, particularly where administrative access, operational information and recovery copies must remain within a defined boundary.",
+            "keyPoints": [
+              "The provider software supports local provisioning, tenant management and customer self-service according to HPE.",
+              "The announced attestation capability links infrastructure verification to release of customer-controlled encryption keys.",
+              "The vendor schedules disconnected PC3000 availability for January 2027 and local OpsRamp for the first quarter of 2027.",
+              "The new recovery offerings include multitenant recovery services and an isolated StoreOnce recovery vault."
+            ],
+            "implications": "Portfolio analysis: procurement and architecture teams can translate these capabilities into testable service requirements. A representative acceptance exercise could remove external connectivity, provision a workload, verify local identity and key management, apply an approved update and restore a protected workload. The exercise should document which activities require vendor intervention and whether the service can meet its recovery objectives during the disruption. Commercial evaluation should include staffing, licensing, support and the cost of maintaining isolated environments over their useful life.",
+            "watch": "Track actual release dates, Canadian support arrangements, licensing dependencies, supported configurations and evidence from independent recovery tests. Compare the results with applicable security requirements and alternative platforms.",
+            "caveat": "Product claims and release dates originate with HPE; trade coverage is corroboration of the announcement, not independent testing. Canadian availability and government security authorization remain unverified. Further reading: https://www.storagereview.com/news/hpe-sovereign-cloud-air-gapped-private-cloud-pc3000-opsramp-storeonce-cyber-vault ."
+          }
+        }
+      ],
+      "question": "Which management and recovery functions must remain available when external connectivity is unavailable?",
+      "editorialNote": "English and French searches covered Canadian and international sovereign cloud, AI infrastructure, data centres and recovery, with a seven-day lookback. The December 2 HPE announcement is included because the December 4 edition was not committed; no missing edition is backfilled. Live skills were unavailable; embedded Quebec French guidance was used. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-05",
+          "date": "2026-12-05",
+          "coverageStart": "2026-12-03T22:04:34.109Z",
+          "coverageEnd": "2026-12-05T10:04:34.109Z",
+          "generatedAt": "2026-12-05T10:04:34.109Z",
+          "publishedAt": "2026-12-05T10:04:34.109Z",
+          "readMinutes": 3,
+          "radar": [],
+          "signals": [],
+          "day": "Samedi",
+          "coverage": "Du 3 au 5 décembre 2026; recherche rétrospective sur sept jours",
+          "headline": "HPE présente des options de gestion infonuagique locale et de reprise isolée",
+          "deck": "Une annonce du 2 décembre, suivie d’articles spécialisés, présente de nouvelles options de gestion sans connexion externe et de reprise. Le sujet ne figure pas dans les archives existantes.",
+          "bigPicture": [
+            {
+              "title": "L’autonomie opérationnelle exige des essais sur tout le cycle de vie",
+              "detail": "Évaluer le provisionnement, la maintenance, la télémétrie et la reprise sans connexion externe."
+            }
+          ],
+          "reads": [
+            {
+              "source": "HPE",
+              "published": "2026-12-02",
+              "priority": "Strategic",
+              "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-strengthens-sovereign-cloud-control-from-deployment-to-recovery.html",
+              "verifiedAt": "2026-12-05T10:04:34.109Z",
+              "title": "HPE élargit ses capacités de nuage privé souverain",
+              "category": "Architecture et résilience",
+              "what": "Le 2 décembre, HPE a annoncé des options de gestion locale, d’attestation de l’infrastructure et de reprise isolée. Le calendrier prévoit une version isolée du réseau de PC3000 en janvier 2027 et une version locale d’OpsRamp au premier trimestre de 2027.",
+              "why": "Ces options pourraient faciliter l’administration locale des services et réduire les dépendances externes de gestion, sous réserve de validation.",
+              "takeaway": "Exiger des démonstrations de gestion et de reprise sans connexion externe avant d’accepter les affirmations de souveraineté.",
+              "executiveSummary": {
+                "overview": "L’annonce de HPE du 2 décembre à Discover Barcelona présente de nouvelles options d’administration locale des infrastructures infonuagiques. Les publications spécialisées StorageReview et DQ Channels décrivent la même orientation. L’annonce concerne les fournisseurs qui conçoivent des services de nuage privé pour des clients réglementés, notamment lorsque les accès administratifs, les données opérationnelles et les copies de reprise doivent demeurer dans un périmètre défini.",
+                "keyPoints": [
+                  "Selon HPE, le logiciel destiné aux fournisseurs permet le provisionnement local, la gestion des locataires et le libre-service.",
+                  "La fonction d’attestation annoncée lie la vérification de l’infrastructure à la libération des clés de chiffrement contrôlées par le client.",
+                  "HPE prévoit la disponibilité de PC3000 isolé du réseau en janvier 2027 et d’OpsRamp local au premier trimestre de 2027.",
+                  "Les nouvelles options comprennent des services de reprise multilocataires et un coffre-fort de reprise StoreOnce isolé."
+                ],
+                "implications": "Analyse du portefeuille : les équipes d’approvisionnement et d’architecture peuvent convertir ces capacités en exigences de service vérifiables. Un essai d’acceptation représentatif pourrait couper la connectivité externe, provisionner une charge de travail, vérifier la gestion locale des identités et des clés, appliquer une mise à jour approuvée et restaurer une charge protégée. L’essai devrait documenter les activités nécessitant l’intervention du fournisseur et vérifier le respect des objectifs de reprise pendant la perturbation. L’évaluation commerciale devrait inclure les effectifs, les licences, le soutien et les coûts de maintien des environnements isolés durant leur vie utile.",
+                "watch": "Suivre les dates de disponibilité réelles, les modalités de soutien au Canada, les dépendances de licences, les configurations prises en charge et les résultats d’essais indépendants de reprise. Comparer ces résultats aux exigences de sécurité applicables et aux autres plateformes.",
+                "caveat": "Les affirmations et les dates proviennent de HPE; la presse spécialisée confirme l’annonce sans constituer un essai indépendant. La disponibilité au Canada et l’autorisation de sécurité gouvernementale restent à vérifier. Pour en savoir plus : https://www.storagereview.com/news/hpe-sovereign-cloud-air-gapped-private-cloud-pc3000-opsramp-storeonce-cyber-vault ."
+              }
+            }
+          ],
+          "question": "Quelles fonctions de gestion et de reprise doivent demeurer accessibles en l’absence de connectivité externe ?",
+          "editorialNote": "Les recherches en anglais et en français ont porté sur le nuage souverain, les infrastructures d’IA, les centres de données et la reprise au Canada et à l’étranger, sur sept jours. L’annonce de HPE du 2 décembre est incluse puisque l’édition du 4 décembre n’a pas été publiée dans le dépôt; aucune édition manquante n’est ajoutée rétroactivement. Les modules externes étaient indisponibles; les consignes intégrées de français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-05T10:04:34.109Z"
+      }
+    },
+    {
       "id": "2026-12-03",
       "date": "2026-12-03",
       "coverageStart": "2026-12-01T22:00:00Z",
@@ -378,152 +482,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-01T09:58:39.137Z"
-      }
-    },
-    {
-      "id": "2026-11-30",
-      "date": "2026-11-30",
-      "coverageStart": "2026-11-28T22:00:00Z",
-      "coverageEnd": "2026-11-30T10:05:19.497Z",
-      "generatedAt": "2026-11-30T10:05:19.497Z",
-      "publishedAt": "2026-11-30T10:05:19.497Z",
-      "readMinutes": 3,
-      "day": "Monday",
-      "coverage": "November 28–30, 2026; seven-day lookback",
-      "headline": "Spain’s Indra puts sovereign AI integration at the centre of its growth plan",
-      "deck": "A newly identified European strategy illustrates how locally operated AI infrastructure and third-party models can support critical-sector services.",
-      "bigPicture": [
-        {
-          "title": "Control of the integration layer",
-          "detail": "Hosting providers should assess model portability and operational dependencies alongside infrastructure ownership."
-        }
-      ],
-      "reads": [
-        {
-          "source": "Indra Group",
-          "published": "2026-11-25",
-          "priority": "Strategic",
-          "url": "https://www.indragroup.com/en/news/indra-group-takes-a-leap-into-the-future-and-doubles-in-size-as-a-global-leader-of-dual-use-technologies-for-critical-industries-by-connecting-its-capabilities-and-enhancing-them-with-indramind",
-          "verifiedAt": "2026-11-30T10:05:19.497Z",
-          "title": "Indra makes IndraMind central to Forward2030",
-          "category": "Sovereign AI and architecture",
-          "what": "On November 25, Indra presented its Forward2030 strategy, identifying IndraMind as a shared sovereign AI and integration capability across its businesses. Its earlier May agreement with Canadian model developer Cohere provides context for this approach.",
-          "why": "Portfolio assessment: separating model supply from infrastructure operation could provide more options for Canadian-controlled hosting and managed AI services.",
-          "takeaway": "Define acceptance criteria for model replacement, local administration and recovery of the integration platform.",
-          "executiveSummary": {
-            "overview": "Indra’s November 25 investor announcement positions IndraMind as a shared capability for its critical-sector businesses. The Spanish company intends to expand the platform internationally. Its May memorandum with Cohere describes a division of responsibilities involving infrastructure, data management and language models. Financial Times coverage on November 26 describes Indra’s use of third-party models on its own computing infrastructure. Euronews independently covered the strategic plan on November 25.",
-            "keyPoints": [
-              "Indra identifies sovereign AI and integration as cross-cutting capabilities in its Forward2030 plan.",
-              "The May memorandum with Cohere envisages collaboration in Spain, Canada and Europe.",
-              "The company reports a €400 million IndraMind order backlog and contracts for eight of its 15 developed solutions."
-            ],
-            "implications": "For Canadian sovereign private cloud, this provides a useful architecture example. A locally administered integration platform could support several model suppliers and reduce migration friction. Service design should specify who controls model updates, identity, telemetry, configuration and recovery. These are analytical considerations, not established properties of the Indra offering.",
-            "watch": "Look for concrete Canadian deployments, contractual support arrangements, documented model substitution tests and evidence of recovery without external services.",
-            "caveat": "The strategic plan and backlog are company-reported. The earlier memorandum does not establish a Canadian hosting contract, security authorization or operational readiness. Supporting sources: https://www.indragroup.com/en/news/indra-group-joins-forces-with-cohere-to-drive-international-cooperation-in-sovereign-ai-between-spain-and-canada and https://www.euronews.com/2026/11/25/indra-presents-forward2030-plan-to-exceed-12bn-in-revenue-and-more-than-double-size-by-203 . Financial Times coverage: https://www.ft.com/content/05d6c6b6-80ce-4331-9bed-5835991fba2e ."
-          }
-        }
-      ],
-      "radar": [],
-      "signals": [],
-      "question": "Which model and integration dependencies should be tested during sovereign AI platform acceptance?",
-      "editorialNote": "English and French searches covered Canadian and international sovereign cloud, AI compute, data centres and cybersecurity through the morning of November 30. The November 25 strategy was newly identified in the seven-day lookback; no newer qualifying Canadian announcement was found. Live skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-11-30",
-          "date": "2026-11-30",
-          "coverageStart": "2026-11-28T22:00:00Z",
-          "coverageEnd": "2026-11-30T10:05:19.497Z",
-          "generatedAt": "2026-11-30T10:05:19.497Z",
-          "publishedAt": "2026-11-30T10:05:19.497Z",
-          "readMinutes": 3,
-          "day": "Lundi",
-          "coverage": "28 au 30 novembre 2026; recherche rétrospective sur sept jours",
-          "headline": "L’entreprise espagnole Indra place l’intégration de l’IA souveraine au cœur de son plan de croissance",
-          "deck": "Une stratégie européenne nouvellement repérée illustre comment une infrastructure d’IA exploitée localement et des modèles de fournisseurs tiers peuvent soutenir les services des secteurs critiques.",
-          "bigPicture": [
-            {
-              "title": "Maîtrise de la couche d’intégration",
-              "detail": "Les fournisseurs de services d’hébergement devraient évaluer la portabilité des modèles et les dépendances opérationnelles ainsi que la propriété de l’infrastructure."
-            }
-          ],
-          "reads": [
-            {
-              "source": "Indra Group",
-              "published": "2026-11-25",
-              "priority": "Strategic",
-              "url": "https://www.indragroup.com/en/news/indra-group-takes-a-leap-into-the-future-and-doubles-in-size-as-a-global-leader-of-dual-use-technologies-for-critical-industries-by-connecting-its-capabilities-and-enhancing-them-with-indramind",
-              "verifiedAt": "2026-11-30T10:05:19.497Z",
-              "title": "Indra place IndraMind au cœur de Forward2030",
-              "category": "IA souveraine et architecture",
-              "what": "Le 25 novembre, Indra a présenté sa stratégie Forward2030, qui fait d’IndraMind une capacité commune d’IA souveraine et d’intégration pour ses activités. Son entente conclue en mai avec Cohere, développeur canadien de modèles, éclaire cette approche.",
-              "why": "Analyse du portefeuille : la séparation de la fourniture des modèles et de l’exploitation de l’infrastructure pourrait élargir les possibilités d’hébergement sous contrôle canadien et de services d’IA gérés.",
-              "takeaway": "Définir des critères d’acceptation pour le remplacement des modèles, l’administration locale et le rétablissement de la plateforme d’intégration.",
-              "executiveSummary": {
-                "overview": "Dans sa présentation aux investisseurs du 25 novembre, Indra fait d’IndraMind une capacité commune à ses activités dans les secteurs critiques. L’entreprise espagnole entend déployer cette plateforme à l’international. Son protocole d’entente de mai avec Cohere prévoit une répartition des responsabilités liées à l’infrastructure, à la gestion des données et aux modèles de langage. Le Financial Times a décrit le 26 novembre l’utilisation de modèles de fournisseurs tiers sur l’infrastructure informatique d’Indra. Euronews a également couvert le plan stratégique le 25 novembre.",
-                "keyPoints": [
-                  "Indra fait de l’IA souveraine et de l’intégration des capacités transversales de son plan Forward2030.",
-                  "Le protocole d’entente de mai avec Cohere prévoit une collaboration en Espagne, au Canada et en Europe.",
-                  "L’entreprise fait état d’un carnet de commandes de 400 millions d’euros pour IndraMind et de contrats pour huit des quinze solutions développées."
-                ],
-                "implications": "Cette approche constitue un exemple d’architecture pertinent pour le nuage privé souverain canadien. Une plateforme d’intégration administrée localement pourrait prendre en charge plusieurs fournisseurs de modèles et faciliter les migrations. La conception des services devrait préciser qui contrôle les mises à jour, les identités, la télémétrie, la configuration et le rétablissement. Il s’agit de pistes d’analyse; ces caractéristiques de l’offre d’Indra restent à démontrer.",
-                "watch": "Surveiller les déploiements concrets au Canada, les modalités contractuelles de soutien, les essais documentés de remplacement des modèles et les preuves de rétablissement sans services externes.",
-                "caveat": "Le plan stratégique et le carnet de commandes sont déclarés par l’entreprise. Le protocole d’entente antérieur ne confirme aucun contrat d’hébergement canadien, aucune autorisation de sécurité ni aucun état de préparation opérationnelle. Sources complémentaires : https://www.indragroup.com/en/news/indra-group-joins-forces-with-cohere-to-drive-international-cooperation-in-sovereign-ai-between-spain-and-canada et https://www.euronews.com/2026/11/25/indra-presents-forward2030-plan-to-exceed-12bn-in-revenue-and-more-than-double-size-by-203 . Financial Times : https://www.ft.com/content/05d6c6b6-80ce-4331-9bed-5835991fba2e ."
-              }
-            }
-          ],
-          "radar": [],
-          "signals": [],
-          "question": "Quelles dépendances liées aux modèles et à l’intégration devraient être mises à l’épreuve lors de l’acceptation d’une plateforme d’IA souveraine ?",
-          "editorialNote": "Les recherches en anglais et en français ont porté sur le nuage souverain, la capacité de calcul pour l’IA, les centres de données et la cybersécurité au Canada et à l’étranger jusqu’au matin du 30 novembre. La stratégie du 25 novembre a été nouvellement repérée dans la recherche rétrospective sur sept jours; aucune annonce canadienne plus récente répondant aux critères n’a été relevée. Les modules externes étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-11-30T10:05:19.497Z"
-      }
-    },
-    {
-      "id": "2026-11-29",
-      "date": "2026-11-29",
-      "coverageStart": "2026-11-27T22:00:00Z",
-      "coverageEnd": "2026-11-29T09:59:19.541Z",
-      "generatedAt": "2026-11-29T09:59:19.541Z",
-      "publishedAt": "2026-11-29T09:59:19.541Z",
-      "readMinutes": 1,
-      "bigPicture": [],
-      "reads": [],
-      "radar": [],
-      "signals": [],
-      "day": "Sunday",
-      "coverage": "November 27–29, 2026",
-      "headline": "No material developments today",
-      "deck": "English and French public-source searches identified no sufficiently verified new developments meeting today's editorial threshold for sovereign and private cloud.",
-      "question": "How should sovereign cloud service acceptance tests demonstrate that recovery remains possible when external identity and licensing services are unavailable?",
-      "editorialNote": "Searches through the morning of November 29 covered Canadian and international sovereign AI, private cloud, data centre capacity and cybersecurity, with a seven-day lookback. Results included older announcements, market forecasts and commentary without sufficiently corroborated new developments. Live plugin skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-11-29",
-          "date": "2026-11-29",
-          "coverageStart": "2026-11-27T22:00:00Z",
-          "coverageEnd": "2026-11-29T09:59:19.541Z",
-          "generatedAt": "2026-11-29T09:59:19.541Z",
-          "publishedAt": "2026-11-29T09:59:19.541Z",
-          "readMinutes": 1,
-          "bigPicture": [],
-          "reads": [],
-          "radar": [],
-          "signals": [],
-          "day": "Dimanche",
-          "coverage": "27 au 29 novembre 2026",
-          "headline": "Aucun développement important aujourd’hui",
-          "deck": "Les recherches dans les sources publiques anglophones et francophones n’ont relevé aucun nouveau développement suffisamment vérifié répondant aux critères éditoriaux du jour pour le nuage souverain et privé.",
-          "question": "Comment les essais d’acceptation des services infonuagiques souverains devraient-ils démontrer que le rétablissement demeure possible lorsque les services externes de gestion des identités et des licences sont indisponibles ?",
-          "editorialNote": "Les recherches effectuées jusqu’au matin du 29 novembre ont porté sur l’IA souveraine, le nuage privé, la capacité des centres de données et la cybersécurité au Canada et à l’étranger, sur une période de sept jours. Les résultats comprenaient des annonces antérieures, des prévisions de marché et des commentaires sans nouveaux développements suffisamment corroborés. Les modules externes étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-11-29T09:59:19.541Z"
       }
     }
   ]
