@@ -1,6 +1,50 @@
 {
   "editions": [
     {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "coverageStart": "2026-12-04T22:00:07Z",
+      "coverageEnd": "2026-12-06T10:00:07Z",
+      "generatedAt": "2026-12-06T10:00:07Z",
+      "publishedAt": "2026-12-06T10:00:07Z",
+      "readMinutes": 1,
+      "bigPicture": [],
+      "reads": [],
+      "radar": [],
+      "signals": [],
+      "day": "Sunday",
+      "coverage": "December 4–6, 2026; seven-day lookback",
+      "headline": "No material developments today",
+      "deck": "English and French public-source searches identified no sufficiently substantiated new development warranting a story today.",
+      "question": "What evidence demonstrates that a provider can maintain essential services without relying on an external management plane?",
+      "editorialNote": "December 6 searches covered Canadian and international sovereign cloud, AI infrastructure, data centres and recovery over seven days. Results included previously covered announcements and older policy material. Live skills were unavailable; embedded Quebec French guidance was used. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-06",
+          "date": "2026-12-06",
+          "coverageStart": "2026-12-04T22:00:07Z",
+          "coverageEnd": "2026-12-06T10:00:07Z",
+          "generatedAt": "2026-12-06T10:00:07Z",
+          "publishedAt": "2026-12-06T10:00:07Z",
+          "readMinutes": 1,
+          "bigPicture": [],
+          "reads": [],
+          "radar": [],
+          "signals": [],
+          "day": "Dimanche",
+          "coverage": "Du 4 au 6 décembre 2026; recherche rétrospective sur sept jours",
+          "headline": "Aucun développement majeur aujourd’hui",
+          "deck": "Les recherches publiques en anglais et en français n’ont révélé aucun nouveau développement suffisamment étayé pour justifier un article aujourd’hui.",
+          "question": "Quels éléments de preuve permettent de confirmer qu’un fournisseur peut maintenir ses services essentiels sans dépendre d’un plan de gestion externe ?",
+          "editorialNote": "Les recherches du 6 décembre ont porté sur le nuage souverain, les infrastructures d’IA, les centres de données et la reprise au Canada et à l’étranger, sur sept jours. Les résultats comprenaient des annonces déjà traitées et des politiques antérieures. Les modules externes étaient indisponibles; les consignes intégrées de français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-06T10:00:07Z"
+      }
+    },
+    {
       "id": "2026-12-05",
       "date": "2026-12-05",
       "coverageStart": "2026-12-03T22:04:34.109Z",
@@ -380,108 +424,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-02T09:56:51.765Z"
-      }
-    },
-    {
-      "id": "2026-12-01",
-      "date": "2026-12-01",
-      "coverageStart": "2026-11-30T00:00:00Z",
-      "coverageEnd": "2026-12-01T09:58:39.137Z",
-      "generatedAt": "2026-12-01T09:58:39.137Z",
-      "publishedAt": "2026-12-01T09:58:39.137Z",
-      "readMinutes": 3,
-      "day": "Tuesday",
-      "coverage": "November 29–December 1, 2026; seven-day lookback",
-      "headline": "Federal cyber incident underscores the need for rapid containment and recovery",
-      "deck": "Ottawa has disclosed suspected AI-assisted unauthorized network activity and warned of precautionary interruptions to public services.",
-      "bigPicture": [
-        {
-          "title": "Recovery readiness is a service requirement",
-          "detail": "Hosting service design should account for emergency patching, isolation and verified restoration within agreed service objectives."
-        }
-      ],
-      "reads": [
-        {
-          "published": "2026-11-30",
-          "priority": "Immediate",
-          "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
-          "verifiedAt": "2026-12-01T09:58:39.137Z",
-          "source": "Treasury Board of Canada Secretariat",
-          "title": "Federal government discloses suspected AI-assisted cyber activity",
-          "category": "Security and resilience",
-          "what": "On November 30, the federal Chief Information Officer’s office disclosed unauthorized network activity detected over several weeks, apparently involving AI-enabled tools. Global Affairs Canada separately confirmed a breach involving its online export controls system, discovered November 25; services were restored November 28.",
-          "why": "Portfolio assessment: shorter response windows increase the importance of coordinated patching, workload isolation and tested recovery across hosting environments.",
-          "takeaway": "Review emergency maintenance authority, isolation procedures and evidence of secure restoration across hosting service boundaries.",
-          "executiveSummary": {
-            "overview": "The Treasury Board of Canada Secretariat disclosed an ongoing investigation on November 30 and indicated that some public services could be temporarily suspended for protective maintenance. A separate statement from Global Affairs Canada provides a concrete example of service disruption and restoration involving its export controls application. Reuters independently reported the federal disclosure on November 30. The Canadian Centre for Cyber Security has warned that automation can accelerate exploitation of existing weaknesses. The October 1 federal security policy implementation notice already calls for consistent baseline controls, remediation and rapid containment across cloud and on-premises environments.",
-            "keyPoints": [
-              "The federal government is investigating unauthorized network activity with suspected AI involvement.",
-              "Global Affairs Canada reported that its export controls application returned to service on November 28 following protective measures and testing.",
-              "The government has committed to notifying affected parties when it determines that their information was affected."
-            ],
-            "implications": "For sovereign private cloud services, the incident reinforces the need to establish operational responsibilities before an emergency. Hosting operators and application owners should agree on emergency change authority, isolation boundaries, recovery priorities and the evidence required to resume service. Portfolio planning should consider the staffing and automation needed to sustain timely security maintenance. Recovery exercises can measure the time required to restore a trusted service and verify dependencies on identity, management and backup systems. These are proposed service design considerations based on public reporting.",
-            "watch": "Monitor official updates on affected services, confirmed information exposure and any changes to federal security requirements. Assess whether subsequent public findings identify lessons for hosting service recovery.",
-            "caveat": "The investigation remains ongoing. Public statements do not establish the underlying hosting architecture, the full scope of compromise or the identity of the attackers. AI involvement is described as suspected. Supporting sources: https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html and https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294 ."
-          }
-        }
-      ],
-      "radar": [],
-      "signals": [],
-      "question": "What evidence should hosting operators and application owners require before restoring a service following a suspected compromise?",
-      "editorialNote": "English and French searches covered Canadian and international sovereign cloud, AI compute, infrastructure and cybersecurity through the morning of December 1. The federal disclosure was the strongest qualifying development. Live skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-01",
-          "date": "2026-12-01",
-          "coverageStart": "2026-11-30T00:00:00Z",
-          "coverageEnd": "2026-12-01T09:58:39.137Z",
-          "generatedAt": "2026-12-01T09:58:39.137Z",
-          "publishedAt": "2026-12-01T09:58:39.137Z",
-          "readMinutes": 3,
-          "day": "Mardi",
-          "coverage": "29 novembre au 1er décembre 2026; recherche rétrospective sur sept jours",
-          "headline": "Un cyberincident fédéral souligne la nécessité d’un confinement et d’un rétablissement rapides",
-          "deck": "Ottawa a signalé une activité non autorisée sur ses réseaux, vraisemblablement assistée par l’IA, et prévient que des services publics pourraient être interrompus par mesure de précaution.",
-          "bigPicture": [
-            {
-              "title": "La préparation au rétablissement est une exigence de service",
-              "detail": "La conception des services d’hébergement devrait prévoir l’application urgente de correctifs, l’isolement et le rétablissement vérifié selon les objectifs de service convenus."
-            }
-          ],
-          "reads": [
-            {
-              "published": "2026-11-30",
-              "priority": "Immediate",
-              "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html",
-              "verifiedAt": "2026-12-01T09:58:39.137Z",
-              "source": "Secrétariat du Conseil du Trésor du Canada",
-              "title": "Le gouvernement fédéral signale une cyberactivité vraisemblablement assistée par l’IA",
-              "category": "Sécurité et résilience",
-              "what": "Le 30 novembre, le Bureau du dirigeant principal de l’information du gouvernement fédéral a signalé une activité non autorisée détectée sur plusieurs semaines, vraisemblablement liée à des outils assistés par l’IA. Affaires mondiales Canada a confirmé séparément une atteinte à la sécurité de son système de contrôle des exportations en ligne, découverte le 25 novembre. Les services ont été rétablis le 28 novembre.",
-              "why": "Analyse du portefeuille : le raccourcissement des délais d’intervention accroît l’importance de la coordination des correctifs, de l’isolement des charges de travail et des essais de rétablissement dans les environnements d’hébergement.",
-              "takeaway": "Examiner les pouvoirs d’intervention pour la maintenance urgente, les procédures d’isolement et les preuves de rétablissement sécurisé entre les services d’hébergement.",
-              "executiveSummary": {
-                "overview": "Le Secrétariat du Conseil du Trésor du Canada a annoncé le 30 novembre qu’une enquête était en cours et que certains services publics pourraient être suspendus temporairement pour permettre des travaux de protection. Une déclaration distincte d’Affaires mondiales Canada fournit un exemple concret d’interruption et de rétablissement de son application de contrôle des exportations. Reuters a également couvert cette annonce le 30 novembre. Le Centre canadien pour la cybersécurité a averti que l’automatisation peut accélérer l’exploitation de faiblesses existantes. L’avis fédéral de mise en œuvre de la Politique sur la sécurité du 1er octobre exige déjà des mesures de sécurité de base cohérentes, la correction des lacunes et le confinement rapide dans les environnements infonuagiques et sur place.",
-                "keyPoints": [
-                  "Le gouvernement fédéral enquête sur une activité non autorisée qui pourrait avoir été assistée par l’IA.",
-                  "Affaires mondiales Canada indique que son application de contrôle des exportations a été remise en service le 28 novembre après des mesures de protection et des essais.",
-                  "Le gouvernement s’est engagé à aviser les parties concernées lorsqu’il établit que leurs renseignements ont été touchés."
-                ],
-                "implications": "Pour les services de nuage privé souverain, cet incident souligne la nécessité de définir les responsabilités opérationnelles avant une urgence. Les exploitants de services d’hébergement et les responsables des applications devraient convenir des pouvoirs de modification urgente, des limites d’isolement, des priorités de rétablissement et des preuves nécessaires à la remise en service. La planification du portefeuille devrait tenir compte des effectifs et de l’automatisation nécessaires à la maintenance de sécurité dans les délais requis. Les exercices de rétablissement peuvent mesurer le temps nécessaire pour restaurer un service fiable et vérifier les dépendances aux systèmes de gestion des identités, d’administration et de sauvegarde. Ces pistes de conception reposent sur les renseignements publics.",
-                "watch": "Surveiller les communications officielles concernant les services touchés, les atteintes confirmées aux renseignements et les changements aux exigences fédérales de sécurité. Examiner les leçons éventuelles des conclusions publiques pour le rétablissement des services d’hébergement.",
-                "caveat": "L’enquête se poursuit. Les déclarations publiques ne précisent ni l’architecture d’hébergement sous-jacente, ni l’étendue complète de l’atteinte, ni l’identité des auteurs. Le recours à l’IA demeure présumé. Sources complémentaires : https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html et https://www.investing.com/news/economy-news/canada-detects-aienabled-cyber-intrusion-may-take-public-websites-offline-5057294 ."
-              }
-            }
-          ],
-          "radar": [],
-          "signals": [],
-          "question": "Quelles preuves les exploitants de services d’hébergement et les responsables des applications devraient-ils exiger avant de rétablir un service à la suite d’une atteinte présumée ?",
-          "editorialNote": "Les recherches en anglais et en français ont porté sur le nuage souverain, la capacité de calcul pour l’IA, les infrastructures et la cybersécurité au Canada et à l’étranger jusqu’au matin du 1er décembre. L’annonce fédérale constitue le développement le plus pertinent répondant aux critères. Les modules externes étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-01T09:58:39.137Z"
       }
     }
   ]
