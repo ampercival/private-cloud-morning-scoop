@@ -1,6 +1,50 @@
 {
   "editions": [
     {
+      "id": "2026-12-08",
+      "date": "2026-12-08",
+      "coverageStart": "2026-12-06T22:03:47Z",
+      "coverageEnd": "2026-12-08T10:03:47Z",
+      "generatedAt": "2026-12-08T10:03:47Z",
+      "publishedAt": "2026-12-08T10:03:47Z",
+      "readMinutes": 1,
+      "bigPicture": [],
+      "reads": [],
+      "radar": [],
+      "signals": [],
+      "day": "Tuesday",
+      "coverage": "December 6–8, 2026; seven-day lookback",
+      "headline": "No material developments today",
+      "deck": "English and French public-source searches returned previously covered announcements and older policy material, with no sufficiently substantiated new development meeting the editorial threshold.",
+      "question": "How should cloud service operators demonstrate that encryption keys remain under Canadian administrative control throughout recovery?",
+      "editorialNote": "December 8 searches covered Canadian and international sovereign cloud, AI compute, data centres and backup and recovery, with a seven-day lookback. Results included HPE’s December 2 announcement, already covered December 5, and older Canadian and Quebec policy material. Both live skills were unavailable; embedded Quebec French guidance was used without independent linguistic review. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-08",
+          "date": "2026-12-08",
+          "coverageStart": "2026-12-06T22:03:47Z",
+          "coverageEnd": "2026-12-08T10:03:47Z",
+          "generatedAt": "2026-12-08T10:03:47Z",
+          "publishedAt": "2026-12-08T10:03:47Z",
+          "readMinutes": 1,
+          "bigPicture": [],
+          "reads": [],
+          "radar": [],
+          "signals": [],
+          "day": "Mardi",
+          "coverage": "Du 6 au 8 décembre 2026; recherche rétrospective sur sept jours",
+          "headline": "Aucun développement majeur aujourd’hui",
+          "deck": "Les recherches dans les sources publiques en anglais et en français ont fait ressortir des annonces déjà traitées et des politiques antérieures. Aucun nouveau développement suffisamment étayé ne répondait aux critères éditoriaux.",
+          "question": "Comment les exploitants de services infonuagiques devraient-ils démontrer que les clés de chiffrement demeurent sous contrôle administratif canadien tout au long de la reprise ?",
+          "editorialNote": "Les recherches du 8 décembre ont porté sur l’infonuagique souveraine, la capacité de calcul pour l’IA, les centres de données, la sauvegarde et la reprise au Canada et à l’étranger, sur sept jours. Les résultats comprenaient l’annonce de HPE du 2 décembre, déjà traitée le 5 décembre, ainsi que des politiques canadiennes et québécoises antérieures. Les deux modules étaient indisponibles; les consignes intégrées de français québécois ont été appliquées sans révision linguistique indépendante. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-08T10:03:47Z"
+      }
+    },
+    {
       "id": "2026-12-06",
       "date": "2026-12-06",
       "coverageStart": "2026-12-04T22:00:07Z",
@@ -146,284 +190,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-05T10:04:34.109Z"
-      }
-    },
-    {
-      "id": "2026-12-03",
-      "date": "2026-12-03",
-      "coverageStart": "2026-12-01T22:00:00Z",
-      "coverageEnd": "2026-12-03T10:01:54.464Z",
-      "generatedAt": "2026-12-03T10:01:54.464Z",
-      "publishedAt": "2026-12-03T10:01:54.464Z",
-      "readMinutes": 2,
-      "day": "Thursday",
-      "coverage": "December 1–3, 2026; seven-day lookback",
-      "headline": "Ontario data centre appeal highlights municipal approval risk",
-      "deck": "A challenge to a temporary development restriction in Centre Wellington illustrates a planning dependency for proposed Canadian AI compute capacity.",
-      "bigPicture": [
-        {
-          "title": "Municipal approvals affect capacity forecasts",
-          "detail": "Land-use restrictions and local infrastructure studies can affect the timing of proposed hosting facilities."
-        }
-      ],
-      "reads": [
-        {
-          "published": "2026-12-02",
-          "priority": "Strategic",
-          "url": "https://www.elorafergustoday.com/local-news/centre-wellingtons-one-year-moratorium-on-data-centres-being-appealed-13079070",
-          "verifiedAt": "2026-12-03T10:01:54.464Z",
-          "source": "EloraFergusToday (Local Journalism Initiative)",
-          "title": "Centre Wellington data centre moratorium faces appeal",
-          "category": "Capacity and infrastructure",
-          "what": "On December 2, local reporting identified an Ontario Land Tribunal appeal concerning a property in Fergus associated with a proposed sovereign Canadian AI compute facility. The township adopted a one-year restriction on data centre development in industrial zones in September.",
-          "why": "Portfolio assessment: municipal planning disputes can delay capacity delivery and introduce uncertainty into supplier commitments.",
-          "takeaway": "Require evidence of land-use approvals and realistic commissioning milestones before counting proposed capacity.",
-          "executiveSummary": {
-            "overview": "EloraFergusToday reported on December 2 that a challenge to Centre Wellington's temporary data centre restriction had appeared in the Ontario Land Tribunal case listing. The case concerns the Fergus property owned by SPUR Innovation, which has publicly described plans for a Canadian sovereign AI computing facility. The township's August 24 council decision had directed a planning review covering electricity, water, noise and light impacts. Separate September reporting by the Wellington Advertiser confirmed that council subsequently adopted the temporary restriction and described the proposed facility as a 10 MW project.",
-            "keyPoints": [
-              "The reported appeal concerns the property associated with the proposed Fergus computing facility.",
-              "The September interim restriction applies to data centres in industrial zones for an initial year.",
-              "The municipal planning review includes energy, water and community impacts."
-            ],
-            "implications": "For government hosting capacity planning, a proposed facility should be tracked through distinct milestones for planning approval, power availability, financing, construction and operational acceptance. Procurement forecasts can distinguish existing capacity from prospective capacity subject to regulatory conditions. The local dispute also illustrates why community and environmental requirements belong in supplier due diligence, alongside technical and security criteria.",
-            "watch": "Monitor the tribunal's assignment of a case manager, subsequent decisions, the municipal planning study and evidence of project financing and utility readiness.",
-            "caveat": "The appeal is reported by local journalism; the tribunal docket was not independently retrieved. The appellant's identity and outcome remain unconfirmed. Earlier context: https://www.centrewellington.ca/news/posts/strategic-decisions-of-council-august-24-2026/ and https://www.wellingtonadvertiser.com/centre-wellington-officially-halts-data-centre-development/ ."
-          }
-        }
-      ],
-      "radar": [
-        {
-          "published": "2026-12-02",
-          "priority": "Watch",
-          "url": "https://www.youtube.com/watch?v=w5KHa6mhbLs",
-          "verifiedAt": "2026-12-03T10:01:54.464Z",
-          "source": "Radio-Canada",
-          "title": "Radio-Canada examines Canadian data centre development",
-          "detail": "A December 2 Décrypteurs report examines Alberta's development ambitions, local opposition in Olds and an OVH example in Quebec. The program description provides context for community and energy considerations; no new capacity commitment is established."
-        }
-      ],
-      "signals": [],
-      "question": "Which municipal, utility and financing milestones should a proposed hosting facility meet before its capacity enters a committed delivery forecast?",
-      "editorialNote": "English and French public-source searches covered Canadian and international cloud, AI infrastructure, backup and cybersecurity, with a seven-day lookback. The Ontario appeal is newly reported; older municipal decisions provide context. Live skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-03",
-          "date": "2026-12-03",
-          "coverageStart": "2026-12-01T22:00:00Z",
-          "coverageEnd": "2026-12-03T10:01:54.464Z",
-          "generatedAt": "2026-12-03T10:01:54.464Z",
-          "publishedAt": "2026-12-03T10:01:54.464Z",
-          "readMinutes": 2,
-          "day": "Jeudi",
-          "coverage": "Du 1er au 3 décembre 2026; recherche rétrospective sur sept jours",
-          "headline": "Un appel en Ontario met en évidence les risques liés aux autorisations municipales des centres de données",
-          "deck": "La contestation d’une restriction temporaire à Centre Wellington illustre une dépendance réglementaire pour les projets canadiens de capacité de calcul pour l’IA.",
-          "bigPicture": [
-            {
-              "title": "Les autorisations municipales influencent les prévisions de capacité",
-              "detail": "Les restrictions d’aménagement et les études sur les infrastructures locales peuvent influer sur les échéanciers des installations d’hébergement projetées."
-            }
-          ],
-          "reads": [
-            {
-              "published": "2026-12-02",
-              "priority": "Strategic",
-              "url": "https://www.elorafergustoday.com/local-news/centre-wellingtons-one-year-moratorium-on-data-centres-being-appealed-13079070",
-              "verifiedAt": "2026-12-03T10:01:54.464Z",
-              "source": "EloraFergusToday (Local Journalism Initiative)",
-              "title": "Le moratoire de Centre Wellington sur les centres de données fait l’objet d’un appel",
-              "category": "Capacité et infrastructures",
-              "what": "Le 2 décembre, la presse locale a signalé un appel devant le Tribunal ontarien de l’aménagement du territoire concernant une propriété à Fergus associée à un projet d’installation canadienne de calcul souverain pour l’IA. En septembre, la municipalité a adopté une restriction d’un an visant l’aménagement de centres de données dans les zones industrielles.",
-              "why": "Analyse du portefeuille : les différends en matière d’aménagement municipal peuvent retarder la mise à disposition de capacité et accroître l’incertitude entourant les engagements des fournisseurs.",
-              "takeaway": "Exiger des preuves des autorisations d’aménagement et des jalons réalistes de mise en service avant de comptabiliser la capacité projetée.",
-              "executiveSummary": {
-                "overview": "Le 2 décembre, EloraFergusToday a signalé qu’une contestation de la restriction temporaire de Centre Wellington figurait au registre des dossiers du Tribunal ontarien de l’aménagement du territoire. Le dossier concerne la propriété de Fergus appartenant à SPUR Innovation, qui a présenté publiquement un projet d’installation canadienne de calcul souverain pour l’IA. Le 24 août, le conseil municipal avait demandé une étude d’aménagement portant sur les répercussions liées à l’électricité, à l’eau, au bruit et à la lumière. En septembre, le Wellington Advertiser a confirmé l’adoption de la restriction temporaire et décrit un projet de 10 MW.",
-                "keyPoints": [
-                  "L’appel signalé concerne la propriété associée au projet d’installation de calcul à Fergus.",
-                  "La restriction provisoire adoptée en septembre vise les centres de données en zone industrielle pour une période initiale d’un an.",
-                  "L’étude municipale porte notamment sur l’énergie, l’eau et les répercussions sur la collectivité."
-                ],
-                "implications": "La planification de la capacité d’hébergement gouvernementale devrait suivre des jalons distincts pour les autorisations d’aménagement, la disponibilité électrique, le financement, la construction et l’acceptation opérationnelle. Les prévisions d’approvisionnement peuvent distinguer la capacité existante de celle qui demeure assujettie à des conditions réglementaires. Le différend local illustre aussi l’importance d’intégrer les exigences communautaires et environnementales à la diligence raisonnable auprès des fournisseurs, en complément des critères techniques et de sécurité.",
-                "watch": "Surveiller la désignation d’un responsable du dossier au Tribunal, les décisions subséquentes, l’étude municipale ainsi que les preuves de financement et de disponibilité des services publics.",
-                "caveat": "L’appel est rapporté par la presse locale; le registre du Tribunal n’a pas été consulté directement. L’identité de l’appelant et l’issue demeurent à confirmer. Contexte antérieur : https://www.centrewellington.ca/news/posts/strategic-decisions-of-council-august-24-2026/ et https://www.wellingtonadvertiser.com/centre-wellington-officially-halts-data-centre-development/ ."
-              }
-            }
-          ],
-          "radar": [
-            {
-              "published": "2026-12-02",
-              "priority": "Watch",
-              "url": "https://www.youtube.com/watch?v=w5KHa6mhbLs",
-              "verifiedAt": "2026-12-03T10:01:54.464Z",
-              "source": "Radio-Canada",
-              "title": "Radio-Canada examine le développement des centres de données au Canada",
-              "detail": "Un reportage des Décrypteurs du 2 décembre examine les ambitions de l’Alberta, l’opposition locale à Olds et un exemple d’OVH au Québec. La description de l’émission situe les enjeux communautaires et énergétiques; aucun nouvel engagement de capacité n’est établi."
-            }
-          ],
-          "signals": [],
-          "question": "Quels jalons municipaux, énergétiques et financiers une installation d’hébergement projetée devrait-elle franchir avant que sa capacité soit intégrée aux prévisions fermes de livraison ?",
-          "editorialNote": "Les recherches en anglais et en français dans les sources publiques ont porté sur le nuage, les infrastructures d’IA, la sauvegarde et la cybersécurité au Canada et à l’étranger, sur une période de sept jours. L’appel ontarien vient d’être signalé; les décisions municipales antérieures servent de contexte. Les modules externes étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-03T10:01:54.464Z"
-      }
-    },
-    {
-      "id": "2026-12-02",
-      "date": "2026-12-02",
-      "coverageStart": "2026-12-01T00:00:00Z",
-      "coverageEnd": "2026-12-02T09:56:51.765Z",
-      "generatedAt": "2026-12-02T09:56:51.765Z",
-      "publishedAt": "2026-12-02T09:56:51.765Z",
-      "readMinutes": 3,
-      "day": "Wednesday",
-      "coverage": "December 1–2, 2026; seven-day lookback",
-      "headline": "Federal breach scope becomes clearer as hybrid backup options expand",
-      "deck": "New figures quantify the impact of the export controls breach. A separate AWS and Cohesity announcement illustrates the expansion of centralized hybrid backup.",
-      "bigPicture": [
-        {
-          "title": "Measure confidentiality and recovery separately",
-          "detail": "Service restoration and assessment of information exposure require distinct evidence."
-        },
-        {
-          "title": "Hybrid backup governance",
-          "detail": "Centralized protection creates opportunities to standardize policies across hosting environments; control-plane dependencies require assessment."
-        }
-      ],
-      "reads": [
-        {
-          "published": "2026-12-01",
-          "priority": "Immediate",
-          "url": "https://infonews.ca/news/7998783/export-data-breach-affected-4600-people-organizations-and-125000-documents-anand/",
-          "verifiedAt": "2026-12-02T09:56:51.765Z",
-          "source": "The Canadian Press",
-          "title": "Export controls breach affects approximately 125,000 documents",
-          "category": "Security and resilience",
-          "what": "On December 1, Foreign Affairs Minister Anita Anand reported that approximately 125,000 documents and 4,600 people or organizations were affected. The department said it had contacted affected parties.",
-          "why": "Portfolio assessment: recovery objectives should be accompanied by evidence of confidentiality impact and incident notification readiness.",
-          "takeaway": "Include information-exposure assessment and notification responsibilities in recovery exercises.",
-          "executiveSummary": {
-            "overview": "The Canadian Press reported new figures on December 1 for the breach of the federal online export controls system. The minister identified approximately 125,000 affected documents and 4,600 affected individuals or organizations. Reuters separately reported the figures and noted that the information included military and commercial material. These disclosures add material information to the initial November 30 announcement covered in the previous edition. The application had already returned to service on November 28.",
-            "keyPoints": [
-              "The minister quantified the affected documents and parties on December 1.",
-              "The department reported direct notification of affected individuals and organizations.",
-              "The application had resumed operation before the public disclosure of the quantified impact."
-            ],
-            "implications": "Hosting service agreements should identify who preserves evidence, assesses exposure and supports application owners during incident investigations. Recovery exercises can include separate checkpoints for service availability, integrity verification and information exposure assessment. Planning should provide for access to relevant audit records during isolation and recovery, with appropriate authorization and retention controls.",
-            "watch": "Monitor official findings on the scope of the wider federal incident, confirmed exposure and any resulting changes to security requirements.",
-            "caveat": "The figures are attributed to the minister through public reporting. The hosting architecture and root cause remain unspecified. Corroboration: https://www.reuters.com/legal/litigation/carney-says-hackers-breached-some-canadian-government-data-2026-12-01/ ."
-          }
-        },
-        {
-          "published": "2026-11-30",
-          "priority": "Strategic",
-          "url": "https://www.cohesity.com/newsroom/press/data-protection-technology-extends-aws-backup/",
-          "verifiedAt": "2026-12-02T09:56:51.765Z",
-          "source": "Cohesity",
-          "title": "AWS Backup expands protection to customer-managed infrastructure",
-          "category": "Backup and recovery",
-          "what": "Cohesity announced on November 30 that its technology extends AWS Backup to customer data centres and self-managed EC2 workloads. Industry coverage followed December 1.",
-          "why": "Portfolio assessment: unified policy management may reduce operational complexity across hybrid environments. Sovereign hosting requires scrutiny of administrative dependencies and recovery locations.",
-          "takeaway": "Evaluate hybrid backup options against key custody, isolation and independent recovery requirements.",
-          "executiveSummary": {
-            "overview": "Cohesity announced an integration extending the scope of AWS Backup to infrastructure managed by customers, including workloads in their own data centres and self-managed EC2 instances. The announcement describes common management for these resources and existing managed AWS workloads. Express Computer reported the announcement on December 1. Cohesity also described separate demonstrations involving AI agent protection, infrastructure reconstruction and European sovereign cloud support at re:Invent.",
-            "keyPoints": [
-              "The integration extends the scope of centralized backup to customer-managed workloads.",
-              "Cohesity supplies the data protection technology used in the integration.",
-              "European sovereign cloud support was described separately among the vendor's event initiatives."
-            ],
-            "implications": "For government private cloud, common policy administration could simplify reporting and reduce duplicated tooling. A service evaluation should map the location and authority of management services, backup copies, encryption keys and support personnel. Recovery tests should cover loss of connectivity to external services and restoration into an authorized alternative environment. Procurement should establish supported workload types, retention costs and exit procedures.",
-            "watch": "Seek documented Canadian regional availability, supported configurations, recovery dependencies and independent evidence of restoration performance.",
-            "caveat": "Capabilities are vendor-reported. Trade coverage corroborates the announcement, not performance or Canadian security authorization. https://www.expresscomputer.in/news/aws-backup-extends-protection-to-on-premises-workloads/141857/ ."
-          }
-        }
-      ],
-      "radar": [],
-      "signals": [],
-      "question": "Which recovery acceptance criteria should remain measurable when a backup management service is unavailable?",
-      "editorialNote": "English and French searches covered Canadian and international cloud, AI infrastructure, backup and cybersecurity, with a seven-day lookback. The new breach figures warrant a follow-up. Live skills were unavailable; embedded Quebec French guidance was applied. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-02",
-          "date": "2026-12-02",
-          "coverageStart": "2026-12-01T00:00:00Z",
-          "coverageEnd": "2026-12-02T09:56:51.765Z",
-          "generatedAt": "2026-12-02T09:56:51.765Z",
-          "publishedAt": "2026-12-02T09:56:51.765Z",
-          "readMinutes": 3,
-          "day": "Mercredi",
-          "coverage": "1er au 2 décembre 2026; recherche rétrospective sur sept jours",
-          "headline": "L’ampleur de l’atteinte fédérale se précise et les options de sauvegarde hybride se diversifient",
-          "deck": "De nouveaux chiffres précisent les répercussions de l’atteinte au système de contrôle des exportations. Une annonce distincte d’AWS et de Cohesity illustre l’élargissement de la sauvegarde hybride centralisée.",
-          "bigPicture": [
-            {
-              "title": "Mesurer séparément la confidentialité et le rétablissement",
-              "detail": "La remise en service et l’évaluation de l’exposition des renseignements exigent des preuves distinctes."
-            },
-            {
-              "title": "Gouvernance des sauvegardes hybrides",
-              "detail": "La protection centralisée permet d’uniformiser les politiques entre les environnements d’hébergement; les dépendances du plan de contrôle doivent être évaluées."
-            }
-          ],
-          "reads": [
-            {
-              "published": "2026-12-01",
-              "priority": "Immediate",
-              "url": "https://infonews.ca/news/7998783/export-data-breach-affected-4600-people-organizations-and-125000-documents-anand/",
-              "verifiedAt": "2026-12-02T09:56:51.765Z",
-              "source": "La Presse Canadienne",
-              "title": "L’atteinte au système de contrôle des exportations touche environ 125 000 documents",
-              "category": "Sécurité et résilience",
-              "what": "Le 1er décembre, la ministre des Affaires étrangères, Anita Anand, a indiqué qu’environ 125 000 documents et 4 600 personnes ou organisations étaient touchés. Le ministère a déclaré avoir communiqué avec les parties concernées.",
-              "why": "Analyse du portefeuille : les objectifs de rétablissement devraient être accompagnés de preuves concernant les atteintes à la confidentialité et la capacité de notification.",
-              "takeaway": "Intégrer l’évaluation de l’exposition des renseignements et les responsabilités de notification aux exercices de rétablissement.",
-              "executiveSummary": {
-                "overview": "La Presse Canadienne a publié le 1er décembre de nouveaux chiffres concernant l’atteinte au système fédéral de contrôle des exportations en ligne. La ministre a indiqué qu’environ 125 000 documents et 4 600 personnes ou organisations étaient touchés. Reuters a également rapporté ces chiffres et précisé que les renseignements comprenaient des données militaires et commerciales. Ces précisions complètent l’annonce initiale du 30 novembre traitée dans l’édition précédente. L’application avait déjà été remise en service le 28 novembre.",
-                "keyPoints": [
-                  "La ministre a précisé le nombre de documents et de parties touchés le 1er décembre.",
-                  "Le ministère a déclaré avoir avisé directement les personnes et organisations concernées.",
-                  "L’application avait été remise en service avant la divulgation publique des chiffres sur les répercussions."
-                ],
-                "implications": "Les ententes de services d’hébergement devraient préciser qui conserve les preuves, évalue l’exposition et soutient les responsables des applications pendant les enquêtes. Les exercices de rétablissement peuvent prévoir des étapes distinctes pour la disponibilité, la vérification de l’intégrité et l’évaluation de l’exposition des renseignements. La planification devrait prévoir l’accès aux journaux d’audit pertinents pendant l’isolement et le rétablissement, selon les autorisations et les règles de conservation applicables.",
-                "watch": "Surveiller les conclusions officielles sur l’étendue de l’incident fédéral, les renseignements exposés et les modifications éventuelles aux exigences de sécurité.",
-                "caveat": "Les chiffres sont attribués à la ministre dans les médias. L’architecture d’hébergement et la cause fondamentale demeurent inconnues. Source complémentaire : https://www.reuters.com/legal/litigation/carney-says-hackers-breached-some-canadian-government-data-2026-12-01/ ."
-              }
-            },
-            {
-              "published": "2026-11-30",
-              "priority": "Strategic",
-              "url": "https://www.cohesity.com/newsroom/press/data-protection-technology-extends-aws-backup/",
-              "verifiedAt": "2026-12-02T09:56:51.765Z",
-              "source": "Cohesity",
-              "title": "AWS Backup étend la protection aux infrastructures gérées par les clients",
-              "category": "Sauvegarde et rétablissement",
-              "what": "Cohesity a annoncé le 30 novembre que sa technologie étend AWS Backup aux centres de données des clients et aux charges de travail EC2 autogérées. Les médias spécialisés en ont fait état le 1er décembre.",
-              "why": "Analyse du portefeuille : la gestion unifiée des politiques pourrait simplifier l’exploitation des environnements hybrides. L’hébergement souverain exige une analyse des dépendances administratives et des lieux de rétablissement.",
-              "takeaway": "Évaluer les options de sauvegarde hybride selon les exigences de garde des clés, d’isolement et de rétablissement indépendant.",
-              "executiveSummary": {
-                "overview": "Cohesity a annoncé une intégration qui élargit la portée d’AWS Backup aux infrastructures gérées par les clients, notamment les charges de travail dans leurs propres centres de données et les instances EC2 autogérées. L’annonce décrit une gestion commune de ces ressources et des charges de travail déjà gérées par AWS. Express Computer a couvert l’annonce le 1er décembre. Cohesity a aussi décrit des démonstrations distinctes sur la protection des agents d’IA, la reconstruction des infrastructures et la prise en charge du nuage souverain européen lors de re:Invent.",
-                "keyPoints": [
-                  "L’intégration étend la sauvegarde centralisée aux charges de travail gérées par les clients.",
-                  "Cohesity fournit la technologie de protection des données utilisée dans cette intégration.",
-                  "La prise en charge du nuage souverain européen figure séparément parmi les initiatives présentées par le fournisseur."
-                ],
-                "implications": "Pour le nuage privé gouvernemental, une administration commune des politiques pourrait simplifier les rapports et réduire le dédoublement des outils. L’évaluation devrait établir l’emplacement et les pouvoirs associés aux services de gestion, aux copies de sauvegarde, aux clés de chiffrement et au personnel de soutien. Les essais devraient couvrir la perte de connectivité aux services externes et le rétablissement dans un autre environnement autorisé. L’approvisionnement devrait préciser les charges de travail prises en charge, les coûts de conservation et les modalités de sortie.",
-                "watch": "Obtenir la documentation sur la disponibilité régionale au Canada, les configurations prises en charge, les dépendances et les preuves indépendantes de rendement du rétablissement.",
-                "caveat": "Les capacités sont déclarées par le fournisseur. La presse spécialisée confirme l’annonce; le rendement et les autorisations de sécurité canadiennes restent à établir. https://www.expresscomputer.in/news/aws-backup-extends-protection-to-on-premises-workloads/141857/ ."
-              }
-            }
-          ],
-          "radar": [],
-          "signals": [],
-          "question": "Quels critères d’acceptation du rétablissement devraient demeurer mesurables lorsqu’un service de gestion des sauvegardes est indisponible ?",
-          "editorialNote": "Les recherches en anglais et en français ont porté sur le nuage, les infrastructures d’IA, la sauvegarde et la cybersécurité au Canada et à l’étranger, sur une période de sept jours. Les nouveaux chiffres sur l’atteinte justifient un suivi. Les modules externes étaient indisponibles; les consignes intégrées de traduction en français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-02T09:56:51.765Z"
       }
     }
   ]
