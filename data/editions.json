@@ -1,6 +1,102 @@
 {
   "editions": [
     {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "coverageStart": "2026-12-07T21:57:51.451Z",
+      "coverageEnd": "2026-12-09T09:57:51.451Z",
+      "generatedAt": "2026-12-09T09:57:51.451Z",
+      "publishedAt": "2026-12-09T09:57:51.451Z",
+      "readMinutes": 2,
+      "radar": [],
+      "signals": [],
+      "day": "Wednesday",
+      "coverage": "December 7–9, 2026; seven-day lookback",
+      "headline": "Federal designation decision advances New Brunswick AI data centre proposal",
+      "deck": "A federal decision on the Spruce Lake project clarifies one regulatory dependency for prospective Canadian AI capacity.",
+      "bigPicture": [
+        "Capacity forecasts should distinguish regulatory milestones from commissioned infrastructure."
+      ],
+      "reads": [
+        {
+          "source": "Impact Assessment Agency of Canada",
+          "published": "2026-12-07",
+          "priority": "Strategic",
+          "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90762?culture=en-CA",
+          "verifiedAt": "2026-12-09T09:57:51.451Z",
+          "title": "Spruce Lake AI data centre does not warrant federal designation",
+          "category": "Capacity and infrastructure",
+          "what": "On December 7, the Impact Assessment Agency of Canada recorded its president’s decision that the proposed Saint John project does not warrant designation under the Impact Assessment Act.",
+          "why": "The decision resolves one regulatory question for a proposed facility that would draw electricity from a new natural gas generating facility and the provincial grid.",
+          "takeaway": "Track remaining approvals, power arrangements and commissioning evidence before counting capacity.",
+          "executiveSummary": {
+            "overview": "The federal assessment registry records a decision concerning the proposed Spruce Lake AI data centre in Saint John, New Brunswick. Beacon New Brunswick Inc. and VoltaGrid LLC propose a data centre and associated gas-fired generating facility with an expected operating life of 30 years. The December 7 determination concerns designation under federal impact assessment legislation.",
+            "keyPoints": [
+              "The registry identifies the project as a proposal and records the federal designation determination.",
+              "The proposed electricity supply combines dedicated natural gas generation with the provincial electrical grid.",
+              "The registry does not establish a commissioning date or available commercial compute capacity."
+            ],
+            "implications": "For hosting portfolio planning, the decision provides a concrete regulatory milestone. Capacity forecasts should separately track provincial and municipal requirements, electricity supply, construction progress, equipment delivery and operational acceptance. Procurement teams should establish ownership, administrative control and contractual jurisdiction before treating a facility as sovereign capacity.",
+            "watch": "Monitor subsequent permits, power connection arrangements, financing, construction milestones and any disclosed customer commitments. Seek evidence of resilience, cooling and backup power arrangements as technical details become available.",
+            "caveat": "The registry establishes the federal designation decision only. It does not establish all required approvals, Canadian control, security authorization, service pricing or a delivery schedule. Independent reporting was not identified in the search results."
+          }
+        }
+      ],
+      "question": "Which evidence should be required before proposed AI compute capacity enters a committed hosting forecast?",
+      "editorialNote": "English and French searches covered Canadian and international sovereign cloud, AI compute, data centres and recovery, with a seven-day lookback. The December 7 federal registry decision was selected; older policy and previously covered HPE material were excluded. Both live skills were unavailable; embedded Quebec French guidance was used without independent linguistic review. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-09",
+          "date": "2026-12-09",
+          "coverageStart": "2026-12-07T21:57:51.451Z",
+          "coverageEnd": "2026-12-09T09:57:51.451Z",
+          "generatedAt": "2026-12-09T09:57:51.451Z",
+          "publishedAt": "2026-12-09T09:57:51.451Z",
+          "readMinutes": 2,
+          "radar": [],
+          "signals": [],
+          "day": "Mercredi",
+          "coverage": "Du 7 au 9 décembre 2026; recherche rétrospective sur sept jours",
+          "headline": "Une décision fédérale fait progresser le projet de centre de données d’IA au Nouveau-Brunswick",
+          "deck": "Une décision fédérale concernant le projet de Spruce Lake clarifie une exigence réglementaire liée à la future capacité de calcul pour l’IA au Canada.",
+          "bigPicture": [
+            "Les prévisions de capacité devraient distinguer les étapes réglementaires de la mise en service des infrastructures."
+          ],
+          "reads": [
+            {
+              "source": "Impact Assessment Agency of Canada",
+              "published": "2026-12-07",
+              "priority": "Strategic",
+              "url": "https://iaac-aeic.gc.ca/050/evaluations/proj/90762?culture=en-CA",
+              "verifiedAt": "2026-12-09T09:57:51.451Z",
+              "title": "Le projet de centre de données d’IA de Spruce Lake ne justifie pas une désignation fédérale",
+              "category": "Capacité et infrastructures",
+              "what": "Le 7 décembre, l’Agence d’évaluation d’impact du Canada a inscrit la décision de son président selon laquelle le projet à Saint John ne justifie pas une désignation en vertu de la Loi sur l’évaluation d’impact.",
+              "why": "La décision règle une question réglementaire concernant une installation proposée qui serait alimentée par une nouvelle centrale au gaz naturel et le réseau électrique provincial.",
+              "takeaway": "Suivre les autres autorisations, les ententes d’alimentation électrique et les preuves de mise en service avant de comptabiliser la capacité.",
+              "executiveSummary": {
+                "overview": "Le registre fédéral des évaluations fait état d’une décision concernant le projet de centre de données d’IA de Spruce Lake à Saint John, au Nouveau-Brunswick. Beacon New Brunswick Inc. et VoltaGrid LLC proposent un centre de données et une centrale au gaz naturel connexe dont la durée d’exploitation prévue est de 30 ans. La décision du 7 décembre porte sur la désignation en vertu de la législation fédérale sur l’évaluation d’impact.",
+                "keyPoints": [
+                  "Le registre présente le projet comme une proposition et consigne la décision fédérale concernant sa désignation.",
+                  "L’alimentation électrique proposée combine une production dédiée au gaz naturel et le réseau électrique provincial.",
+                  "Le registre ne précise ni la date de mise en service ni la capacité de calcul commerciale disponible."
+                ],
+                "implications": "Pour la planification du portefeuille d’hébergement, la décision constitue une étape réglementaire concrète. Les prévisions de capacité devraient tenir compte séparément des exigences provinciales et municipales, de l’alimentation électrique, de la construction, de la livraison du matériel et de l’acceptation opérationnelle. Les équipes d’approvisionnement devraient vérifier la propriété, le contrôle administratif et le ressort juridique des contrats avant de considérer une installation comme une capacité souveraine.",
+                "watch": "Suivre les permis subséquents, les ententes de raccordement électrique, le financement, les étapes de construction et les engagements annoncés auprès de clients. Vérifier les dispositions de résilience, de refroidissement et d’alimentation de secours lorsque les détails techniques seront disponibles.",
+                "caveat": "Le registre établit uniquement la décision fédérale concernant la désignation. Il ne confirme pas l’ensemble des autorisations requises, le contrôle canadien, l’autorisation de sécurité, les tarifs ou l’échéancier de livraison. Aucun reportage indépendant n’a été relevé dans les résultats de recherche."
+              }
+            }
+          ],
+          "question": "Quelles preuves devrait-on exiger avant d’intégrer une capacité de calcul pour l’IA proposée aux prévisions fermes d’hébergement ?",
+          "editorialNote": "Les recherches en anglais et en français ont porté sur l’infonuagique souveraine, la capacité de calcul pour l’IA, les centres de données et la reprise au Canada et à l’étranger, sur sept jours. La décision du registre fédéral du 7 décembre a été retenue; les politiques antérieures et l’annonce de HPE déjà traitée ont été exclues. Les deux modules étaient indisponibles; les consignes intégrées de français québécois ont été appliquées sans révision linguistique indépendante. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-09T09:57:51.451Z"
+      }
+    },
+    {
       "id": "2026-12-08",
       "date": "2026-12-08",
       "coverageStart": "2026-12-06T22:03:47Z",
