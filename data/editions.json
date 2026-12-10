@@ -1,6 +1,102 @@
 {
   "editions": [
     {
+      "id": "2026-12-10",
+      "date": "2026-12-10",
+      "coverageStart": "2026-12-08T21:58:43.759Z",
+      "coverageEnd": "2026-12-10T09:58:43.759Z",
+      "generatedAt": "2026-12-10T09:58:43.759Z",
+      "publishedAt": "2026-12-10T09:58:43.759Z",
+      "readMinutes": 2,
+      "radar": [],
+      "signals": [],
+      "day": "Thursday",
+      "coverage": "December 8–10, 2026; seven-day lookback",
+      "headline": "Canada links strategic autonomy to AI and cyber capabilities",
+      "deck": "A December 9 parliamentary address connects domestic digital infrastructure and trusted international partnerships to national sovereignty.",
+      "bigPicture": [
+        "Hosting portfolios should assess domestic operational capabilities and dependencies on international partners."
+      ],
+      "reads": [
+        {
+          "source": "Prime Minister of Canada",
+          "published": "2026-12-09",
+          "priority": "Strategic",
+          "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy",
+          "verifiedAt": "2026-12-10T09:58:43.759Z",
+          "title": "Prime Minister outlines strategic autonomy priorities",
+          "category": "Digital sovereignty",
+          "what": "The December 9 address identifies AI, cybersecurity, data protection and infrastructure as sovereignty priorities, and proposes an international technology stability council.",
+          "why": "The policy direction supports assessing domestic capabilities and trusted cross-border dependencies together.",
+          "takeaway": "Document which hosting functions require domestic control and which dependencies can be managed through trusted partnerships.",
+          "executiveSummary": {
+            "overview": "The parliamentary address sets out the government's strategic autonomy approach to emerging technology risks. It links protection of communications, data and critical systems to national sovereignty, and describes cooperation with Germany and the European Union on technology and computing infrastructure.",
+            "keyPoints": [
+              "The government identifies domestic AI and cybersecurity capabilities as strategic priorities.",
+              "The address describes international cooperation on safety standards, independent testing and early warning.",
+              "Canada proposes an international council to coordinate responses to emerging technology risks."
+            ],
+            "implications": "Analysis: hosting portfolio planners can use this direction to examine administrative authority, continuity of operations, supplier concentration and access to computing capacity. Procurement criteria could distinguish capabilities that must be available domestically from dependencies that can be governed through agreements with trusted partners. Recovery exercises can help establish whether those arrangements remain effective during disruption.",
+            "watch": "Monitor implementation of the national security strategy, subsequent procurement measures and the proposed international council. Seek concrete evidence of funding, service availability, contractual safeguards and operational responsibilities before changing committed capacity forecasts.",
+            "caveat": "The speech establishes policy direction and a proposal for international coordination. It does not announce a specific private cloud procurement, security authorization, capacity allocation or delivery schedule. Independent corroboration of implementation was not established."
+          }
+        }
+      ],
+      "question": "Which hosting dependencies should be subject to explicit continuity and exit requirements?",
+      "editorialNote": "English and French public-source searches covered sovereign cloud, AI infrastructure, data centres and recovery over seven days. The December 9 address was selected; older policy and unrelated announcements were excluded. Live skills were unavailable; embedded Quebec French guidance was used without independent linguistic review. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-10",
+          "date": "2026-12-10",
+          "coverageStart": "2026-12-08T21:58:43.759Z",
+          "coverageEnd": "2026-12-10T09:58:43.759Z",
+          "generatedAt": "2026-12-10T09:58:43.759Z",
+          "publishedAt": "2026-12-10T09:58:43.759Z",
+          "readMinutes": 2,
+          "radar": [],
+          "signals": [],
+          "day": "Jeudi",
+          "coverage": "Du 8 au 10 décembre 2026; recherche rétrospective sur sept jours",
+          "headline": "Le Canada lie son autonomie stratégique aux capacités en IA et en cybersécurité",
+          "deck": "Un discours prononcé au Parlement le 9 décembre établit un lien entre la souveraineté nationale, les infrastructures numériques canadiennes et les partenariats internationaux de confiance.",
+          "bigPicture": [
+            "La planification des services d’hébergement devrait tenir compte des capacités opérationnelles canadiennes et des dépendances envers les partenaires internationaux."
+          ],
+          "reads": [
+            {
+              "source": "Prime Minister of Canada",
+              "published": "2026-12-09",
+              "priority": "Strategic",
+              "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy",
+              "verifiedAt": "2026-12-10T09:58:43.759Z",
+              "title": "Le premier ministre présente les priorités en matière d’autonomie stratégique",
+              "category": "Souveraineté numérique",
+              "what": "Le discours du 9 décembre présente l’IA, la cybersécurité, la protection des données et les infrastructures comme des priorités de souveraineté et propose un conseil international de stabilité technologique.",
+              "why": "Cette orientation favorise une évaluation conjointe des capacités nationales et des dépendances transfrontalières envers des partenaires de confiance.",
+              "takeaway": "Documenter les fonctions d’hébergement qui nécessitent un contrôle canadien et les dépendances qui peuvent être gérées par des partenariats de confiance.",
+              "executiveSummary": {
+                "overview": "Le discours au Parlement expose l’approche gouvernementale en matière d’autonomie stratégique face aux risques technologiques émergents. Il associe la protection des communications, des données et des systèmes essentiels à la souveraineté nationale et décrit la coopération avec l’Allemagne et l’Union européenne en matière de technologie et d’infrastructures de calcul.",
+                "keyPoints": [
+                  "Le gouvernement considère les capacités canadiennes en IA et en cybersécurité comme des priorités stratégiques.",
+                  "Le discours décrit la coopération internationale en matière de normes de sécurité, d’essais indépendants et d’alerte précoce.",
+                  "Le Canada propose un conseil international pour coordonner les interventions face aux risques technologiques émergents."
+                ],
+                "implications": "Analyse : les responsables de la planification des services d’hébergement peuvent examiner le contrôle administratif, la continuité des opérations, la concentration des fournisseurs et l’accès aux capacités de calcul. Les critères d’approvisionnement pourraient distinguer les capacités qui doivent être disponibles au Canada des dépendances pouvant être encadrées par des ententes avec des partenaires de confiance. Des exercices de reprise permettraient de vérifier l’efficacité de ces dispositions en cas de perturbation.",
+                "watch": "Suivre la mise en œuvre de la stratégie de sécurité nationale, les mesures d’approvisionnement subséquentes et le projet de conseil international. Vérifier le financement, la disponibilité des services, les garanties contractuelles et les responsabilités opérationnelles avant de modifier les prévisions fermes de capacité.",
+                "caveat": "Le discours établit une orientation politique et une proposition de coordination internationale. Il n’annonce aucun marché précis de nuage privé, aucune autorisation de sécurité, aucune attribution de capacité ni aucun échéancier de livraison. La mise en œuvre n’a pas été corroborée de façon indépendante."
+              }
+            }
+          ],
+          "question": "Quelles dépendances d’hébergement devraient faire l’objet d’exigences explicites de continuité et de réversibilité ?",
+          "editorialNote": "Les recherches en anglais et en français ont porté sur l’infonuagique souveraine, les infrastructures d’IA, les centres de données et la reprise sur sept jours. Le discours du 9 décembre a été retenu; les politiques antérieures et les annonces sans lien direct ont été exclues. Les modules étaient indisponibles; les consignes intégrées de français québécois ont été appliquées sans révision linguistique indépendante. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-10T09:58:43.759Z"
+      }
+    },
+    {
       "id": "2026-12-09",
       "date": "2026-12-09",
       "coverageStart": "2026-12-07T21:57:51.451Z",
@@ -182,110 +278,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-06T10:00:07Z"
-      }
-    },
-    {
-      "id": "2026-12-05",
-      "date": "2026-12-05",
-      "coverageStart": "2026-12-03T22:04:34.109Z",
-      "coverageEnd": "2026-12-05T10:04:34.109Z",
-      "generatedAt": "2026-12-05T10:04:34.109Z",
-      "publishedAt": "2026-12-05T10:04:34.109Z",
-      "readMinutes": 3,
-      "radar": [],
-      "signals": [],
-      "day": "Saturday",
-      "coverage": "December 3–5, 2026; seven-day lookback",
-      "headline": "HPE outlines local cloud operations and isolated recovery options",
-      "deck": "A December 2 announcement, followed by trade coverage, sets out new options for disconnected management and recovery. The story was not published in the existing archive.",
-      "bigPicture": [
-        {
-          "title": "Operational independence requires lifecycle testing",
-          "detail": "Evaluate provisioning, maintenance, telemetry and recovery under disconnected conditions."
-        }
-      ],
-      "reads": [
-        {
-          "source": "HPE",
-          "published": "2026-12-02",
-          "priority": "Strategic",
-          "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-strengthens-sovereign-cloud-control-from-deployment-to-recovery.html",
-          "verifiedAt": "2026-12-05T10:04:34.109Z",
-          "title": "HPE expands sovereign private cloud capabilities",
-          "category": "Architecture and resilience",
-          "what": "HPE announced local cloud management options, infrastructure attestation and isolated recovery capabilities on December 2. Its schedule includes an air-gapped PC3000 offering in January 2027 and on-premises OpsRamp in the first quarter of 2027.",
-          "why": "These options could support locally administered services and reduce external management dependencies, subject to validation.",
-          "takeaway": "Require demonstrations of disconnected management and recovery before accepting sovereignty claims.",
-          "executiveSummary": {
-            "overview": "HPE's December 2 announcement at Discover Barcelona describes a broader set of options for locally administered cloud infrastructure. Trade coverage by StorageReview and DQ Channels describes the same product direction. The announcement is relevant to service providers designing private cloud services for regulated customers, particularly where administrative access, operational information and recovery copies must remain within a defined boundary.",
-            "keyPoints": [
-              "The provider software supports local provisioning, tenant management and customer self-service according to HPE.",
-              "The announced attestation capability links infrastructure verification to release of customer-controlled encryption keys.",
-              "The vendor schedules disconnected PC3000 availability for January 2027 and local OpsRamp for the first quarter of 2027.",
-              "The new recovery offerings include multitenant recovery services and an isolated StoreOnce recovery vault."
-            ],
-            "implications": "Portfolio analysis: procurement and architecture teams can translate these capabilities into testable service requirements. A representative acceptance exercise could remove external connectivity, provision a workload, verify local identity and key management, apply an approved update and restore a protected workload. The exercise should document which activities require vendor intervention and whether the service can meet its recovery objectives during the disruption. Commercial evaluation should include staffing, licensing, support and the cost of maintaining isolated environments over their useful life.",
-            "watch": "Track actual release dates, Canadian support arrangements, licensing dependencies, supported configurations and evidence from independent recovery tests. Compare the results with applicable security requirements and alternative platforms.",
-            "caveat": "Product claims and release dates originate with HPE; trade coverage is corroboration of the announcement, not independent testing. Canadian availability and government security authorization remain unverified. Further reading: https://www.storagereview.com/news/hpe-sovereign-cloud-air-gapped-private-cloud-pc3000-opsramp-storeonce-cyber-vault ."
-          }
-        }
-      ],
-      "question": "Which management and recovery functions must remain available when external connectivity is unavailable?",
-      "editorialNote": "English and French searches covered Canadian and international sovereign cloud, AI infrastructure, data centres and recovery, with a seven-day lookback. The December 2 HPE announcement is included because the December 4 edition was not committed; no missing edition is backfilled. Live skills were unavailable; embedded Quebec French guidance was used. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-05",
-          "date": "2026-12-05",
-          "coverageStart": "2026-12-03T22:04:34.109Z",
-          "coverageEnd": "2026-12-05T10:04:34.109Z",
-          "generatedAt": "2026-12-05T10:04:34.109Z",
-          "publishedAt": "2026-12-05T10:04:34.109Z",
-          "readMinutes": 3,
-          "radar": [],
-          "signals": [],
-          "day": "Samedi",
-          "coverage": "Du 3 au 5 décembre 2026; recherche rétrospective sur sept jours",
-          "headline": "HPE présente des options de gestion infonuagique locale et de reprise isolée",
-          "deck": "Une annonce du 2 décembre, suivie d’articles spécialisés, présente de nouvelles options de gestion sans connexion externe et de reprise. Le sujet ne figure pas dans les archives existantes.",
-          "bigPicture": [
-            {
-              "title": "L’autonomie opérationnelle exige des essais sur tout le cycle de vie",
-              "detail": "Évaluer le provisionnement, la maintenance, la télémétrie et la reprise sans connexion externe."
-            }
-          ],
-          "reads": [
-            {
-              "source": "HPE",
-              "published": "2026-12-02",
-              "priority": "Strategic",
-              "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-strengthens-sovereign-cloud-control-from-deployment-to-recovery.html",
-              "verifiedAt": "2026-12-05T10:04:34.109Z",
-              "title": "HPE élargit ses capacités de nuage privé souverain",
-              "category": "Architecture et résilience",
-              "what": "Le 2 décembre, HPE a annoncé des options de gestion locale, d’attestation de l’infrastructure et de reprise isolée. Le calendrier prévoit une version isolée du réseau de PC3000 en janvier 2027 et une version locale d’OpsRamp au premier trimestre de 2027.",
-              "why": "Ces options pourraient faciliter l’administration locale des services et réduire les dépendances externes de gestion, sous réserve de validation.",
-              "takeaway": "Exiger des démonstrations de gestion et de reprise sans connexion externe avant d’accepter les affirmations de souveraineté.",
-              "executiveSummary": {
-                "overview": "L’annonce de HPE du 2 décembre à Discover Barcelona présente de nouvelles options d’administration locale des infrastructures infonuagiques. Les publications spécialisées StorageReview et DQ Channels décrivent la même orientation. L’annonce concerne les fournisseurs qui conçoivent des services de nuage privé pour des clients réglementés, notamment lorsque les accès administratifs, les données opérationnelles et les copies de reprise doivent demeurer dans un périmètre défini.",
-                "keyPoints": [
-                  "Selon HPE, le logiciel destiné aux fournisseurs permet le provisionnement local, la gestion des locataires et le libre-service.",
-                  "La fonction d’attestation annoncée lie la vérification de l’infrastructure à la libération des clés de chiffrement contrôlées par le client.",
-                  "HPE prévoit la disponibilité de PC3000 isolé du réseau en janvier 2027 et d’OpsRamp local au premier trimestre de 2027.",
-                  "Les nouvelles options comprennent des services de reprise multilocataires et un coffre-fort de reprise StoreOnce isolé."
-                ],
-                "implications": "Analyse du portefeuille : les équipes d’approvisionnement et d’architecture peuvent convertir ces capacités en exigences de service vérifiables. Un essai d’acceptation représentatif pourrait couper la connectivité externe, provisionner une charge de travail, vérifier la gestion locale des identités et des clés, appliquer une mise à jour approuvée et restaurer une charge protégée. L’essai devrait documenter les activités nécessitant l’intervention du fournisseur et vérifier le respect des objectifs de reprise pendant la perturbation. L’évaluation commerciale devrait inclure les effectifs, les licences, le soutien et les coûts de maintien des environnements isolés durant leur vie utile.",
-                "watch": "Suivre les dates de disponibilité réelles, les modalités de soutien au Canada, les dépendances de licences, les configurations prises en charge et les résultats d’essais indépendants de reprise. Comparer ces résultats aux exigences de sécurité applicables et aux autres plateformes.",
-                "caveat": "Les affirmations et les dates proviennent de HPE; la presse spécialisée confirme l’annonce sans constituer un essai indépendant. La disponibilité au Canada et l’autorisation de sécurité gouvernementale restent à vérifier. Pour en savoir plus : https://www.storagereview.com/news/hpe-sovereign-cloud-air-gapped-private-cloud-pc3000-opsramp-storeonce-cyber-vault ."
-              }
-            }
-          ],
-          "question": "Quelles fonctions de gestion et de reprise doivent demeurer accessibles en l’absence de connectivité externe ?",
-          "editorialNote": "Les recherches en anglais et en français ont porté sur le nuage souverain, les infrastructures d’IA, les centres de données et la reprise au Canada et à l’étranger, sur sept jours. L’annonce de HPE du 2 décembre est incluse puisque l’édition du 4 décembre n’a pas été publiée dans le dépôt; aucune édition manquante n’est ajoutée rétroactivement. Les modules externes étaient indisponibles; les consignes intégrées de français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-05T10:04:34.109Z"
       }
     }
   ]
