@@ -1,6 +1,102 @@
 {
   "editions": [
     {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "coverageStart": "2026-12-09T21:55:55.444Z",
+      "coverageEnd": "2026-12-11T09:55:55.444Z",
+      "generatedAt": "2026-12-11T09:55:55.444Z",
+      "publishedAt": "2026-12-11T09:55:55.444Z",
+      "readMinutes": 2,
+      "radar": [],
+      "signals": [],
+      "day": "Friday",
+      "coverage": "December 9–11, 2026; seven-day lookback",
+      "headline": "Toronto pauses large data centre development",
+      "deck": "A municipal vote introduces another planning constraint for Canadian hosting capacity expansion.",
+      "bigPicture": [
+        "Capacity forecasts should account for municipal permitting and the availability of existing facilities."
+      ],
+      "reads": [
+        {
+          "source": "CityNews",
+          "published": "2026-12-10",
+          "priority": "Strategic",
+          "url": "https://toronto.citynews.ca/2026/12/10/toronto-city-council-approves-1-year-freeze-on-hyperscale-ai-data-centres/",
+          "verifiedAt": "2026-12-11T09:55:55.444Z",
+          "title": "Toronto council approves one-year data centre moratorium",
+          "category": "Capacity and infrastructure",
+          "what": "CityNews reported on December 10 that council voted 22–2 to temporarily restrict permits for new or expanded facilities of at least 5,000 square metres in designated areas.",
+          "why": "The decision introduces uncertainty for large hosting projects and may affect conventional enterprise facilities as well as AI infrastructure.",
+          "takeaway": "Verify site-specific permit status and expansion rights before committing capacity.",
+          "executiveSummary": {
+            "overview": "Toronto council approved a temporary development restriction on December 10, according to CityNews. The municipal proposal targets large facilities in specified employment zones while planners study infrastructure and land-use impacts. The Toronto Region Board of Trade warned on December 8 that the proposed threshold could also affect conventional enterprise hosting.",
+            "keyPoints": [
+              "The reported council vote was 22–2 in favour of a one-year pause.",
+              "The proposed threshold uses facility floor area rather than electricity demand.",
+              "The municipal review addresses land use, servicing capacity and environmental effects."
+            ],
+            "implications": "Analysis: hosting planners should separate installed capacity from proposed expansions and request evidence of permits, utility connections and commissioning milestones. Existing facilities may offer a bridge where new construction faces delays, subject to available power, security requirements and commercial terms. Geographic diversification may reduce exposure to a single municipal approval process.",
+            "watch": "Monitor the final enacted by-law, exemptions and the municipal planning review at https://secure.toronto.ca/council/agenda-item.do?item=2027.MM2.22. Review supplier-specific exposure and the concerns raised at https://www.bot.com/News/Toronto-Region-Board-of-Trade-Urges-City-Council-Not-to-Proceed-with-Data-Centre-Moratorium.",
+            "caveat": "The vote is reported by CityNews; the final enacted text was not independently confirmed. No specific sovereign hosting project delay or capacity loss has been established."
+          }
+        }
+      ],
+      "question": "What evidence should suppliers provide to demonstrate that planned capacity can be delivered despite permitting constraints?",
+      "editorialNote": "English and French searches covered sovereign cloud, AI infrastructure, data centres and recovery over seven days. Radio-Canada coverage was available through a mirror only; the original was inaccessible. Embedded Quebec French guidance was used because live skills were unavailable; no independent linguistic review. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-11",
+          "date": "2026-12-11",
+          "coverageStart": "2026-12-09T21:55:55.444Z",
+          "coverageEnd": "2026-12-11T09:55:55.444Z",
+          "generatedAt": "2026-12-11T09:55:55.444Z",
+          "publishedAt": "2026-12-11T09:55:55.444Z",
+          "readMinutes": 2,
+          "radar": [],
+          "signals": [],
+          "day": "Vendredi",
+          "coverage": "Du 9 au 11 décembre 2026; recherche sur sept jours",
+          "headline": "Toronto suspend le développement de grands centres de données",
+          "deck": "Un vote municipal ajoute une contrainte de planification à l’expansion de la capacité d’hébergement au Canada.",
+          "bigPicture": [
+            "Les prévisions de capacité devraient tenir compte des permis municipaux et de la disponibilité des installations existantes."
+          ],
+          "reads": [
+            {
+              "source": "CityNews",
+              "published": "2026-12-10",
+              "priority": "Strategic",
+              "url": "https://toronto.citynews.ca/2026/12/10/toronto-city-council-approves-1-year-freeze-on-hyperscale-ai-data-centres/",
+              "verifiedAt": "2026-12-11T09:55:55.444Z",
+              "title": "Toronto approuve un moratoire d’un an sur les centres de données",
+              "category": "Capacité et infrastructures",
+              "what": "CityNews a rapporté le 10 décembre que le conseil a voté à 22 voix contre 2 pour limiter temporairement les permis visant les installations nouvelles ou agrandies d’au moins 5 000 mètres carrés dans certaines zones.",
+              "why": "Cette décision crée une incertitude pour les grands projets d’hébergement et pourrait toucher les installations d’entreprise classiques ainsi que les infrastructures d’IA.",
+              "takeaway": "Vérifier les permis propres à chaque site et les droits d’agrandissement avant de confirmer la capacité.",
+              "executiveSummary": {
+                "overview": "Selon CityNews, le conseil municipal de Toronto a approuvé une restriction temporaire le 10 décembre. La proposition vise les grandes installations dans certaines zones d’emploi pendant une étude des effets sur les infrastructures et l’utilisation du sol. Le 8 décembre, la chambre de commerce de la région de Toronto a averti que le seuil proposé pourrait aussi toucher l’hébergement d’entreprise classique.",
+                "keyPoints": [
+                  "Le vote rapporté était de 22 voix contre 2 en faveur d’une suspension d’un an.",
+                  "Le seuil proposé repose sur la superficie des installations plutôt que sur la demande électrique.",
+                  "L’étude municipale porte sur l’utilisation du sol, la capacité des réseaux et les effets environnementaux."
+                ],
+                "implications": "Analyse : les responsables de la planification devraient distinguer la capacité installée des agrandissements prévus et demander des preuves relatives aux permis, aux raccordements et à la mise en service. Les installations existantes pourraient servir de solution transitoire, selon la puissance disponible, les exigences de sécurité et les conditions commerciales. La diversification géographique pourrait réduire la dépendance envers un seul processus municipal.",
+                "watch": "Suivre le règlement définitif, les exemptions et l’étude municipale à https://secure.toronto.ca/council/agenda-item.do?item=2027.MM2.22. Examiner les risques propres aux fournisseurs et les préoccupations présentées à https://www.bot.com/News/Toronto-Region-Board-of-Trade-Urges-City-Council-Not-to-Proceed-with-Data-Centre-Moratorium.",
+                "caveat": "Le vote est rapporté par CityNews; le texte définitif du règlement n’a pas été confirmé de façon indépendante. Aucun retard précis ni aucune perte de capacité d’hébergement souverain n’a été établi."
+              }
+            }
+          ],
+          "question": "Quelles preuves les fournisseurs devraient-ils présenter pour démontrer que la capacité prévue peut être livrée malgré les contraintes liées aux permis ?",
+          "editorialNote": "Les recherches en anglais et en français ont couvert l’infonuagique souveraine, les infrastructures d’IA, les centres de données et la reprise sur sept jours. Le reportage de Radio-Canada était accessible uniquement sur un site miroir. Les consignes intégrées de français québécois ont été utilisées puisque les modules étaient indisponibles; aucune révision linguistique indépendante. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-11T09:55:55.444Z"
+      }
+    },
+    {
       "id": "2026-12-10",
       "date": "2026-12-10",
       "coverageStart": "2026-12-08T21:58:43.759Z",
@@ -234,50 +330,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-08T10:03:47Z"
-      }
-    },
-    {
-      "id": "2026-12-06",
-      "date": "2026-12-06",
-      "coverageStart": "2026-12-04T22:00:07Z",
-      "coverageEnd": "2026-12-06T10:00:07Z",
-      "generatedAt": "2026-12-06T10:00:07Z",
-      "publishedAt": "2026-12-06T10:00:07Z",
-      "readMinutes": 1,
-      "bigPicture": [],
-      "reads": [],
-      "radar": [],
-      "signals": [],
-      "day": "Sunday",
-      "coverage": "December 4–6, 2026; seven-day lookback",
-      "headline": "No material developments today",
-      "deck": "English and French public-source searches identified no sufficiently substantiated new development warranting a story today.",
-      "question": "What evidence demonstrates that a provider can maintain essential services without relying on an external management plane?",
-      "editorialNote": "December 6 searches covered Canadian and international sovereign cloud, AI infrastructure, data centres and recovery over seven days. Results included previously covered announcements and older policy material. Live skills were unavailable; embedded Quebec French guidance was used. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-06",
-          "date": "2026-12-06",
-          "coverageStart": "2026-12-04T22:00:07Z",
-          "coverageEnd": "2026-12-06T10:00:07Z",
-          "generatedAt": "2026-12-06T10:00:07Z",
-          "publishedAt": "2026-12-06T10:00:07Z",
-          "readMinutes": 1,
-          "bigPicture": [],
-          "reads": [],
-          "radar": [],
-          "signals": [],
-          "day": "Dimanche",
-          "coverage": "Du 4 au 6 décembre 2026; recherche rétrospective sur sept jours",
-          "headline": "Aucun développement majeur aujourd’hui",
-          "deck": "Les recherches publiques en anglais et en français n’ont révélé aucun nouveau développement suffisamment étayé pour justifier un article aujourd’hui.",
-          "question": "Quels éléments de preuve permettent de confirmer qu’un fournisseur peut maintenir ses services essentiels sans dépendre d’un plan de gestion externe ?",
-          "editorialNote": "Les recherches du 6 décembre ont porté sur le nuage souverain, les infrastructures d’IA, les centres de données et la reprise au Canada et à l’étranger, sur sept jours. Les résultats comprenaient des annonces déjà traitées et des politiques antérieures. Les modules externes étaient indisponibles; les consignes intégrées de français québécois ont été appliquées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-06T10:00:07Z"
       }
     }
   ]
