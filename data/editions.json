@@ -1,6 +1,102 @@
 {
   "editions": [
     {
+      "id": "2026-12-12",
+      "date": "2026-12-12",
+      "coverageStart": "2026-12-10T21:58:10.829Z",
+      "coverageEnd": "2026-12-12T09:58:10.829Z",
+      "generatedAt": "2026-12-12T09:58:10.829Z",
+      "publishedAt": "2026-12-12T09:58:10.829Z",
+      "readMinutes": 2,
+      "radar": [],
+      "signals": [],
+      "day": "Saturday",
+      "coverage": "December 10–12, 2026; seven-day lookback",
+      "headline": "Hypertec wins Cape Breton AI data centre construction contract",
+      "deck": "A Canadian engineering contract advances a 95 MW facility leased to Anthropic, raising questions about access to domestic compute capacity.",
+      "bigPicture": [
+        "Capacity planning should distinguish physical infrastructure ownership, operational authority and contractual access to computing resources."
+      ],
+      "reads": [
+        {
+          "source": "EverWind",
+          "published": "2026-12-11",
+          "priority": "Strategic",
+          "url": "https://everwindfuels.com/2026/12/everwind-selects-canadian-technology-and-ai-infrastructure-leader-hypertec-to-build-phase-1-of-the-point-tupper-data-centre-campus/",
+          "verifiedAt": "2026-12-12T09:58:10.829Z",
+          "title": "EverWind awards Point Tupper construction contract to Hypertec",
+          "category": "Capacity and infrastructure",
+          "what": "EverWind announced on December 11 that Montréal-based Hypertec will deliver engineering, procurement and construction for the initial 95 MW facility, representing approximately $1.5 billion in private investment.",
+          "why": "The award demonstrates domestic construction capability and advances a major AI infrastructure project. The anchor lease limits what can be inferred about capacity available to other Canadian customers.",
+          "takeaway": "Track commissioning and verify compute allocation, operating authority and contractual access separately.",
+          "executiveSummary": {
+            "overview": "EverWind announced a construction contract for the first phase of its Point Tupper campus in Nova Scotia. The award covers engineering, procurement and construction and includes closed-loop liquid cooling in the proposed design. The Canadian Press corroborated the award and reported that Anthropic holds a 20-year lease and that opening is expected in late 2027. The project provides a concrete example of Canadian engineering participation in large-scale AI infrastructure.",
+            "keyPoints": [
+              "The initial phase is rated at 95 MW and represents approximately $1.5 billion in planned private investment.",
+              "Hypertec will lead the physical delivery of the facility, with construction support from Kiewit Canada.",
+              "The long-term Anthropic lease creates an important distinction between domestic infrastructure and compute available for other customers."
+            ],
+            "implications": "Analysis: a capacity forecast should record the physical facility, the owner of the computing equipment, the party responsible for the management plane and the contractual rights of prospective tenants. Electrical capacity alone cannot establish the number of usable accelerators or the availability of sovereign services. For a private cloud portfolio, the construction milestone is useful evidence of domestic delivery capability and may inform future supplier assessments. Access to the facility would require separate commercial evidence. Liquid cooling also warrants assessment of maintenance skills, redundancy, water requirements and measured energy efficiency.",
+            "watch": "Monitor construction milestones, utility arrangements, commissioning, and any evidence of capacity offered to additional customers. Independent reporting: https://halifax.citynews.ca/2026/12/11/everwind-fuels-selects-montreals-hypertec-to-build-cape-breton-data-centre/.",
+            "caveat": "Investment and design figures are proponent estimates. No Canadian government security authorization, independent cooling performance measurement or unallocated sovereign compute capacity has been established."
+          }
+        }
+      ],
+      "question": "What evidence should establish that domestically built AI infrastructure is available under Canadian operational control?",
+      "editorialNote": "English and French public searches covered sovereign cloud, AI infrastructure, data centres and recovery over seven days, emphasizing the last 36 hours. French results included previously covered policy and older material. Embedded Quebec French guidance was used because no live skills were listed; no independent linguistic review. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-12",
+          "date": "2026-12-12",
+          "coverageStart": "2026-12-10T21:58:10.829Z",
+          "coverageEnd": "2026-12-12T09:58:10.829Z",
+          "generatedAt": "2026-12-12T09:58:10.829Z",
+          "publishedAt": "2026-12-12T09:58:10.829Z",
+          "readMinutes": 2,
+          "radar": [],
+          "signals": [],
+          "day": "Samedi",
+          "coverage": "Du 10 au 12 décembre 2026; recherche sur sept jours",
+          "headline": "Hypertec obtient le contrat de construction d’un centre de données d’IA au Cap-Breton",
+          "deck": "Un contrat d’ingénierie canadien fait avancer un projet de 95 MW dont Anthropic est locataire, ce qui soulève des questions sur l’accès à la capacité de calcul au pays.",
+          "bigPicture": [
+            "La planification de la capacité devrait distinguer la propriété des infrastructures physiques, le contrôle opérationnel et les droits contractuels d’accès aux ressources de calcul."
+          ],
+          "reads": [
+            {
+              "source": "EverWind",
+              "published": "2026-12-11",
+              "priority": "Strategic",
+              "url": "https://everwindfuels.com/2026/12/everwind-selects-canadian-technology-and-ai-infrastructure-leader-hypertec-to-build-phase-1-of-the-point-tupper-data-centre-campus/",
+              "verifiedAt": "2026-12-12T09:58:10.829Z",
+              "title": "EverWind confie à Hypertec la construction à Point Tupper",
+              "category": "Capacité et infrastructures",
+              "what": "Le 11 décembre, EverWind a annoncé que l’entreprise montréalaise Hypertec assurerait l’ingénierie, l’approvisionnement et la construction des installations initiales de 95 MW, qui représentent un investissement privé d’environ 1,5 milliard de dollars.",
+              "why": "Le contrat témoigne du savoir-faire canadien en construction et fait avancer un important projet d’infrastructure d’IA. Le bail du locataire principal limite les conclusions quant à la capacité accessible aux autres clients canadiens.",
+              "takeaway": "Suivre la mise en service et vérifier séparément l’attribution de la capacité de calcul, le contrôle opérationnel et les droits d’accès contractuels.",
+              "executiveSummary": {
+                "overview": "EverWind a annoncé un contrat de construction pour la première phase de son campus de Point Tupper, en Nouvelle-Écosse. Le contrat couvre l’ingénierie, l’approvisionnement et la construction, et la conception prévoit un refroidissement liquide en circuit fermé. La Presse canadienne a confirmé l’attribution du contrat et rapporte qu’Anthropic détient un bail de 20 ans et que l’ouverture est prévue à la fin de 2027. Le projet illustre la participation du secteur canadien de l’ingénierie à des infrastructures d’IA de grande envergure.",
+                "keyPoints": [
+                  "La première phase prévoit une puissance de 95 MW et un investissement privé d’environ 1,5 milliard de dollars.",
+                  "Hypertec dirigera la réalisation des installations physiques avec l’appui de Kiewit Canada pour la construction.",
+                  "Le bail à long terme d’Anthropic souligne la distinction entre les infrastructures au pays et la capacité de calcul accessible aux autres clients."
+                ],
+                "implications": "Analyse : les prévisions de capacité devraient préciser les installations physiques, le propriétaire du matériel informatique, le responsable du plan de gestion et les droits contractuels des locataires éventuels. La puissance électrique seule ne permet pas de déterminer le nombre d’accélérateurs utilisables ni la disponibilité de services souverains. Pour un portefeuille de services infonuagiques privés, ce jalon de construction témoigne de la capacité de réalisation au pays et pourrait éclairer les futures évaluations de fournisseurs. L’accès aux installations nécessiterait des preuves commerciales distinctes. Le refroidissement liquide mérite aussi une évaluation des compétences d’entretien, de la redondance, des besoins en eau et de l’efficacité énergétique mesurée.",
+                "watch": "Suivre les jalons de construction, les ententes d’alimentation électrique, la mise en service et toute indication de capacité offerte à d’autres clients. Reportage indépendant : https://halifax.citynews.ca/2026/12/11/everwind-fuels-selects-montreals-hypertec-to-build-cape-breton-data-centre/.",
+                "caveat": "Les chiffres d’investissement et de conception proviennent des estimations du promoteur. Aucune autorisation de sécurité du gouvernement du Canada, mesure indépendante du rendement du refroidissement ou capacité de calcul souveraine non attribuée n’a été établie."
+              }
+            }
+          ],
+          "question": "Quelles preuves permettraient d’établir que les infrastructures d’IA construites au pays sont accessibles sous contrôle opérationnel canadien ?",
+          "editorialNote": "Les recherches publiques en anglais et en français ont couvert l’infonuagique souveraine, les infrastructures d’IA, les centres de données et la reprise sur sept jours, en privilégiant les dernières 36 heures. Les résultats en français comprenaient des politiques déjà traitées et des documents plus anciens. Les consignes intégrées de français québécois ont été utilisées puisqu’aucun module actif n’était répertorié; aucune révision linguistique indépendante. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-12T09:58:10.829Z"
+      }
+    },
+    {
       "id": "2026-12-11",
       "date": "2026-12-11",
       "coverageStart": "2026-12-09T21:55:55.444Z",
