@@ -1,6 +1,50 @@
 {
   "editions": [
     {
+      "id": "2026-12-15",
+      "date": "2026-12-15",
+      "coverageStart": "2026-12-13T22:00:00Z",
+      "coverageEnd": "2026-12-15T09:59:42.527Z",
+      "generatedAt": "2026-12-15T09:59:42.527Z",
+      "publishedAt": "2026-12-15T09:59:42.527Z",
+      "readMinutes": 1,
+      "bigPicture": [],
+      "reads": [],
+      "radar": [],
+      "signals": [],
+      "day": "Tuesday",
+      "coverage": "December 13–15, 2026; seven-day lookback",
+      "headline": "No material developments today",
+      "deck": "English and French searches found no sufficiently verified new hosting development for inclusion. Existing federal sovereign compute funding information remains relevant, but a new substantive change could not be established.",
+      "question": "What evidence should a sovereign hosting provider supply to demonstrate that its administrative access remains under Canadian control during an outage?",
+      "editorialNote": "Public English and French searches covered sovereign cloud, AI infrastructure, data centres, cybersecurity and backup, emphasizing the last 36 hours with a seven-day lookback. Existing federal funding information and previously covered policy were excluded because a substantive new change could not be verified. Embedded Quebec French guidance was used because no live skills were listed. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-15",
+          "date": "2026-12-15",
+          "coverageStart": "2026-12-13T22:00:00Z",
+          "coverageEnd": "2026-12-15T09:59:42.527Z",
+          "generatedAt": "2026-12-15T09:59:42.527Z",
+          "publishedAt": "2026-12-15T09:59:42.527Z",
+          "readMinutes": 1,
+          "bigPicture": [],
+          "reads": [],
+          "radar": [],
+          "signals": [],
+          "day": "Mardi",
+          "coverage": "Du 13 au 15 décembre 2026; recherche sur sept jours",
+          "headline": "Aucun développement important aujourd’hui",
+          "deck": "Les recherches en anglais et en français n’ont révélé aucun nouveau développement suffisamment vérifié en matière d’hébergement. Les renseignements fédéraux existants sur le financement du calcul souverain demeurent pertinents, mais aucun changement important n’a pu être établi.",
+          "question": "Quelles preuves un fournisseur d’hébergement souverain devrait-il fournir pour démontrer que ses accès administratifs demeurent sous contrôle canadien lors d’une panne?",
+          "editorialNote": "Les recherches publiques en anglais et en français ont porté sur l’infonuagique souveraine, les infrastructures d’IA, les centres de données, la cybersécurité et les sauvegardes, en privilégiant les dernières 36 heures sur une période de sept jours. Les renseignements fédéraux existants sur le financement et les politiques déjà traitées ont été écartés, faute de changement important vérifié. Les consignes intégrées de français québécois ont été utilisées puisqu’aucun module actif n’était répertorié. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-15T09:59:42.527Z"
+      }
+    },
+    {
       "id": "2026-12-14",
       "date": "2026-12-14",
       "coverageStart": "2026-12-12T22:02:08.693Z",
@@ -234,102 +278,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-11T09:55:55.444Z"
-      }
-    },
-    {
-      "id": "2026-12-10",
-      "date": "2026-12-10",
-      "coverageStart": "2026-12-08T21:58:43.759Z",
-      "coverageEnd": "2026-12-10T09:58:43.759Z",
-      "generatedAt": "2026-12-10T09:58:43.759Z",
-      "publishedAt": "2026-12-10T09:58:43.759Z",
-      "readMinutes": 2,
-      "radar": [],
-      "signals": [],
-      "day": "Thursday",
-      "coverage": "December 8–10, 2026; seven-day lookback",
-      "headline": "Canada links strategic autonomy to AI and cyber capabilities",
-      "deck": "A December 9 parliamentary address connects domestic digital infrastructure and trusted international partnerships to national sovereignty.",
-      "bigPicture": [
-        "Hosting portfolios should assess domestic operational capabilities and dependencies on international partners."
-      ],
-      "reads": [
-        {
-          "source": "Prime Minister of Canada",
-          "published": "2026-12-09",
-          "priority": "Strategic",
-          "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy",
-          "verifiedAt": "2026-12-10T09:58:43.759Z",
-          "title": "Prime Minister outlines strategic autonomy priorities",
-          "category": "Digital sovereignty",
-          "what": "The December 9 address identifies AI, cybersecurity, data protection and infrastructure as sovereignty priorities, and proposes an international technology stability council.",
-          "why": "The policy direction supports assessing domestic capabilities and trusted cross-border dependencies together.",
-          "takeaway": "Document which hosting functions require domestic control and which dependencies can be managed through trusted partnerships.",
-          "executiveSummary": {
-            "overview": "The parliamentary address sets out the government's strategic autonomy approach to emerging technology risks. It links protection of communications, data and critical systems to national sovereignty, and describes cooperation with Germany and the European Union on technology and computing infrastructure.",
-            "keyPoints": [
-              "The government identifies domestic AI and cybersecurity capabilities as strategic priorities.",
-              "The address describes international cooperation on safety standards, independent testing and early warning.",
-              "Canada proposes an international council to coordinate responses to emerging technology risks."
-            ],
-            "implications": "Analysis: hosting portfolio planners can use this direction to examine administrative authority, continuity of operations, supplier concentration and access to computing capacity. Procurement criteria could distinguish capabilities that must be available domestically from dependencies that can be governed through agreements with trusted partners. Recovery exercises can help establish whether those arrangements remain effective during disruption.",
-            "watch": "Monitor implementation of the national security strategy, subsequent procurement measures and the proposed international council. Seek concrete evidence of funding, service availability, contractual safeguards and operational responsibilities before changing committed capacity forecasts.",
-            "caveat": "The speech establishes policy direction and a proposal for international coordination. It does not announce a specific private cloud procurement, security authorization, capacity allocation or delivery schedule. Independent corroboration of implementation was not established."
-          }
-        }
-      ],
-      "question": "Which hosting dependencies should be subject to explicit continuity and exit requirements?",
-      "editorialNote": "English and French public-source searches covered sovereign cloud, AI infrastructure, data centres and recovery over seven days. The December 9 address was selected; older policy and unrelated announcements were excluded. Live skills were unavailable; embedded Quebec French guidance was used without independent linguistic review. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-10",
-          "date": "2026-12-10",
-          "coverageStart": "2026-12-08T21:58:43.759Z",
-          "coverageEnd": "2026-12-10T09:58:43.759Z",
-          "generatedAt": "2026-12-10T09:58:43.759Z",
-          "publishedAt": "2026-12-10T09:58:43.759Z",
-          "readMinutes": 2,
-          "radar": [],
-          "signals": [],
-          "day": "Jeudi",
-          "coverage": "Du 8 au 10 décembre 2026; recherche rétrospective sur sept jours",
-          "headline": "Le Canada lie son autonomie stratégique aux capacités en IA et en cybersécurité",
-          "deck": "Un discours prononcé au Parlement le 9 décembre établit un lien entre la souveraineté nationale, les infrastructures numériques canadiennes et les partenariats internationaux de confiance.",
-          "bigPicture": [
-            "La planification des services d’hébergement devrait tenir compte des capacités opérationnelles canadiennes et des dépendances envers les partenaires internationaux."
-          ],
-          "reads": [
-            {
-              "source": "Prime Minister of Canada",
-              "published": "2026-12-09",
-              "priority": "Strategic",
-              "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy",
-              "verifiedAt": "2026-12-10T09:58:43.759Z",
-              "title": "Le premier ministre présente les priorités en matière d’autonomie stratégique",
-              "category": "Souveraineté numérique",
-              "what": "Le discours du 9 décembre présente l’IA, la cybersécurité, la protection des données et les infrastructures comme des priorités de souveraineté et propose un conseil international de stabilité technologique.",
-              "why": "Cette orientation favorise une évaluation conjointe des capacités nationales et des dépendances transfrontalières envers des partenaires de confiance.",
-              "takeaway": "Documenter les fonctions d’hébergement qui nécessitent un contrôle canadien et les dépendances qui peuvent être gérées par des partenariats de confiance.",
-              "executiveSummary": {
-                "overview": "Le discours au Parlement expose l’approche gouvernementale en matière d’autonomie stratégique face aux risques technologiques émergents. Il associe la protection des communications, des données et des systèmes essentiels à la souveraineté nationale et décrit la coopération avec l’Allemagne et l’Union européenne en matière de technologie et d’infrastructures de calcul.",
-                "keyPoints": [
-                  "Le gouvernement considère les capacités canadiennes en IA et en cybersécurité comme des priorités stratégiques.",
-                  "Le discours décrit la coopération internationale en matière de normes de sécurité, d’essais indépendants et d’alerte précoce.",
-                  "Le Canada propose un conseil international pour coordonner les interventions face aux risques technologiques émergents."
-                ],
-                "implications": "Analyse : les responsables de la planification des services d’hébergement peuvent examiner le contrôle administratif, la continuité des opérations, la concentration des fournisseurs et l’accès aux capacités de calcul. Les critères d’approvisionnement pourraient distinguer les capacités qui doivent être disponibles au Canada des dépendances pouvant être encadrées par des ententes avec des partenaires de confiance. Des exercices de reprise permettraient de vérifier l’efficacité de ces dispositions en cas de perturbation.",
-                "watch": "Suivre la mise en œuvre de la stratégie de sécurité nationale, les mesures d’approvisionnement subséquentes et le projet de conseil international. Vérifier le financement, la disponibilité des services, les garanties contractuelles et les responsabilités opérationnelles avant de modifier les prévisions fermes de capacité.",
-                "caveat": "Le discours établit une orientation politique et une proposition de coordination internationale. Il n’annonce aucun marché précis de nuage privé, aucune autorisation de sécurité, aucune attribution de capacité ni aucun échéancier de livraison. La mise en œuvre n’a pas été corroborée de façon indépendante."
-              }
-            }
-          ],
-          "question": "Quelles dépendances d’hébergement devraient faire l’objet d’exigences explicites de continuité et de réversibilité ?",
-          "editorialNote": "Les recherches en anglais et en français ont porté sur l’infonuagique souveraine, les infrastructures d’IA, les centres de données et la reprise sur sept jours. Le discours du 9 décembre a été retenu; les politiques antérieures et les annonces sans lien direct ont été exclues. Les modules étaient indisponibles; les consignes intégrées de français québécois ont été appliquées sans révision linguistique indépendante. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-10T09:58:43.759Z"
       }
     }
   ]
