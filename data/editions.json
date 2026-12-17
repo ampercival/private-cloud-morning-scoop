@@ -1,6 +1,102 @@
 {
   "editions": [
     {
+      "id": "2026-12-17",
+      "date": "2026-12-17",
+      "coverageStart": "2026-12-15T21:59:59.700Z",
+      "coverageEnd": "2026-12-17T09:59:59.700Z",
+      "generatedAt": "2026-12-17T09:59:59.700Z",
+      "publishedAt": "2026-12-17T09:59:59.700Z",
+      "readMinutes": 3,
+      "radar": [],
+      "signals": [],
+      "day": "Thursday",
+      "coverage": "December 15–17, 2026; seven-day lookback",
+      "headline": "Cloud concentration raises operational continuity questions",
+      "deck": "New academic commentary examines dependency on major cloud providers following a November Microsoft 365 outage.",
+      "bigPicture": [
+        "Sovereign hosting continuity plans should account for dependencies outside the hosting environment, including identity and collaboration services."
+      ],
+      "reads": [
+        {
+          "source": "Media@LSE",
+          "published": "2026-12-16",
+          "priority": "Strategic",
+          "url": "https://blogs.lse.ac.uk/medialse/2026/12/16/too-big-and-still-failing-what-the-latest-microsoft-outage-reveals-about-cloud-giants/",
+          "verifiedAt": "2026-12-17T09:59:59.700Z",
+          "title": "Researchers examine cloud dependency after Microsoft outage",
+          "category": "Operational resilience",
+          "what": "A December 16 commentary by researchers at LSE and Bristol examines the November Microsoft 365 disruption and broader concentration of cloud services.",
+          "why": "Shared dependencies can impair operational response even when hosted workloads remain available.",
+          "takeaway": "Test continuity of administration and incident coordination independently of external productivity services.",
+          "executiveSummary": {
+            "overview": "The authors use a November Microsoft 365 disruption to examine how reliance on major cloud providers develops across institutions. Their December 16 commentary is a strategic perspective on concentration and dependency.",
+            "keyPoints": [
+              "The commentary connects service disruption with institutional reliance on shared digital platforms.",
+              "Analysis: infrastructure availability alone cannot establish that operators can coordinate an effective response.",
+              "Analysis: continuity exercises should include loss of external communications and identity dependencies."
+            ],
+            "implications": "Analysis: map dependencies for each critical hosting service, including administrative authentication, ticketing, communications and supplier support. Establish which functions must remain available during a third-party outage. Test emergency access and alternative coordination channels with appropriate security controls. Assign ownership of these dependencies and include the cost of maintaining independent recovery capabilities in service planning.",
+            "watch": "Track whether continuity exercises demonstrate effective incident coordination when external collaboration and authentication services are unavailable.",
+            "caveat": "This is academic commentary about an earlier productivity service outage, not a new infrastructure incident or a technical root cause report."
+          }
+        }
+      ],
+      "question": "Which external services must remain available for a sovereign hosting team to execute its recovery procedures?",
+      "editorialNote": "English and French public searches emphasized the last 36 hours with a seven-day lookback. The Canadian compute fund deadline was previously covered; the Core42 storage announcement originated December 8, outside the window. Embedded Quebec French guidance was used because no live skills were listed. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-17",
+          "date": "2026-12-17",
+          "coverageStart": "2026-12-15T21:59:59.700Z",
+          "coverageEnd": "2026-12-17T09:59:59.700Z",
+          "generatedAt": "2026-12-17T09:59:59.700Z",
+          "publishedAt": "2026-12-17T09:59:59.700Z",
+          "readMinutes": 3,
+          "radar": [],
+          "signals": [],
+          "day": "Jeudi",
+          "coverage": "Du 15 au 17 décembre 2026; recherche sur sept jours",
+          "headline": "La concentration des services infonuagiques soulève des enjeux de continuité opérationnelle",
+          "deck": "Une nouvelle analyse universitaire examine la dépendance envers les grands fournisseurs infonuagiques à la suite d’une panne de Microsoft 365 en novembre.",
+          "bigPicture": [
+            "Les plans de continuité de l’hébergement souverain devraient tenir compte des dépendances externes, notamment les services d’identité et de collaboration."
+          ],
+          "reads": [
+            {
+              "source": "Media@LSE",
+              "published": "2026-12-16",
+              "priority": "Strategic",
+              "url": "https://blogs.lse.ac.uk/medialse/2026/12/16/too-big-and-still-failing-what-the-latest-microsoft-outage-reveals-about-cloud-giants/",
+              "verifiedAt": "2026-12-17T09:59:59.700Z",
+              "title": "Des chercheurs examinent la dépendance infonuagique après une panne de Microsoft",
+              "category": "Résilience opérationnelle",
+              "what": "Une analyse du 16 décembre signée par des chercheurs de la LSE et de Bristol examine la panne de Microsoft 365 en novembre et la concentration des services infonuagiques.",
+              "why": "Les dépendances communes peuvent nuire aux interventions opérationnelles même lorsque les charges de travail hébergées demeurent disponibles.",
+              "takeaway": "Tester la continuité de l’administration et de la coordination des incidents indépendamment des services bureautiques externes.",
+              "executiveSummary": {
+                "overview": "Les auteurs s’appuient sur une panne de Microsoft 365 en novembre pour examiner la dépendance des institutions envers les grands fournisseurs infonuagiques. Leur analyse du 16 décembre présente une perspective stratégique sur la concentration et la dépendance.",
+                "keyPoints": [
+                  "L’analyse établit un lien entre les interruptions de service et la dépendance institutionnelle envers les plateformes numériques communes.",
+                  "Analyse : la disponibilité des infrastructures ne suffit pas à établir la capacité des exploitants à coordonner une intervention efficace.",
+                  "Analyse : les exercices de continuité devraient inclure la perte des services externes de communication et d’identité."
+                ],
+                "implications": "Analyse : cartographier les dépendances de chaque service d’hébergement critique, notamment l’authentification administrative, la gestion des billets, les communications et le soutien des fournisseurs. Déterminer les fonctions qui doivent demeurer disponibles lors d’une panne externe. Tester les accès d’urgence et les moyens de coordination de rechange avec des contrôles de sécurité appropriés. Attribuer la responsabilité de ces dépendances et intégrer le coût des capacités de reprise indépendantes à la planification des services.",
+                "watch": "Vérifier si les exercices de continuité démontrent une coordination efficace des incidents lorsque les services externes de collaboration et d’authentification sont indisponibles.",
+                "caveat": "Il s’agit d’une analyse universitaire portant sur une panne antérieure de services bureautiques; elle ne constitue ni un nouvel incident d’infrastructure ni un rapport technique sur les causes."
+              }
+            }
+          ],
+          "question": "Quels services externes doivent demeurer disponibles pour qu’une équipe d’hébergement souverain puisse exécuter ses procédures de reprise?",
+          "editorialNote": "Les recherches publiques en anglais et en français ont privilégié les dernières 36 heures sur une période de sept jours. L’échéance du fonds canadien de calcul a déjà été couverte; l’annonce de Core42 sur le stockage remonte au 8 décembre, hors de la période. Les consignes intégrées de français québécois ont été utilisées, faute de module actif répertorié. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-17T09:59:59.700Z"
+      }
+    },
+    {
       "id": "2026-12-16",
       "date": "2026-12-16",
       "coverageStart": "2026-12-14T21:56:50.756Z",
@@ -182,102 +278,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-14T10:02:08.693Z"
-      }
-    },
-    {
-      "id": "2026-12-12",
-      "date": "2026-12-12",
-      "coverageStart": "2026-12-10T21:58:10.829Z",
-      "coverageEnd": "2026-12-12T09:58:10.829Z",
-      "generatedAt": "2026-12-12T09:58:10.829Z",
-      "publishedAt": "2026-12-12T09:58:10.829Z",
-      "readMinutes": 2,
-      "radar": [],
-      "signals": [],
-      "day": "Saturday",
-      "coverage": "December 10–12, 2026; seven-day lookback",
-      "headline": "Hypertec wins Cape Breton AI data centre construction contract",
-      "deck": "A Canadian engineering contract advances a 95 MW facility leased to Anthropic, raising questions about access to domestic compute capacity.",
-      "bigPicture": [
-        "Capacity planning should distinguish physical infrastructure ownership, operational authority and contractual access to computing resources."
-      ],
-      "reads": [
-        {
-          "source": "EverWind",
-          "published": "2026-12-11",
-          "priority": "Strategic",
-          "url": "https://everwindfuels.com/2026/12/everwind-selects-canadian-technology-and-ai-infrastructure-leader-hypertec-to-build-phase-1-of-the-point-tupper-data-centre-campus/",
-          "verifiedAt": "2026-12-12T09:58:10.829Z",
-          "title": "EverWind awards Point Tupper construction contract to Hypertec",
-          "category": "Capacity and infrastructure",
-          "what": "EverWind announced on December 11 that Montréal-based Hypertec will deliver engineering, procurement and construction for the initial 95 MW facility, representing approximately $1.5 billion in private investment.",
-          "why": "The award demonstrates domestic construction capability and advances a major AI infrastructure project. The anchor lease limits what can be inferred about capacity available to other Canadian customers.",
-          "takeaway": "Track commissioning and verify compute allocation, operating authority and contractual access separately.",
-          "executiveSummary": {
-            "overview": "EverWind announced a construction contract for the first phase of its Point Tupper campus in Nova Scotia. The award covers engineering, procurement and construction and includes closed-loop liquid cooling in the proposed design. The Canadian Press corroborated the award and reported that Anthropic holds a 20-year lease and that opening is expected in late 2027. The project provides a concrete example of Canadian engineering participation in large-scale AI infrastructure.",
-            "keyPoints": [
-              "The initial phase is rated at 95 MW and represents approximately $1.5 billion in planned private investment.",
-              "Hypertec will lead the physical delivery of the facility, with construction support from Kiewit Canada.",
-              "The long-term Anthropic lease creates an important distinction between domestic infrastructure and compute available for other customers."
-            ],
-            "implications": "Analysis: a capacity forecast should record the physical facility, the owner of the computing equipment, the party responsible for the management plane and the contractual rights of prospective tenants. Electrical capacity alone cannot establish the number of usable accelerators or the availability of sovereign services. For a private cloud portfolio, the construction milestone is useful evidence of domestic delivery capability and may inform future supplier assessments. Access to the facility would require separate commercial evidence. Liquid cooling also warrants assessment of maintenance skills, redundancy, water requirements and measured energy efficiency.",
-            "watch": "Monitor construction milestones, utility arrangements, commissioning, and any evidence of capacity offered to additional customers. Independent reporting: https://halifax.citynews.ca/2026/12/11/everwind-fuels-selects-montreals-hypertec-to-build-cape-breton-data-centre/.",
-            "caveat": "Investment and design figures are proponent estimates. No Canadian government security authorization, independent cooling performance measurement or unallocated sovereign compute capacity has been established."
-          }
-        }
-      ],
-      "question": "What evidence should establish that domestically built AI infrastructure is available under Canadian operational control?",
-      "editorialNote": "English and French public searches covered sovereign cloud, AI infrastructure, data centres and recovery over seven days, emphasizing the last 36 hours. French results included previously covered policy and older material. Embedded Quebec French guidance was used because no live skills were listed; no independent linguistic review. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-12",
-          "date": "2026-12-12",
-          "coverageStart": "2026-12-10T21:58:10.829Z",
-          "coverageEnd": "2026-12-12T09:58:10.829Z",
-          "generatedAt": "2026-12-12T09:58:10.829Z",
-          "publishedAt": "2026-12-12T09:58:10.829Z",
-          "readMinutes": 2,
-          "radar": [],
-          "signals": [],
-          "day": "Samedi",
-          "coverage": "Du 10 au 12 décembre 2026; recherche sur sept jours",
-          "headline": "Hypertec obtient le contrat de construction d’un centre de données d’IA au Cap-Breton",
-          "deck": "Un contrat d’ingénierie canadien fait avancer un projet de 95 MW dont Anthropic est locataire, ce qui soulève des questions sur l’accès à la capacité de calcul au pays.",
-          "bigPicture": [
-            "La planification de la capacité devrait distinguer la propriété des infrastructures physiques, le contrôle opérationnel et les droits contractuels d’accès aux ressources de calcul."
-          ],
-          "reads": [
-            {
-              "source": "EverWind",
-              "published": "2026-12-11",
-              "priority": "Strategic",
-              "url": "https://everwindfuels.com/2026/12/everwind-selects-canadian-technology-and-ai-infrastructure-leader-hypertec-to-build-phase-1-of-the-point-tupper-data-centre-campus/",
-              "verifiedAt": "2026-12-12T09:58:10.829Z",
-              "title": "EverWind confie à Hypertec la construction à Point Tupper",
-              "category": "Capacité et infrastructures",
-              "what": "Le 11 décembre, EverWind a annoncé que l’entreprise montréalaise Hypertec assurerait l’ingénierie, l’approvisionnement et la construction des installations initiales de 95 MW, qui représentent un investissement privé d’environ 1,5 milliard de dollars.",
-              "why": "Le contrat témoigne du savoir-faire canadien en construction et fait avancer un important projet d’infrastructure d’IA. Le bail du locataire principal limite les conclusions quant à la capacité accessible aux autres clients canadiens.",
-              "takeaway": "Suivre la mise en service et vérifier séparément l’attribution de la capacité de calcul, le contrôle opérationnel et les droits d’accès contractuels.",
-              "executiveSummary": {
-                "overview": "EverWind a annoncé un contrat de construction pour la première phase de son campus de Point Tupper, en Nouvelle-Écosse. Le contrat couvre l’ingénierie, l’approvisionnement et la construction, et la conception prévoit un refroidissement liquide en circuit fermé. La Presse canadienne a confirmé l’attribution du contrat et rapporte qu’Anthropic détient un bail de 20 ans et que l’ouverture est prévue à la fin de 2027. Le projet illustre la participation du secteur canadien de l’ingénierie à des infrastructures d’IA de grande envergure.",
-                "keyPoints": [
-                  "La première phase prévoit une puissance de 95 MW et un investissement privé d’environ 1,5 milliard de dollars.",
-                  "Hypertec dirigera la réalisation des installations physiques avec l’appui de Kiewit Canada pour la construction.",
-                  "Le bail à long terme d’Anthropic souligne la distinction entre les infrastructures au pays et la capacité de calcul accessible aux autres clients."
-                ],
-                "implications": "Analyse : les prévisions de capacité devraient préciser les installations physiques, le propriétaire du matériel informatique, le responsable du plan de gestion et les droits contractuels des locataires éventuels. La puissance électrique seule ne permet pas de déterminer le nombre d’accélérateurs utilisables ni la disponibilité de services souverains. Pour un portefeuille de services infonuagiques privés, ce jalon de construction témoigne de la capacité de réalisation au pays et pourrait éclairer les futures évaluations de fournisseurs. L’accès aux installations nécessiterait des preuves commerciales distinctes. Le refroidissement liquide mérite aussi une évaluation des compétences d’entretien, de la redondance, des besoins en eau et de l’efficacité énergétique mesurée.",
-                "watch": "Suivre les jalons de construction, les ententes d’alimentation électrique, la mise en service et toute indication de capacité offerte à d’autres clients. Reportage indépendant : https://halifax.citynews.ca/2026/12/11/everwind-fuels-selects-montreals-hypertec-to-build-cape-breton-data-centre/.",
-                "caveat": "Les chiffres d’investissement et de conception proviennent des estimations du promoteur. Aucune autorisation de sécurité du gouvernement du Canada, mesure indépendante du rendement du refroidissement ou capacité de calcul souveraine non attribuée n’a été établie."
-              }
-            }
-          ],
-          "question": "Quelles preuves permettraient d’établir que les infrastructures d’IA construites au pays sont accessibles sous contrôle opérationnel canadien ?",
-          "editorialNote": "Les recherches publiques en anglais et en français ont couvert l’infonuagique souveraine, les infrastructures d’IA, les centres de données et la reprise sur sept jours, en privilégiant les dernières 36 heures. Les résultats en français comprenaient des politiques déjà traitées et des documents plus anciens. Les consignes intégrées de français québécois ont été utilisées puisqu’aucun module actif n’était répertorié; aucune révision linguistique indépendante. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-12T09:58:10.829Z"
       }
     }
   ]
