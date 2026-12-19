@@ -1,6 +1,102 @@
 {
   "editions": [
     {
+      "id": "2026-12-19",
+      "date": "2026-12-19",
+      "coverageStart": "2026-12-17T21:59:24.681Z",
+      "coverageEnd": "2026-12-19T09:59:24.681Z",
+      "generatedAt": "2026-12-19T09:59:24.681Z",
+      "publishedAt": "2026-12-19T09:59:24.681Z",
+      "readMinutes": 3,
+      "radar": [],
+      "signals": [],
+      "day": "Saturday",
+      "coverage": "December 17–19, 2026; seven-day lookback",
+      "headline": "Canada releases cyber resilience action plan",
+      "deck": "The December 15 federal plan emphasizes stronger government defences and critical infrastructure resilience.",
+      "bigPicture": [
+        "Hosting operators should assess recovery readiness and security controls against the emerging federal policy direction."
+      ],
+      "reads": [
+        {
+          "source": "Public Safety Canada",
+          "published": "2026-12-15",
+          "priority": "Strategic",
+          "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-announces-action-plan-to-strengthen-canadas-cyber-security-and-resilience.html",
+          "verifiedAt": "2026-12-19T09:59:24.681Z",
+          "title": "Federal cyber resilience action plan",
+          "category": "Operational resilience",
+          "what": "Public Safety Canada released the plan on December 15, outlining measures for federal networks, critical infrastructure and coordination across jurisdictions.",
+          "why": "The direction is relevant to hosting service assurance, incident response and recovery planning.",
+          "takeaway": "Map existing security and recovery controls to the plan and monitor implementation.",
+          "executiveSummary": {
+            "overview": "The federal government released its cyber resilience action plan on December 15. It identifies four areas of work, including federal cyber defences, critical infrastructure protection, intergovernmental collaboration and public preparedness.",
+            "keyPoints": [
+              "Federal measures include stronger security controls, threat detection and modernized cryptographic protections.",
+              "Implementation of critical infrastructure legislation will accelerate in designated sectors.",
+              "The plan emphasizes coordination of incident response and recovery across jurisdictions."
+            ],
+            "implications": "Analysis: Hosting operators should inventory dependencies, document recovery objectives and assess whether security monitoring remains available during infrastructure disruptions. Service owners can use the policy direction to prioritize evidence of recovery testing, secure configuration and cryptographic lifecycle management. Capacity planning should account for the operational cost of maintaining these controls.",
+            "watch": "Monitor implementation milestones and any specific requirements applicable to cloud and data centre operators.",
+            "caveat": "The announcement describes policy direction; it does not establish detailed hosting-specific technical requirements or compliance deadlines."
+          }
+        }
+      ],
+      "question": "Which recovery and security controls can be independently demonstrated during a major infrastructure disruption?",
+      "editorialNote": "English and French public searches covered sovereign cloud, AI compute, hosting and resilience over seven days, emphasizing the last 36 hours. The December 15 plan was selected for strategic relevance. Live skill reads failed; embedded Quebec French guidance was used. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-19",
+          "date": "2026-12-19",
+          "coverageStart": "2026-12-17T21:59:24.681Z",
+          "coverageEnd": "2026-12-19T09:59:24.681Z",
+          "generatedAt": "2026-12-19T09:59:24.681Z",
+          "publishedAt": "2026-12-19T09:59:24.681Z",
+          "readMinutes": 3,
+          "radar": [],
+          "signals": [],
+          "day": "Samedi",
+          "coverage": "Du 17 au 19 décembre 2026; recherche sur sept jours",
+          "headline": "Le Canada publie un plan d’action pour la cyberrésilience",
+          "deck": "Le plan fédéral du 15 décembre met l’accent sur le renforcement des cyberdéfenses gouvernementales et la résilience des infrastructures critiques.",
+          "bigPicture": [
+            "Les exploitants de services d’hébergement devraient évaluer leur capacité de reprise et leurs mesures de sécurité au regard des orientations fédérales."
+          ],
+          "reads": [
+            {
+              "source": "Public Safety Canada",
+              "published": "2026-12-15",
+              "priority": "Strategic",
+              "url": "https://www.canada.ca/en/public-safety-canada/news/2026/12/government-of-canada-announces-action-plan-to-strengthen-canadas-cyber-security-and-resilience.html",
+              "verifiedAt": "2026-12-19T09:59:24.681Z",
+              "title": "Plan d’action fédéral pour la cyberrésilience",
+              "category": "Résilience opérationnelle",
+              "what": "Sécurité publique Canada a publié le plan le 15 décembre. Il présente des mesures visant les réseaux fédéraux, les infrastructures critiques et la coordination entre les administrations.",
+              "why": "Ces orientations sont pertinentes pour l’assurance des services d’hébergement, l’intervention en cas d’incident et la planification de la reprise.",
+              "takeaway": "Établir la correspondance entre les mesures de sécurité et de reprise existantes et le plan, puis suivre sa mise en œuvre.",
+              "executiveSummary": {
+                "overview": "Le gouvernement fédéral a publié son plan d’action pour la cyberrésilience le 15 décembre. Il définit quatre domaines d’intervention, dont les cyberdéfenses fédérales, la protection des infrastructures critiques, la collaboration intergouvernementale et la préparation du public.",
+                "keyPoints": [
+                  "Les mesures fédérales comprennent le renforcement des contrôles de sécurité, la détection des menaces et la modernisation des protections cryptographiques.",
+                  "La mise en œuvre de la législation sur les infrastructures critiques sera accélérée dans les secteurs désignés.",
+                  "Le plan souligne la coordination des interventions et de la reprise entre les administrations."
+                ],
+                "implications": "Analyse : les exploitants de services d’hébergement devraient recenser leurs dépendances, documenter leurs objectifs de reprise et vérifier la disponibilité de la surveillance de sécurité lors de perturbations. Les responsables des services peuvent prioriser les preuves d’essais de reprise, la configuration sécurisée et la gestion du cycle de vie cryptographique. La planification de la capacité devrait tenir compte des coûts d’exploitation de ces mesures.",
+                "watch": "Suivre les étapes de mise en œuvre et les exigences particulières qui pourraient viser les exploitants de services infonuagiques et de centres de données.",
+                "caveat": "L’annonce présente des orientations stratégiques; elle ne fixe pas d’exigences techniques détaillées ni d’échéances de conformité propres à l’hébergement."
+              }
+            }
+          ],
+          "question": "Quelles mesures de reprise et de sécurité peuvent être démontrées de façon indépendante lors d’une perturbation majeure des infrastructures?",
+          "editorialNote": "Les recherches publiques en anglais et en français ont porté sur le nuage souverain, la capacité de calcul pour l’IA, l’hébergement et la résilience sur sept jours, en privilégiant les dernières 36 heures. Le plan du 15 décembre a été retenu pour sa pertinence stratégique. La lecture des modules a échoué; les consignes intégrées de français québécois ont été utilisées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-19T09:59:24.681Z"
+      }
+    },
+    {
       "id": "2026-12-18",
       "date": "2026-12-18",
       "coverageStart": "2026-12-16T21:57:36.451Z",
@@ -330,50 +426,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-15T09:59:42.527Z"
-      }
-    },
-    {
-      "id": "2026-12-14",
-      "date": "2026-12-14",
-      "coverageStart": "2026-12-12T22:02:08.693Z",
-      "coverageEnd": "2026-12-14T10:02:08.693Z",
-      "generatedAt": "2026-12-14T10:02:08.693Z",
-      "publishedAt": "2026-12-14T10:02:08.693Z",
-      "readMinutes": 1,
-      "bigPicture": [],
-      "reads": [],
-      "radar": [],
-      "signals": [],
-      "day": "Monday",
-      "coverage": "December 12–14, 2026; seven-day lookback",
-      "headline": "No material developments today",
-      "deck": "English and French public searches found no new material hosting developments suitable for inclusion. Recent federal AI literacy announcements fall outside the infrastructure focus.",
-      "question": "How frequently should a sovereign cloud provider demonstrate recovery from a loss of its management plane?",
-      "editorialNote": "English and French searches covered Canadian sovereign cloud, AI infrastructure, data centres, cybersecurity and backup, with a seven-day lookback and emphasis on the last 36 hours. Results included previously covered policy and a December 13 AI literacy advisory outside the editorial scope. Embedded Quebec French guidance was used because no live skills were listed. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-14",
-          "date": "2026-12-14",
-          "coverageStart": "2026-12-12T22:02:08.693Z",
-          "coverageEnd": "2026-12-14T10:02:08.693Z",
-          "generatedAt": "2026-12-14T10:02:08.693Z",
-          "publishedAt": "2026-12-14T10:02:08.693Z",
-          "readMinutes": 1,
-          "bigPicture": [],
-          "reads": [],
-          "radar": [],
-          "signals": [],
-          "day": "Lundi",
-          "coverage": "Du 12 au 14 décembre 2026; recherche sur sept jours",
-          "headline": "Aucun développement important aujourd’hui",
-          "deck": "Les recherches publiques en anglais et en français n’ont révélé aucun nouveau développement important en matière d’hébergement à retenir. Les récentes annonces fédérales sur la littératie en IA dépassent le champ de cette veille sur les infrastructures.",
-          "question": "À quelle fréquence un fournisseur de services infonuagiques souverains devrait-il démontrer sa capacité de reprise après la perte de son plan de gestion ?",
-          "editorialNote": "Les recherches en anglais et en français ont porté sur l’infonuagique souveraine au Canada, les infrastructures d’IA, les centres de données, la cybersécurité et les sauvegardes, sur sept jours, en privilégiant les dernières 36 heures. Les résultats comprenaient des politiques déjà traitées et un avis du 13 décembre sur la littératie en IA, hors du champ de la veille. Les consignes intégrées de français québécois ont été utilisées puisqu’aucun module actif n’était répertorié. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-14T10:02:08.693Z"
       }
     }
   ]
