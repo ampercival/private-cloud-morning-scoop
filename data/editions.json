@@ -1,6 +1,102 @@
 {
   "editions": [
     {
+      "id": "2026-12-20",
+      "date": "2026-12-20",
+      "coverageStart": "2026-12-18T21:57:43.593Z",
+      "coverageEnd": "2026-12-20T09:57:43.593Z",
+      "generatedAt": "2026-12-20T09:57:43.593Z",
+      "publishedAt": "2026-12-20T09:57:43.593Z",
+      "readMinutes": 3,
+      "radar": [],
+      "signals": [],
+      "day": "Sunday",
+      "coverage": "December 18–20, 2026; seven-day lookback",
+      "headline": "Cohere launches sovereign AI coding platform",
+      "deck": "North Code is available on dedicated Cohere infrastructure, with customer-operated deployment planned for 2027.",
+      "bigPicture": [
+        "AI-assisted software development could create new demand for private inference, controlled development environments and auditable automation."
+      ],
+      "reads": [
+        {
+          "source": "Cohere",
+          "published": "2026-12-17",
+          "priority": "Strategic",
+          "url": "https://cohere.com/blog/introducing-north-code",
+          "verifiedAt": "2026-12-20T09:57:43.593Z",
+          "title": "North Code introduces governed AI coding",
+          "category": "Sovereign AI",
+          "what": "Cohere announced North Code on December 17, offering coding agents and centralized policy controls. IT Pro reported on the launch on December 18.",
+          "why": "Private cloud operators may need to support controlled inference and software development workflows alongside conventional hosting.",
+          "takeaway": "Assess deployment boundaries, model routing and audit requirements before planning capacity.",
+          "executiveSummary": {
+            "overview": "Cohere introduced North Code for enterprise software development on December 17. The company offers dedicated infrastructure today and plans customer-cloud and on-premises deployments in 2027. IT Pro corroborated the announced deployment schedule on December 18.",
+            "keyPoints": [
+              "Administrators can select approved model endpoints and apply centrally managed policies to agent activity.",
+              "The supplier describes exportable model-call audit records and configurable spending limits.",
+              "Customer-operated deployment is planned for 2027, without a confirmed release date."
+            ],
+            "implications": "Analysis: Hosting teams could assess whether existing private AI infrastructure can accommodate software development agents, including inference, repository connectivity and isolated execution environments. Capacity estimates should distinguish interactive developer requests from background automation and security review workloads. Procurement should establish where source code, prompts, audit records and credentials are processed and retained. Acceptance tests could verify endpoint restrictions, identity integration, network isolation, human approval requirements and recovery of the governance service. Cost models should account for accelerator utilization, concurrent sessions, storage and support. A limited pilot could establish baseline consumption and identify operational dependencies before committing to a larger deployment. Service owners should also determine whether model selection and policy enforcement remain functional when external services are unavailable.",
+            "watch": "Monitor the 2027 deployment roadmap, supported infrastructure, licensing, security assurance and evidence of disconnected operation.",
+            "caveat": "The announced controls are supplier claims. Independent reporting confirms the announcement, without establishing operational assurance, Canadian data residency or authorization for classified workloads."
+          }
+        }
+      ],
+      "question": "What evidence should a hosting operator require before permitting AI coding agents to access sensitive repositories?",
+      "editorialNote": "English and French public searches covered Canadian and international sovereign cloud, AI compute, hosting and resilience, emphasizing the last 36 hours with a seven-day lookback. The December 17 launch was selected for strategic relevance and December 18 independent coverage. Both live skill reads failed; embedded Quebec French guidance was used. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-20",
+          "date": "2026-12-20",
+          "coverageStart": "2026-12-18T21:57:43.593Z",
+          "coverageEnd": "2026-12-20T09:57:43.593Z",
+          "generatedAt": "2026-12-20T09:57:43.593Z",
+          "publishedAt": "2026-12-20T09:57:43.593Z",
+          "readMinutes": 3,
+          "radar": [],
+          "signals": [],
+          "day": "Dimanche",
+          "coverage": "Du 18 au 20 décembre 2026; recherche sur sept jours",
+          "headline": "Cohere lance une plateforme d’IA souveraine pour le développement logiciel",
+          "deck": "North Code est disponible sur une infrastructure dédiée de Cohere. Le déploiement sur les infrastructures des clients est prévu en 2027.",
+          "bigPicture": [
+            "Le développement logiciel assisté par l’IA pourrait accroître la demande en inférence privée, en environnements de développement contrôlés et en automatisation vérifiable."
+          ],
+          "reads": [
+            {
+              "source": "Cohere",
+              "published": "2026-12-17",
+              "priority": "Strategic",
+              "url": "https://cohere.com/blog/introducing-north-code",
+              "verifiedAt": "2026-12-20T09:57:43.593Z",
+              "title": "North Code intègre la gouvernance au développement assisté par l’IA",
+              "category": "IA souveraine",
+              "what": "Cohere a annoncé North Code le 17 décembre. La plateforme propose des agents de développement et une gestion centralisée des politiques. IT Pro a couvert le lancement le 18 décembre.",
+              "why": "Les exploitants de nuages privés pourraient devoir prendre en charge l’inférence contrôlée et les processus de développement logiciel en plus de l’hébergement classique.",
+              "takeaway": "Évaluer les périmètres de déploiement, l’acheminement des requêtes vers les modèles et les exigences d’audit avant de planifier la capacité.",
+              "executiveSummary": {
+                "overview": "Cohere a présenté North Code le 17 décembre pour le développement logiciel en entreprise. La société propose actuellement une infrastructure dédiée et prévoit des déploiements dans le nuage des clients et sur place en 2027. IT Pro a corroboré le calendrier annoncé le 18 décembre.",
+                "keyPoints": [
+                  "Les administrateurs peuvent sélectionner les points de terminaison autorisés des modèles et appliquer des politiques centralisées aux activités des agents.",
+                  "Le fournisseur décrit des journaux d’audit exportables des appels aux modèles et des plafonds de dépenses configurables.",
+                  "Le déploiement sur les infrastructures exploitées par les clients est prévu en 2027, sans date de disponibilité confirmée."
+                ],
+                "implications": "Analyse : les équipes d’hébergement pourraient évaluer si leurs infrastructures d’IA privées peuvent accueillir des agents de développement logiciel, notamment pour l’inférence, la connectivité aux dépôts de code et les environnements d’exécution isolés. Les estimations de capacité devraient distinguer les requêtes interactives des développeurs des tâches automatisées en arrière-plan et des analyses de sécurité. Les acquisitions devraient préciser où le code source, les requêtes, les journaux d’audit et les justificatifs d’identité sont traités et conservés. Les essais d’acceptation pourraient vérifier les restrictions des points de terminaison, l’intégration des identités, l’isolation réseau, les exigences d’approbation humaine et la reprise du service de gouvernance. Les modèles de coûts devraient tenir compte de l’utilisation des accélérateurs, des sessions simultanées, du stockage et du soutien. Un projet pilote limité pourrait établir une consommation de référence et cerner les dépendances opérationnelles avant un déploiement élargi. Les responsables des services devraient aussi vérifier si la sélection des modèles et l’application des politiques demeurent fonctionnelles lorsque les services externes sont indisponibles.",
+                "watch": "Suivre le calendrier de déploiement de 2027, les infrastructures prises en charge, les licences, les garanties de sécurité et les preuves de fonctionnement en mode déconnecté.",
+                "caveat": "Les mesures annoncées reposent sur les déclarations du fournisseur. La couverture indépendante confirme l’annonce sans établir les garanties opérationnelles, la résidence canadienne des données ni l’autorisation de traiter des charges de travail classifiées."
+              }
+            }
+          ],
+          "question": "Quelles preuves un exploitant de services d’hébergement devrait-il exiger avant d’autoriser des agents de développement logiciel à accéder à des dépôts sensibles?",
+          "editorialNote": "Les recherches publiques en anglais et en français ont porté sur le nuage souverain, la capacité de calcul pour l’IA, l’hébergement et la résilience au Canada et à l’étranger, en privilégiant les dernières 36 heures avec un recul de sept jours. Le lancement du 17 décembre a été retenu pour sa pertinence stratégique et sa couverture indépendante du 18 décembre. La lecture des deux modules a échoué; les consignes intégrées de français québécois ont été utilisées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-20T09:57:43.593Z"
+      }
+    },
+    {
       "id": "2026-12-19",
       "date": "2026-12-19",
       "coverageStart": "2026-12-17T21:59:24.681Z",
@@ -382,50 +478,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-16T09:56:50.756Z"
-      }
-    },
-    {
-      "id": "2026-12-15",
-      "date": "2026-12-15",
-      "coverageStart": "2026-12-13T22:00:00Z",
-      "coverageEnd": "2026-12-15T09:59:42.527Z",
-      "generatedAt": "2026-12-15T09:59:42.527Z",
-      "publishedAt": "2026-12-15T09:59:42.527Z",
-      "readMinutes": 1,
-      "bigPicture": [],
-      "reads": [],
-      "radar": [],
-      "signals": [],
-      "day": "Tuesday",
-      "coverage": "December 13–15, 2026; seven-day lookback",
-      "headline": "No material developments today",
-      "deck": "English and French searches found no sufficiently verified new hosting development for inclusion. Existing federal sovereign compute funding information remains relevant, but a new substantive change could not be established.",
-      "question": "What evidence should a sovereign hosting provider supply to demonstrate that its administrative access remains under Canadian control during an outage?",
-      "editorialNote": "Public English and French searches covered sovereign cloud, AI infrastructure, data centres, cybersecurity and backup, emphasizing the last 36 hours with a seven-day lookback. Existing federal funding information and previously covered policy were excluded because a substantive new change could not be verified. Embedded Quebec French guidance was used because no live skills were listed. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-15",
-          "date": "2026-12-15",
-          "coverageStart": "2026-12-13T22:00:00Z",
-          "coverageEnd": "2026-12-15T09:59:42.527Z",
-          "generatedAt": "2026-12-15T09:59:42.527Z",
-          "publishedAt": "2026-12-15T09:59:42.527Z",
-          "readMinutes": 1,
-          "bigPicture": [],
-          "reads": [],
-          "radar": [],
-          "signals": [],
-          "day": "Mardi",
-          "coverage": "Du 13 au 15 décembre 2026; recherche sur sept jours",
-          "headline": "Aucun développement important aujourd’hui",
-          "deck": "Les recherches en anglais et en français n’ont révélé aucun nouveau développement suffisamment vérifié en matière d’hébergement. Les renseignements fédéraux existants sur le financement du calcul souverain demeurent pertinents, mais aucun changement important n’a pu être établi.",
-          "question": "Quelles preuves un fournisseur d’hébergement souverain devrait-il fournir pour démontrer que ses accès administratifs demeurent sous contrôle canadien lors d’une panne?",
-          "editorialNote": "Les recherches publiques en anglais et en français ont porté sur l’infonuagique souveraine, les infrastructures d’IA, les centres de données, la cybersécurité et les sauvegardes, en privilégiant les dernières 36 heures sur une période de sept jours. Les renseignements fédéraux existants sur le financement et les politiques déjà traitées ont été écartés, faute de changement important vérifié. Les consignes intégrées de français québécois ont été utilisées puisqu’aucun module actif n’était répertorié. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-15T09:59:42.527Z"
       }
     }
   ]
