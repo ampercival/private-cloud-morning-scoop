@@ -1,6 +1,50 @@
 {
   "editions": [
     {
+      "id": "2026-12-21",
+      "date": "2026-12-21",
+      "coverageStart": "2026-12-19T21:55:43.453Z",
+      "coverageEnd": "2026-12-21T09:55:43.453Z",
+      "generatedAt": "2026-12-21T09:55:43.453Z",
+      "publishedAt": "2026-12-21T09:55:43.453Z",
+      "readMinutes": 1,
+      "bigPicture": [],
+      "reads": [],
+      "radar": [],
+      "signals": [],
+      "day": "Monday",
+      "coverage": "December 19–21, 2026; seven-day lookback",
+      "headline": "No material developments today",
+      "deck": "The public scan found no sufficiently new, verified developments for inclusion. Recent coverage of Ontario’s Guelph Data Centre repeats a December 11 announcement.",
+      "question": "How should public hosting operators measure the usable capacity available for recovery during a prolonged outage?",
+      "editorialNote": "English and French public searches covered Canadian and international sovereign cloud, AI compute, hosting and recovery, emphasizing the last 36 hours and extending to seven days. The December 20 Guelph article was a republication of December 11 reporting; recent federal compute fund pages did not establish a new program change. Both live skill reads failed; embedded Quebec French guidance was used. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-21",
+          "date": "2026-12-21",
+          "coverageStart": "2026-12-19T21:55:43.453Z",
+          "coverageEnd": "2026-12-21T09:55:43.453Z",
+          "generatedAt": "2026-12-21T09:55:43.453Z",
+          "publishedAt": "2026-12-21T09:55:43.453Z",
+          "readMinutes": 1,
+          "bigPicture": [],
+          "reads": [],
+          "radar": [],
+          "signals": [],
+          "day": "Lundi",
+          "coverage": "Du 19 au 21 décembre 2026; recherche sur sept jours",
+          "headline": "Aucun développement majeur aujourd’hui",
+          "deck": "La veille publique n’a relevé aucun développement suffisamment récent et vérifié pour être retenu. La couverture récente du centre de données de Guelph reprend une annonce du 11 décembre.",
+          "question": "Comment les exploitants de services d’hébergement publics devraient-ils mesurer la capacité utilisable pour la reprise lors d’une panne prolongée?",
+          "editorialNote": "Les recherches publiques en anglais et en français ont porté sur le nuage souverain, la capacité de calcul pour l’IA, l’hébergement et la reprise au Canada et à l’étranger, en privilégiant les dernières 36 heures avec un recul de sept jours. L’article du 20 décembre sur Guelph reprenait un reportage du 11 décembre; les pages fédérales récentes sur le fonds de calcul ne confirmaient aucun changement au programme. La lecture des deux modules a échoué; les consignes intégrées de français québécois ont été utilisées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-21T09:55:43.453Z"
+      }
+    },
+    {
       "id": "2026-12-20",
       "date": "2026-12-20",
       "coverageStart": "2026-12-18T21:57:43.593Z",
@@ -382,102 +426,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-17T09:59:59.700Z"
-      }
-    },
-    {
-      "id": "2026-12-16",
-      "date": "2026-12-16",
-      "coverageStart": "2026-12-14T21:56:50.756Z",
-      "coverageEnd": "2026-12-16T09:56:50.756Z",
-      "generatedAt": "2026-12-16T09:56:50.756Z",
-      "publishedAt": "2026-12-16T09:56:50.756Z",
-      "readMinutes": 3,
-      "radar": [],
-      "signals": [],
-      "day": "Wednesday",
-      "coverage": "December 14–16, 2026; seven-day lookback",
-      "headline": "AI demand constrains backup storage hardware choices",
-      "deck": "Backblaze reports limited drive availability, highlighting procurement and recovery design risks for private cloud operators.",
-      "bigPicture": [
-        "Storage capacity forecasts should account for hardware availability, rebuild performance and usable capacity after redundancy."
-      ],
-      "reads": [
-        {
-          "source": "The Register",
-          "published": "2026-12-15",
-          "priority": "Strategic",
-          "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
-          "verifiedAt": "2026-12-16T09:56:50.756Z",
-          "title": "AI demand narrows hard drive choices",
-          "category": "Storage and resilience",
-          "what": "The Register reports that 96% of Backblaze’s third-quarter drive deployments were at least 20 TB, amid supply constraints.",
-          "why": "Larger drives can improve density while increasing rebuild duration and redundancy requirements.",
-          "takeaway": "Model recovery performance and usable capacity before substituting larger drives.",
-          "executiveSummary": {
-            "overview": "Reporting on December 15 describes how cloud storage operator Backblaze is adapting its hardware choices to constrained supply. The company reports that it has qualified no new drive models for two consecutive quarters. This is a useful operational signal for operators planning bulk storage and backup expansion.",
-            "keyPoints": [
-              "Backblaze attributes its limited selection to availability constraints and competing hyperscaler demand.",
-              "Higher drive density can reduce rack and power requirements, while rebuild duration and redundancy overhead may increase.",
-              "The reported experience suggests that procurement substitutions should trigger renewed recovery testing."
-            ],
-            "implications": "Analysis: sovereign private cloud operators should incorporate alternative drive configurations into capacity plans. A procurement model based solely on raw terabytes could underestimate the infrastructure needed to meet durability and recovery objectives. Test degraded-mode throughput, concurrent rebuilds and restore performance against service commitments. Include spare inventory and supplier lead times in the cost model, especially where security requirements limit acceptable hardware substitutions.",
-            "watch": "Track supplier lead times, usable capacity per rack, rebuild duration and the cost of maintaining spare inventory over the next procurement cycle.",
-            "caveat": "The figures describe one US storage operator’s experience. They do not establish Canadian supplier availability or predict failure rates for other storage architectures."
-          }
-        }
-      ],
-      "question": "How much additional usable storage capacity is needed to maintain recovery objectives during a prolonged hardware supply constraint?",
-      "editorialNote": "English and French public searches emphasized the last 36 hours with a seven-day lookback. Quebec hosting guidance was updated December 15 but applies from May 20; no new policy change was established. Embedded Quebec French guidance was used because no live skills were listed. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-16",
-          "date": "2026-12-16",
-          "coverageStart": "2026-12-14T21:56:50.756Z",
-          "coverageEnd": "2026-12-16T09:56:50.756Z",
-          "generatedAt": "2026-12-16T09:56:50.756Z",
-          "publishedAt": "2026-12-16T09:56:50.756Z",
-          "readMinutes": 3,
-          "radar": [],
-          "signals": [],
-          "day": "Mercredi",
-          "coverage": "Du 14 au 16 décembre 2026; recherche sur sept jours",
-          "headline": "La demande liée à l’IA limite le choix de matériel de stockage pour les sauvegardes",
-          "deck": "Backblaze signale des contraintes d’approvisionnement en disques, ce qui soulève des enjeux d’acquisition et de conception de la reprise pour les exploitants de nuages privés.",
-          "bigPicture": [
-            "Les prévisions de capacité de stockage devraient tenir compte de la disponibilité du matériel, des délais de reconstruction et de la capacité utile après redondance."
-          ],
-          "reads": [
-            {
-              "source": "The Register",
-              "published": "2026-12-15",
-              "priority": "Strategic",
-              "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
-              "verifiedAt": "2026-12-16T09:56:50.756Z",
-              "title": "La demande liée à l’IA restreint le choix de disques durs",
-              "category": "Stockage et résilience",
-              "what": "The Register rapporte que 96 % des disques déployés par Backblaze au troisième trimestre avaient une capacité d’au moins 20 To, dans un contexte de pénurie.",
-              "why": "Les disques de grande capacité peuvent améliorer la densité tout en augmentant les délais de reconstruction et les besoins de redondance.",
-              "takeaway": "Modéliser la performance de reprise et la capacité utile avant de remplacer les disques par des modèles de plus grande capacité.",
-              "executiveSummary": {
-                "overview": "Un article du 15 décembre décrit comment Backblaze adapte ses choix de matériel aux contraintes d’approvisionnement. L’entreprise indique n’avoir qualifié aucun nouveau modèle de disque depuis deux trimestres. Cette expérience constitue un signal opérationnel pour les exploitants qui planifient une expansion du stockage et des sauvegardes.",
-                "keyPoints": [
-                  "Backblaze attribue le choix limité aux contraintes d’approvisionnement et à la demande concurrente des fournisseurs infonuagiques à très grande échelle.",
-                  "Une densité accrue peut réduire les besoins en baies et en énergie, tout en augmentant les délais de reconstruction et les besoins de redondance.",
-                  "Cette expérience suggère que les substitutions de matériel devraient entraîner de nouveaux essais de reprise."
-                ],
-                "implications": "Analyse : les exploitants de nuages privés souverains devraient intégrer différentes configurations de disques à leurs plans de capacité. Un modèle d’acquisition fondé uniquement sur la capacité brute pourrait sous-estimer les infrastructures nécessaires pour atteindre les objectifs de durabilité et de reprise. Il convient de tester le débit en mode dégradé, les reconstructions simultanées et la restauration selon les engagements de service. Le modèle de coûts devrait intégrer les pièces de rechange et les délais d’approvisionnement, particulièrement lorsque les exigences de sécurité limitent les substitutions acceptables.",
-                "watch": "Surveiller les délais des fournisseurs, la capacité utile par baie, la durée de reconstruction et le coût des stocks de pièces de rechange au prochain cycle d’acquisition.",
-                "caveat": "Les chiffres décrivent l’expérience d’un exploitant américain. Ils ne permettent pas d’établir la disponibilité du matériel au Canada ni de prévoir les taux de défaillance d’autres architectures."
-              }
-            }
-          ],
-          "question": "Quelle capacité de stockage utile supplémentaire faut-il prévoir pour respecter les objectifs de reprise lors de contraintes prolongées d’approvisionnement en matériel?",
-          "editorialNote": "Les recherches publiques en anglais et en français ont privilégié les dernières 36 heures sur une période de sept jours. Les orientations québécoises en hébergement ont été mises à jour le 15 décembre, mais s’appliquent depuis le 20 mai; aucun changement de politique n’a été établi. Les consignes intégrées de français québécois ont été utilisées, faute de module actif répertorié. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-16T09:56:50.756Z"
       }
     }
   ]
