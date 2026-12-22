@@ -1,6 +1,102 @@
 {
   "editions": [
     {
+      "id": "2026-12-22",
+      "date": "2026-12-22",
+      "coverageStart": "2026-12-20T21:58:19Z",
+      "coverageEnd": "2026-12-22T09:58:19Z",
+      "generatedAt": "2026-12-22T09:58:19Z",
+      "publishedAt": "2026-12-22T09:58:19Z",
+      "readMinutes": 3,
+      "radar": [],
+      "signals": [],
+      "day": "Tuesday",
+      "coverage": "December 20–22, 2026; seven-day lookback",
+      "headline": "Sopra Steria expands sovereign cloud partnership to the Netherlands",
+      "deck": "The expansion offers a customer-site cloud option and a workload-level sovereignty assessment for regulated organizations.",
+      "bigPicture": [
+        "A shared platform architecture could help integrate sovereign private cloud into existing hybrid hosting portfolios."
+      ],
+      "reads": [
+        {
+          "source": "Sopra Steria",
+          "published": "2026-12-15",
+          "priority": "Strategic",
+          "url": "https://www.soprasteria.nl/newsroom/news/news/sopra-steria-en-ovhcloud-versterken-samenwerking-voor-soevereine-cloud-in-nederland",
+          "verifiedAt": "2026-12-22T09:58:19Z",
+          "title": "Dutch sovereign cloud partnership expands",
+          "category": "Private cloud",
+          "what": "Sopra Steria announced the Dutch expansion in a release dated December 15 and posted December 16. OVHcloud supplies infrastructure and Sopra Steria provides integration and management. Techzine covered the expansion on December 16.",
+          "why": "The model illustrates how infrastructure suppliers and service integrators can divide responsibilities for sovereign hosting.",
+          "takeaway": "Define workload placement criteria and verify disconnected operations before committing to a shared platform.",
+          "executiveSummary": {
+            "overview": "Sopra Steria is extending its existing OVHcloud partnership to the Dutch market, targeting government, energy and health organizations. Its announcement describes customer-site deployment, including isolated environments, and a phased migration process. Techzine independently reported the expansion on December 16.",
+            "keyPoints": [
+              "The partnership assigns infrastructure supply to OVHcloud and integration, security and management to Sopra Steria.",
+              "The proposed assessment evaluates sovereignty requirements for individual applications and datasets before migration.",
+              "A standardized container platform is intended to support application portability across hosting environments."
+            ],
+            "implications": "Analysis: Canadian public hosting operators could use a similar assessment to establish placement criteria for workloads based on jurisdiction, administrative access, continuity and data sensitivity. A common container platform may reduce application migration effort, although dependencies on storage, networking, identity and managed databases still require testing. Procurement should specify responsibility for patching, privileged access, incident response, recovery and software licensing across infrastructure and integration suppliers. For disconnected environments, acceptance testing should cover local authentication, offline updates, certificate renewal, monitoring and restoration without external connectivity. A three-year cost model should include dedicated capacity, integration labour, support, recovery infrastructure and the cost of maintaining isolated management services. A small representative pilot could measure migration effort and operational overhead before expanding the service catalogue.",
+            "watch": "Monitor customer deployments, independently assessed security controls, service pricing and evidence of portability and disconnected recovery.",
+            "caveat": "The announcement describes supplier capabilities and market expansion. It provides no independent assurance of operational autonomy, Canadian residency or suitability for Canadian classified workloads."
+          }
+        }
+      ],
+      "question": "Which responsibilities should remain under direct public-sector control when a sovereign cloud uses an external integrator?",
+      "editorialNote": "English and French public searches covered Canadian and international sovereign cloud, AI compute, hosting and resilience. The December 15 release, posted December 16, was selected under the seven-day exception for strategic relevance; Techzine corroborated the expansion. Both live skill reads failed; embedded Quebec French guidance was used. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-22",
+          "date": "2026-12-22",
+          "coverageStart": "2026-12-20T21:58:19Z",
+          "coverageEnd": "2026-12-22T09:58:19Z",
+          "generatedAt": "2026-12-22T09:58:19Z",
+          "publishedAt": "2026-12-22T09:58:19Z",
+          "readMinutes": 3,
+          "radar": [],
+          "signals": [],
+          "day": "Mardi",
+          "coverage": "Du 20 au 22 décembre 2026; recherche sur sept jours",
+          "headline": "Sopra Steria étend son partenariat en infonuagique souveraine aux Pays-Bas",
+          "deck": "Cette expansion propose une infrastructure infonuagique sur place et une évaluation de la souveraineté par charge de travail pour les organisations réglementées.",
+          "bigPicture": [
+            "Une architecture de plateforme commune pourrait faciliter l’intégration du nuage privé souverain aux portefeuilles d’hébergement hybride existants."
+          ],
+          "reads": [
+            {
+              "source": "Sopra Steria",
+              "published": "2026-12-15",
+              "priority": "Strategic",
+              "url": "https://www.soprasteria.nl/newsroom/news/news/sopra-steria-en-ovhcloud-versterken-samenwerking-voor-soevereine-cloud-in-nederland",
+              "verifiedAt": "2026-12-22T09:58:19Z",
+              "title": "Expansion du partenariat infonuagique souverain aux Pays-Bas",
+              "category": "Nuage privé",
+              "what": "Sopra Steria a annoncé cette expansion dans un communiqué daté du 15 décembre et publié le 16 décembre. OVHcloud fournit l’infrastructure et Sopra Steria assure l’intégration et la gestion. Techzine a couvert cette expansion le 16 décembre.",
+              "why": "Ce modèle illustre la répartition des responsabilités en matière d’hébergement souverain entre fournisseurs d’infrastructure et intégrateurs de services.",
+              "takeaway": "Définir les critères de placement des charges de travail et vérifier le fonctionnement en mode déconnecté avant de retenir une plateforme commune.",
+              "executiveSummary": {
+                "overview": "Sopra Steria étend son partenariat avec OVHcloud au marché néerlandais, en ciblant les administrations publiques, le secteur énergétique et celui de la santé. Le communiqué décrit le déploiement sur place, notamment en milieu isolé, et une migration progressive. Techzine a couvert cette expansion le 16 décembre.",
+                "keyPoints": [
+                  "OVHcloud fournit l’infrastructure, tandis que Sopra Steria assure l’intégration, la sécurité et la gestion.",
+                  "L’évaluation proposée porte sur les exigences de souveraineté de chaque application et ensemble de données avant la migration.",
+                  "Une plateforme de conteneurs normalisée vise à faciliter la portabilité des applications entre les environnements d’hébergement."
+                ],
+                "implications": "Analyse : les exploitants de services d’hébergement publics canadiens pourraient utiliser une évaluation semblable pour établir des critères de placement selon la compétence juridique, les accès administratifs, la continuité et la sensibilité des données. Une plateforme de conteneurs commune pourrait réduire les efforts de migration, bien que les dépendances au stockage, au réseau, aux identités et aux bases de données gérées nécessitent des essais. Les acquisitions devraient préciser les responsabilités relatives aux correctifs, aux accès privilégiés, aux interventions en cas d’incident, à la reprise et aux licences. Pour les environnements déconnectés, les essais d’acceptation devraient couvrir l’authentification locale, les mises à jour hors ligne, le renouvellement des certificats, la surveillance et la restauration sans connectivité externe. Un modèle de coûts sur trois ans devrait inclure la capacité dédiée, les travaux d’intégration, le soutien, l’infrastructure de reprise et le maintien des services de gestion isolés. Un projet pilote représentatif pourrait mesurer les efforts de migration et les coûts d’exploitation avant l’élargissement du catalogue de services.",
+                "watch": "Suivre les déploiements chez les clients, les évaluations indépendantes des mesures de sécurité, les tarifs et les preuves de portabilité et de reprise en mode déconnecté.",
+                "caveat": "Le communiqué décrit les capacités des fournisseurs et leur expansion commerciale. Il ne fournit aucune assurance indépendante quant à l’autonomie opérationnelle, à la résidence canadienne des données ou à la prise en charge de charges de travail classifiées canadiennes."
+              }
+            }
+          ],
+          "question": "Quelles responsabilités devraient demeurer sous le contrôle direct du secteur public lorsqu’un nuage souverain fait appel à un intégrateur externe?",
+          "editorialNote": "Les recherches publiques en anglais et en français ont porté sur le nuage souverain, la capacité de calcul pour l’IA, l’hébergement et la résilience au Canada et à l’étranger. Le communiqué daté du 15 décembre et publié le 16 décembre a été retenu en vertu de l’exception de sept jours pour sa pertinence stratégique; Techzine a corroboré l’expansion. La lecture des deux modules a échoué; les consignes intégrées de français québécois ont été utilisées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-22T09:58:19Z"
+      }
+    },
+    {
       "id": "2026-12-21",
       "date": "2026-12-21",
       "coverageStart": "2026-12-19T21:55:43.453Z",
@@ -330,102 +426,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-18T09:57:36.451Z"
-      }
-    },
-    {
-      "id": "2026-12-17",
-      "date": "2026-12-17",
-      "coverageStart": "2026-12-15T21:59:59.700Z",
-      "coverageEnd": "2026-12-17T09:59:59.700Z",
-      "generatedAt": "2026-12-17T09:59:59.700Z",
-      "publishedAt": "2026-12-17T09:59:59.700Z",
-      "readMinutes": 3,
-      "radar": [],
-      "signals": [],
-      "day": "Thursday",
-      "coverage": "December 15–17, 2026; seven-day lookback",
-      "headline": "Cloud concentration raises operational continuity questions",
-      "deck": "New academic commentary examines dependency on major cloud providers following a November Microsoft 365 outage.",
-      "bigPicture": [
-        "Sovereign hosting continuity plans should account for dependencies outside the hosting environment, including identity and collaboration services."
-      ],
-      "reads": [
-        {
-          "source": "Media@LSE",
-          "published": "2026-12-16",
-          "priority": "Strategic",
-          "url": "https://blogs.lse.ac.uk/medialse/2026/12/16/too-big-and-still-failing-what-the-latest-microsoft-outage-reveals-about-cloud-giants/",
-          "verifiedAt": "2026-12-17T09:59:59.700Z",
-          "title": "Researchers examine cloud dependency after Microsoft outage",
-          "category": "Operational resilience",
-          "what": "A December 16 commentary by researchers at LSE and Bristol examines the November Microsoft 365 disruption and broader concentration of cloud services.",
-          "why": "Shared dependencies can impair operational response even when hosted workloads remain available.",
-          "takeaway": "Test continuity of administration and incident coordination independently of external productivity services.",
-          "executiveSummary": {
-            "overview": "The authors use a November Microsoft 365 disruption to examine how reliance on major cloud providers develops across institutions. Their December 16 commentary is a strategic perspective on concentration and dependency.",
-            "keyPoints": [
-              "The commentary connects service disruption with institutional reliance on shared digital platforms.",
-              "Analysis: infrastructure availability alone cannot establish that operators can coordinate an effective response.",
-              "Analysis: continuity exercises should include loss of external communications and identity dependencies."
-            ],
-            "implications": "Analysis: map dependencies for each critical hosting service, including administrative authentication, ticketing, communications and supplier support. Establish which functions must remain available during a third-party outage. Test emergency access and alternative coordination channels with appropriate security controls. Assign ownership of these dependencies and include the cost of maintaining independent recovery capabilities in service planning.",
-            "watch": "Track whether continuity exercises demonstrate effective incident coordination when external collaboration and authentication services are unavailable.",
-            "caveat": "This is academic commentary about an earlier productivity service outage, not a new infrastructure incident or a technical root cause report."
-          }
-        }
-      ],
-      "question": "Which external services must remain available for a sovereign hosting team to execute its recovery procedures?",
-      "editorialNote": "English and French public searches emphasized the last 36 hours with a seven-day lookback. The Canadian compute fund deadline was previously covered; the Core42 storage announcement originated December 8, outside the window. Embedded Quebec French guidance was used because no live skills were listed. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-17",
-          "date": "2026-12-17",
-          "coverageStart": "2026-12-15T21:59:59.700Z",
-          "coverageEnd": "2026-12-17T09:59:59.700Z",
-          "generatedAt": "2026-12-17T09:59:59.700Z",
-          "publishedAt": "2026-12-17T09:59:59.700Z",
-          "readMinutes": 3,
-          "radar": [],
-          "signals": [],
-          "day": "Jeudi",
-          "coverage": "Du 15 au 17 décembre 2026; recherche sur sept jours",
-          "headline": "La concentration des services infonuagiques soulève des enjeux de continuité opérationnelle",
-          "deck": "Une nouvelle analyse universitaire examine la dépendance envers les grands fournisseurs infonuagiques à la suite d’une panne de Microsoft 365 en novembre.",
-          "bigPicture": [
-            "Les plans de continuité de l’hébergement souverain devraient tenir compte des dépendances externes, notamment les services d’identité et de collaboration."
-          ],
-          "reads": [
-            {
-              "source": "Media@LSE",
-              "published": "2026-12-16",
-              "priority": "Strategic",
-              "url": "https://blogs.lse.ac.uk/medialse/2026/12/16/too-big-and-still-failing-what-the-latest-microsoft-outage-reveals-about-cloud-giants/",
-              "verifiedAt": "2026-12-17T09:59:59.700Z",
-              "title": "Des chercheurs examinent la dépendance infonuagique après une panne de Microsoft",
-              "category": "Résilience opérationnelle",
-              "what": "Une analyse du 16 décembre signée par des chercheurs de la LSE et de Bristol examine la panne de Microsoft 365 en novembre et la concentration des services infonuagiques.",
-              "why": "Les dépendances communes peuvent nuire aux interventions opérationnelles même lorsque les charges de travail hébergées demeurent disponibles.",
-              "takeaway": "Tester la continuité de l’administration et de la coordination des incidents indépendamment des services bureautiques externes.",
-              "executiveSummary": {
-                "overview": "Les auteurs s’appuient sur une panne de Microsoft 365 en novembre pour examiner la dépendance des institutions envers les grands fournisseurs infonuagiques. Leur analyse du 16 décembre présente une perspective stratégique sur la concentration et la dépendance.",
-                "keyPoints": [
-                  "L’analyse établit un lien entre les interruptions de service et la dépendance institutionnelle envers les plateformes numériques communes.",
-                  "Analyse : la disponibilité des infrastructures ne suffit pas à établir la capacité des exploitants à coordonner une intervention efficace.",
-                  "Analyse : les exercices de continuité devraient inclure la perte des services externes de communication et d’identité."
-                ],
-                "implications": "Analyse : cartographier les dépendances de chaque service d’hébergement critique, notamment l’authentification administrative, la gestion des billets, les communications et le soutien des fournisseurs. Déterminer les fonctions qui doivent demeurer disponibles lors d’une panne externe. Tester les accès d’urgence et les moyens de coordination de rechange avec des contrôles de sécurité appropriés. Attribuer la responsabilité de ces dépendances et intégrer le coût des capacités de reprise indépendantes à la planification des services.",
-                "watch": "Vérifier si les exercices de continuité démontrent une coordination efficace des incidents lorsque les services externes de collaboration et d’authentification sont indisponibles.",
-                "caveat": "Il s’agit d’une analyse universitaire portant sur une panne antérieure de services bureautiques; elle ne constitue ni un nouvel incident d’infrastructure ni un rapport technique sur les causes."
-              }
-            }
-          ],
-          "question": "Quels services externes doivent demeurer disponibles pour qu’une équipe d’hébergement souverain puisse exécuter ses procédures de reprise?",
-          "editorialNote": "Les recherches publiques en anglais et en français ont privilégié les dernières 36 heures sur une période de sept jours. L’échéance du fonds canadien de calcul a déjà été couverte; l’annonce de Core42 sur le stockage remonte au 8 décembre, hors de la période. Les consignes intégrées de français québécois ont été utilisées, faute de module actif répertorié. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-17T09:59:59.700Z"
       }
     }
   ]
