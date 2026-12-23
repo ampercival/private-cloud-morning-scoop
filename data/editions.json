@@ -1,6 +1,50 @@
 {
   "editions": [
     {
+      "id": "2026-12-23",
+      "date": "2026-12-23",
+      "coverageStart": "2026-12-21T22:04:56.193Z",
+      "coverageEnd": "2026-12-23T10:04:56.193Z",
+      "generatedAt": "2026-12-23T10:04:56.193Z",
+      "publishedAt": "2026-12-23T10:04:56.193Z",
+      "readMinutes": 1,
+      "bigPicture": [],
+      "reads": [],
+      "radar": [],
+      "signals": [],
+      "day": "Wednesday",
+      "coverage": "December 21–23, 2026; seven-day lookback",
+      "headline": "No material developments today",
+      "deck": "The public scan found no sufficiently new, verified developments for inclusion. Recent coverage of HPE sovereign cloud capabilities repeats a December 2 announcement.",
+      "question": "How should a sovereign hosting service demonstrate that its management plane can recover independently of external connectivity?",
+      "editorialNote": "English and French public searches covered sovereign cloud, AI compute, hosting and recovery in Canada and internationally, with a seven-day lookback. December 21 coverage of HPE repeated its December 2 announcement; December 17 reporting on the Canadian compute fund referred to the November 26 expansion. Both live skill reads returned internal errors; embedded Quebec French guidance was used. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-23",
+          "date": "2026-12-23",
+          "coverageStart": "2026-12-21T22:04:56.193Z",
+          "coverageEnd": "2026-12-23T10:04:56.193Z",
+          "generatedAt": "2026-12-23T10:04:56.193Z",
+          "publishedAt": "2026-12-23T10:04:56.193Z",
+          "readMinutes": 1,
+          "bigPicture": [],
+          "reads": [],
+          "radar": [],
+          "signals": [],
+          "day": "Mercredi",
+          "coverage": "Du 21 au 23 décembre 2026; recherche sur sept jours",
+          "headline": "Aucun développement majeur aujourd’hui",
+          "deck": "La veille publique n’a relevé aucun développement suffisamment récent et vérifié pour être retenu. La couverture récente des capacités infonuagiques souveraines de HPE reprend une annonce du 2 décembre.",
+          "question": "Comment un service d’hébergement souverain devrait-il démontrer que son plan de gestion peut être rétabli sans connectivité externe?",
+          "editorialNote": "Les recherches publiques en anglais et en français ont porté sur le nuage souverain, la capacité de calcul pour l’IA, l’hébergement et la reprise au Canada et à l’étranger, avec un recul de sept jours. La couverture du 21 décembre concernant HPE reprenait son annonce du 2 décembre; le reportage du 17 décembre sur le fonds canadien de calcul faisait référence à l’élargissement du 26 novembre. La lecture des deux modules a échoué en raison d’erreurs internes; les consignes intégrées de français québécois ont été utilisées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-23T10:04:56.193Z"
+      }
+    },
+    {
       "id": "2026-12-22",
       "date": "2026-12-22",
       "coverageStart": "2026-12-20T21:58:19Z",
@@ -330,102 +374,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-19T09:59:24.681Z"
-      }
-    },
-    {
-      "id": "2026-12-18",
-      "date": "2026-12-18",
-      "coverageStart": "2026-12-16T21:57:36.451Z",
-      "coverageEnd": "2026-12-18T09:57:36.451Z",
-      "generatedAt": "2026-12-18T09:57:36.451Z",
-      "publishedAt": "2026-12-18T09:57:36.451Z",
-      "readMinutes": 3,
-      "radar": [],
-      "signals": [],
-      "day": "Friday",
-      "coverage": "December 16–18, 2026; seven-day lookback",
-      "headline": "Thales launches German sovereign cloud with isolated infrastructure",
-      "deck": "The German S3NS platform combines local ownership and operations with Google Cloud technology; general availability is planned for early 2027.",
-      "bigPicture": [
-        "The German model offers a concrete reference for separating infrastructure operations from the underlying technology supplier."
-      ],
-      "reads": [
-        {
-          "source": "S3NS",
-          "published": "2026-12-16",
-          "priority": "Strategic",
-          "url": "https://www.s3ns.io/en/news/european-cloud-germany",
-          "verifiedAt": "2026-12-18T09:57:36.451Z",
-          "title": "S3NS launches German sovereign cloud",
-          "category": "Operational sovereignty",
-          "what": "Thales announced the launch on December 16. Early-access testing is underway across a platform designed around three isolated Berlin-region data centres.",
-          "why": "The ownership and operating model is relevant to Canadian procurement of sovereign commercial cloud.",
-          "takeaway": "Require evidence of operational independence, including recovery and software maintenance.",
-          "executiveSummary": {
-            "overview": "Thales announced its German sovereign cloud platform on December 16. Its wholly owned German subsidiary S3NS will operate three isolated data centres using Google Cloud technology. The announcement describes early-access testing and targets general availability in the first quarter of 2027.",
-            "keyPoints": [
-              "The supplier describes a locally operated platform with independent governance and physical isolation.",
-              "The platform targets German public authorities, critical infrastructure operators and regulated industries.",
-              "The supplier aims to meet German BSI C5 and C3A requirements; the announcement does not establish completed certification."
-            ],
-            "implications": "Analysis: Canadian buyers could use this model to examine how a domestic operator can retain control while licensing foreign technology. Procurement should establish who controls administrative identities, encryption keys, software updates and emergency support. Contracts should define the ability to operate during supplier disruption, including access to patches and recovery tooling. Acceptance testing should cover restoration and management-plane isolation. The cost of maintaining these capabilities should be reflected in service pricing.",
-            "watch": "Track general availability, independent assurance evidence, contractual access restrictions and demonstrated cross-site recovery performance.",
-            "caveat": "The launch is a supplier announcement corroborated by PYMNTS reporting on December 16. German assurance objectives do not establish compliance with Canadian security requirements."
-          }
-        }
-      ],
-      "question": "What evidence would establish that a locally operated cloud can continue functioning during a prolonged disruption of its technology supplier?",
-      "editorialNote": "English and French public searches emphasized the last 36 hours with a seven-day lookback. The December 16 German launch was selected for its strategic relevance. Embedded Quebec French guidance was used because no live skills were listed. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-18",
-          "date": "2026-12-18",
-          "coverageStart": "2026-12-16T21:57:36.451Z",
-          "coverageEnd": "2026-12-18T09:57:36.451Z",
-          "generatedAt": "2026-12-18T09:57:36.451Z",
-          "publishedAt": "2026-12-18T09:57:36.451Z",
-          "readMinutes": 3,
-          "radar": [],
-          "signals": [],
-          "day": "Vendredi",
-          "coverage": "Du 16 au 18 décembre 2026; recherche sur sept jours",
-          "headline": "Thales lance un nuage souverain en Allemagne avec des infrastructures isolées",
-          "deck": "La plateforme allemande de S3NS combine la propriété et l’exploitation locales avec la technologie de Google Cloud; sa disponibilité générale est prévue au début de 2027.",
-          "bigPicture": [
-            "Le modèle allemand offre un exemple concret de séparation entre l’exploitation des infrastructures et le fournisseur de technologie sous-jacente."
-          ],
-          "reads": [
-            {
-              "source": "S3NS",
-              "published": "2026-12-16",
-              "priority": "Strategic",
-              "url": "https://www.s3ns.io/en/news/european-cloud-germany",
-              "verifiedAt": "2026-12-18T09:57:36.451Z",
-              "title": "S3NS lance un nuage souverain en Allemagne",
-              "category": "Souveraineté opérationnelle",
-              "what": "Thales a annoncé le lancement le 16 décembre. Des essais en accès anticipé sont en cours sur une plateforme conçue autour de trois centres de données isolés dans la région de Berlin.",
-              "why": "Le modèle de propriété et d’exploitation est pertinent pour l’acquisition de services infonuagiques commerciaux souverains au Canada.",
-              "takeaway": "Exiger des preuves d’autonomie opérationnelle, notamment pour la reprise et la maintenance logicielle.",
-              "executiveSummary": {
-                "overview": "Thales a annoncé sa plateforme infonuagique souveraine allemande le 16 décembre. Sa filiale allemande en propriété exclusive, S3NS, exploitera trois centres de données isolés utilisant la technologie de Google Cloud. Des essais en accès anticipé sont en cours et la disponibilité générale est prévue au premier trimestre de 2027.",
-                "keyPoints": [
-                  "Le fournisseur décrit une plateforme exploitée localement, dotée d’une gouvernance indépendante et d’une isolation physique.",
-                  "La plateforme vise les administrations publiques allemandes, les exploitants d’infrastructures critiques et les secteurs réglementés.",
-                  "Le fournisseur vise les exigences C5 et C3A du BSI allemand; l’annonce ne confirme pas l’obtention des certifications."
-                ],
-                "implications": "Analyse : les acheteurs canadiens pourraient s’appuyer sur ce modèle pour examiner comment un exploitant national peut conserver le contrôle tout en utilisant des technologies étrangères sous licence. Les acquisitions devraient préciser qui contrôle les identités administratives, les clés de chiffrement, les mises à jour logicielles et le soutien d’urgence. Les contrats devraient définir la capacité de poursuivre les activités lors d’une interruption chez le fournisseur, y compris l’accès aux correctifs et aux outils de reprise. Les essais d’acceptation devraient couvrir la restauration et l’isolation du plan de gestion. Le coût de maintien de ces capacités devrait être intégré à la tarification.",
-                "watch": "Suivre la disponibilité générale, les preuves d’assurance indépendante, les restrictions contractuelles d’accès et les résultats des essais de reprise entre sites.",
-                "caveat": "Il s’agit d’une annonce du fournisseur corroborée par un article de PYMNTS du 16 décembre. Les objectifs d’assurance allemands ne démontrent pas la conformité aux exigences canadiennes de sécurité."
-              }
-            }
-          ],
-          "question": "Quelles preuves permettraient d’établir qu’un nuage exploité localement peut continuer à fonctionner lors d’une interruption prolongée chez son fournisseur de technologie?",
-          "editorialNote": "Les recherches publiques en anglais et en français ont privilégié les dernières 36 heures sur une période de sept jours. Le lancement allemand du 16 décembre a été retenu pour sa pertinence stratégique. Les consignes intégrées de français québécois ont été utilisées, faute de module actif répertorié. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-18T09:57:36.451Z"
       }
     }
   ]
