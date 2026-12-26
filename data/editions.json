@@ -1,6 +1,50 @@
 {
   "editions": [
     {
+      "id": "2026-12-26",
+      "date": "2026-12-26",
+      "coverageStart": "2026-12-24T22:05:13.123Z",
+      "coverageEnd": "2026-12-26T10:05:13.123Z",
+      "generatedAt": "2026-12-26T10:05:13.123Z",
+      "publishedAt": "2026-12-26T10:05:13.123Z",
+      "readMinutes": 1,
+      "bigPicture": [],
+      "reads": [],
+      "radar": [],
+      "signals": [],
+      "day": "Saturday",
+      "coverage": "December 24–26, 2026; seven-day lookback",
+      "headline": "No material developments today",
+      "deck": "The holiday-period scan found no sufficiently consequential new hosting or sovereign AI infrastructure development beyond previously reported items.",
+      "question": "How should hosting services assess supplier financial resilience and continuity of access to dedicated computing capacity?",
+      "editorialNote": "English and French searches covered Canadian and international sovereign cloud, AI infrastructure, backup and recovery, with a seven-day lookback. Uniserve’s December 23 financing update concerned equipment already reported operational on December 15; no additional capacity was established. December 25 sovereignty commentary did not establish a new hosting development. Both live skill reads returned internal errors; embedded Quebec French guidance was used. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
+      "translations": {
+        "fr": {
+          "id": "2026-12-26",
+          "date": "2026-12-26",
+          "coverageStart": "2026-12-24T22:05:13.123Z",
+          "coverageEnd": "2026-12-26T10:05:13.123Z",
+          "generatedAt": "2026-12-26T10:05:13.123Z",
+          "publishedAt": "2026-12-26T10:05:13.123Z",
+          "readMinutes": 1,
+          "bigPicture": [],
+          "reads": [],
+          "radar": [],
+          "signals": [],
+          "day": "Samedi",
+          "coverage": "Du 24 au 26 décembre 2026; recherche sur sept jours",
+          "headline": "Aucun développement majeur aujourd’hui",
+          "deck": "La veille de la période des Fêtes n’a relevé aucun nouveau développement suffisamment important en matière d’hébergement ou d’infrastructure d’IA souveraine au-delà des sujets déjà traités.",
+          "question": "Comment les services d’hébergement devraient-ils évaluer la résilience financière des fournisseurs et la continuité de l’accès à une capacité de calcul dédiée?",
+          "editorialNote": "Les recherches en anglais et en français ont porté sur l’infonuagique souveraine, les infrastructures d’IA, la sauvegarde et la reprise au Canada et à l’étranger, sur une période de sept jours. La mise à jour financière d’Uniserve du 23 décembre concernait du matériel déclaré opérationnel le 15 décembre; aucune capacité supplémentaire n’a été établie. Le commentaire du 25 décembre sur la souveraineté ne faisait état d’aucun nouveau développement en hébergement. La lecture des deux modules a échoué en raison d’erreurs internes; les consignes intégrées de français québécois ont été utilisées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
+        }
+      },
+      "translation": {
+        "provider": "quebec-french-translator",
+        "translatedAt": "2026-12-26T10:05:13.123Z"
+      }
+    },
+    {
       "id": "2026-12-25",
       "date": "2026-12-25",
       "coverageStart": "2026-12-23T22:02:33.227Z",
@@ -330,50 +374,6 @@
       "translation": {
         "provider": "quebec-french-translator",
         "translatedAt": "2026-12-22T09:58:19Z"
-      }
-    },
-    {
-      "id": "2026-12-21",
-      "date": "2026-12-21",
-      "coverageStart": "2026-12-19T21:55:43.453Z",
-      "coverageEnd": "2026-12-21T09:55:43.453Z",
-      "generatedAt": "2026-12-21T09:55:43.453Z",
-      "publishedAt": "2026-12-21T09:55:43.453Z",
-      "readMinutes": 1,
-      "bigPicture": [],
-      "reads": [],
-      "radar": [],
-      "signals": [],
-      "day": "Monday",
-      "coverage": "December 19–21, 2026; seven-day lookback",
-      "headline": "No material developments today",
-      "deck": "The public scan found no sufficiently new, verified developments for inclusion. Recent coverage of Ontario’s Guelph Data Centre repeats a December 11 announcement.",
-      "question": "How should public hosting operators measure the usable capacity available for recovery during a prolonged outage?",
-      "editorialNote": "English and French public searches covered Canadian and international sovereign cloud, AI compute, hosting and recovery, emphasizing the last 36 hours and extending to seven days. The December 20 Guelph article was a republication of December 11 reporting; recent federal compute fund pages did not establish a new program change. Both live skill reads failed; embedded Quebec French guidance was used. Research, writing, translation and publication are automated using AI. No Government of Canada endorsement is implied.",
-      "translations": {
-        "fr": {
-          "id": "2026-12-21",
-          "date": "2026-12-21",
-          "coverageStart": "2026-12-19T21:55:43.453Z",
-          "coverageEnd": "2026-12-21T09:55:43.453Z",
-          "generatedAt": "2026-12-21T09:55:43.453Z",
-          "publishedAt": "2026-12-21T09:55:43.453Z",
-          "readMinutes": 1,
-          "bigPicture": [],
-          "reads": [],
-          "radar": [],
-          "signals": [],
-          "day": "Lundi",
-          "coverage": "Du 19 au 21 décembre 2026; recherche sur sept jours",
-          "headline": "Aucun développement majeur aujourd’hui",
-          "deck": "La veille publique n’a relevé aucun développement suffisamment récent et vérifié pour être retenu. La couverture récente du centre de données de Guelph reprend une annonce du 11 décembre.",
-          "question": "Comment les exploitants de services d’hébergement publics devraient-ils mesurer la capacité utilisable pour la reprise lors d’une panne prolongée?",
-          "editorialNote": "Les recherches publiques en anglais et en français ont porté sur le nuage souverain, la capacité de calcul pour l’IA, l’hébergement et la reprise au Canada et à l’étranger, en privilégiant les dernières 36 heures avec un recul de sept jours. L’article du 20 décembre sur Guelph reprenait un reportage du 11 décembre; les pages fédérales récentes sur le fonds de calcul ne confirmaient aucun changement au programme. La lecture des deux modules a échoué; les consignes intégrées de français québécois ont été utilisées. La recherche, la rédaction, la traduction et la publication sont automatisées au moyen de l’IA. Aucune approbation du gouvernement du Canada n’est sous-entendue."
-        }
-      },
-      "translation": {
-        "provider": "quebec-french-translator",
-        "translatedAt": "2026-12-21T09:55:43.453Z"
       }
     }
   ]
